@@ -1,0 +1,8 @@
+# Local backups written by the weekly law update
+backups/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.log
+node_modules/

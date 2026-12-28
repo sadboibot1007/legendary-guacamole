@@ -1,0 +1,2285 @@
+window.NAGRIK_CONTENT = {
+ "units": [
+  {
+   "id": "road",
+   "title": "On the road",
+   "blurb": "Helmets, belts, signals and papers: small habits that bring everyone home safe.",
+   "lessons": [
+    {
+     "title": "Safety basics",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Who on a motorcycle or scooter must wear a helmet?",
+       "options": [
+        "Only the rider",
+        "Both the rider and the pillion",
+        "Only people riding on highways",
+        "Only riders under 18"
+       ],
+       "answer": 1,
+       "explain": "The central Motor Vehicles Act requires a helmet for everyone above four years on a two-wheeler. In a fall the pillion hits the road just as hard as the rider.",
+       "source": "Motor Vehicles Act 1988, s.129"
+      },
+      {
+       "type": "tf",
+       "prompt": "In a car, only the people in the front seats need to wear seat belts.",
+       "answer": 1,
+       "explain": "False. Rear passengers in front-facing seats must belt up too. In a crash an unbelted rear passenger is thrown forward and can badly hurt those in front as well.",
+       "source": "Central Motor Vehicles Rules 1989, r.138(3)"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are taking your scooter to a shop just 500 metres away and your helmet is upstairs. What do you do?",
+       "options": [
+        "Ride slowly without it, it is very close",
+        "Go back, get the helmet and fasten it",
+        "Hang a helmet on the mirror in case of checking"
+       ],
+       "answer": 1,
+       "explain": "Many crashes happen close to home at low speed. A helmet worn every single time protects your head, and spares your family a lifetime of worry.",
+       "source": "Motor Vehicles Act 1988, s.129"
+      },
+      {
+       "type": "fill",
+       "prompt": "A helmet can protect you only when its chin ___ is securely fastened.",
+       "options": [
+        "visor",
+        "sticker",
+        "strap"
+       ],
+       "answer": 2,
+       "explain": "The law asks for a helmet that is securely fastened. An unstrapped helmet flies off at the first impact, exactly when your head needs it.",
+       "source": "Motor Vehicles Act 1988, s.129"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Which helmet should you buy?",
+       "options": [
+        "One that carries the BIS (ISI) standard mark",
+        "The lightest cap-style one available",
+        "Any helmet, as long as it looks sturdy",
+        "A cycling or construction helmet"
+       ],
+       "answer": 0,
+       "explain": "The Act requires headgear that meets the prescribed standards, shown by the BIS (ISI) mark. Tested helmets absorb the impact; look-alike caps crack and leave you unprotected.",
+       "source": "Motor Vehicles Act 1988, s.129"
+      },
+      {
+       "type": "mcq",
+       "prompt": "A board near a school shows a speed limit of 40 km/h. What does it mean?",
+       "options": [
+        "Drive at 40 or a little more",
+        "It applies only during school hours",
+        "Never go above 40 here, and go slower if it is crowded",
+        "It is advice for heavy vehicles only"
+       ],
+       "answer": 2,
+       "explain": "A posted limit is the maximum, not a target. Lower speed gives you time to stop for a child who steps out suddenly.",
+       "source": "Motor Vehicles Act 1988, s.112"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each road user to the protection they need",
+       "pairs": [
+        {
+         "left": "Two-wheeler rider and pillion",
+         "right": "BIS helmet, strap fastened"
+        },
+        {
+         "left": "Car driver",
+         "right": "Front seat belt before starting"
+        },
+        {
+         "left": "Rear-seat passenger",
+         "right": "Rear seat belt, every trip"
+        },
+        {
+         "left": "Child under 14 in a car",
+         "right": "Child seat or safety belt"
+        }
+       ],
+       "explain": "Each person needs their own protection on every trip. The central Act covers helmets, seat belts and child restraints because each one saves lives in a crash.",
+       "source": "Motor Vehicles Act 1988, s.129 and s.194B"
+      }
+     ]
+    },
+    {
+     "title": "Signals and lanes",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "At a red light, where should your vehicle stop?",
+       "options": [
+        "On the zebra crossing",
+        "Behind the stop line",
+        "Just past the signal pole",
+        "Anywhere, if the junction is empty"
+       ],
+       "answer": 1,
+       "explain": "Stopping behind the stop line keeps the zebra crossing free. People on foot, including children and the elderly, can then cross without weaving between bumpers.",
+       "source": "Motor Vehicles (Driving) Regulations 2017"
+      },
+      {
+       "type": "tf",
+       "prompt": "At a zebra crossing that has no signal, vehicles must slow down and give way to pedestrians.",
+       "answer": 0,
+       "explain": "True. Drivers must slow down, stop and give way to people on foot and wheelchair users at an uncontrolled crossing. A few seconds of your time lets someone cross safely.",
+       "source": "Motor Vehicles (Driving) Regulations 2017"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You miss your turn on a divided road. The next U-turn is a kilometre ahead, but the turn is just 50 metres behind you. What do you do?",
+       "options": [
+        "Ride back along the edge on the wrong side",
+        "Reverse slowly with the hazard lights on",
+        "Carry on and take the U-turn ahead"
+       ],
+       "answer": 2,
+       "explain": "Driving against the flow of traffic is prohibited under central traffic law. Oncoming drivers and pedestrians do not expect you, so head-on crashes follow.",
+       "source": "Motor Vehicles Act 1988, s.184; Driving Regulations 2017"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What does a steady amber (yellow) light mean?",
+       "options": [
+        "Speed up to get through",
+        "Stop before the line, unless you are too close to stop safely",
+        "It applies to heavy vehicles only",
+        "Honk and proceed"
+       ],
+       "answer": 1,
+       "explain": "Amber means prepare to stop, not race the red. Vehicles and pedestrians on the other road are about to start moving.",
+       "source": "Motor Vehicles (Driving) Regulations 2017"
+      },
+      {
+       "type": "fill",
+       "prompt": "On Indian roads, keep to the ___ and overtake from the right.",
+       "options": [
+        "left",
+        "right",
+        "centre"
+       ],
+       "answer": 0,
+       "explain": "Keeping left and overtaking from the right makes every driver predictable. Predictable traffic means fewer surprises and fewer side-swipes.",
+       "source": "Motor Vehicles (Driving) Regulations 2017"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What is the right way to change lanes?",
+       "options": [
+        "Swing across quickly before the gap closes",
+        "Honk and move over",
+        "Follow the vehicle ahead closely",
+        "Check mirrors, indicate, then move when it is clear"
+       ],
+       "answer": 3,
+       "explain": "Your indicator tells others what you plan to do. It gives riders in your blind spot, especially two-wheelers, time to react.",
+       "source": "Motor Vehicles (Driving) Regulations 2017"
+      },
+      {
+       "type": "order",
+       "prompt": "Put the steps for a right turn at a junction in order",
+       "steps": [
+        "Check your mirrors",
+        "Switch on the right indicator",
+        "Move gradually to the right-hand lane",
+        "Turn when the signal and the road allow"
+       ],
+       "explain": "Mirror, signal, then move. Doing it in this order means nobody behind or beside you is taken by surprise.",
+       "source": "Motor Vehicles (Driving) Regulations 2017"
+      }
+     ]
+    },
+    {
+     "title": "The responsible driver",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Under the central Motor Vehicles Act, driving becomes an offence when alcohol in the blood exceeds how much?",
+       "options": [
+        "30 mg per 100 ml",
+        "50 mg per 100 ml",
+        "80 mg per 100 ml",
+        "100 mg per 100 ml"
+       ],
+       "answer": 0,
+       "explain": "The limit is 30 mg per 100 ml of blood, but the only safe amount is zero. Alcohol slows your reactions long before you feel drunk, and others pay for it.",
+       "source": "Motor Vehicles Act 1988, s.185"
+      },
+      {
+       "type": "tf",
+       "prompt": "Under central traffic law, a driver must not use a hand-held phone while driving.",
+       "answer": 0,
+       "explain": "True. A glance at a screen means driving blind for many metres. Pull over safely to take the call; the person crossing ahead is counting on your eyes.",
+       "source": "Motor Vehicles Act 1988, s.184; Driving Regulations 2017"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are in slow traffic and hear an ambulance siren coming up behind you. What do you do?",
+       "options": [
+        "Stay put; it will find its own way",
+        "Move to the side and leave a clear path",
+        "Follow close behind it to get through faster"
+       ],
+       "answer": 1,
+       "explain": "The central Act requires drivers to draw to the side and give free passage to ambulances and fire engines. For the patient inside, every minute saved can decide the outcome.",
+       "source": "Motor Vehicles Act 1988, s.194E"
+      },
+      {
+       "type": "mcq",
+       "prompt": "A 15-year-old is caught riding the family motorcycle. Under the central Act, who is held responsible?",
+       "options": [
+        "Nobody, since the rider is a minor",
+        "Only the school",
+        "The guardian or the owner of the vehicle",
+        "The shop that sold the motorcycle"
+       ],
+       "answer": 2,
+       "explain": "The guardian or the vehicle's owner is held responsible when a minor drives. Children lack the training and judgement for traffic, and they and others get hurt.",
+       "source": "Motor Vehicles Act 1988, s.199A"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each document to what it shows",
+       "pairs": [
+        {
+         "left": "Driving licence",
+         "right": "You are qualified to drive"
+        },
+        {
+         "left": "Registration certificate",
+         "right": "The vehicle is registered"
+        },
+        {
+         "left": "Insurance policy",
+         "right": "Cover for harm to third parties"
+        },
+        {
+         "left": "PUC certificate",
+         "right": "Emissions are within limits"
+        }
+       ],
+       "explain": "Each paper protects someone: trained drivers protect road users, insurance pays an injured person, and PUC keeps the air breathable.",
+       "source": "Motor Vehicles Act 1988, s.3, s.39, s.146"
+      },
+      {
+       "type": "mcq",
+       "prompt": "You are asked for your licence and registration but carry no paper copies. What is accepted?",
+       "options": [
+        "A photo of them in your gallery",
+        "Their digital copies in DigiLocker or mParivahan",
+        "A promise to show them tomorrow",
+        "Your Aadhaar card instead"
+       ],
+       "answer": 1,
+       "explain": "The central rules accept documents in electronic form through DigiLocker or mParivahan. Keeping them on your phone saves you and the officer time.",
+       "source": "Central Motor Vehicles Rules 1989, r.139"
+      },
+      {
+       "type": "fill",
+       "prompt": "Near a hospital marked as a silence zone, use your horn ___.",
+       "options": [
+        "at every turn",
+        "to hurry slow vehicles",
+        "only in a real emergency"
+       ],
+       "answer": 2,
+       "explain": "Horns are not to be used in silence zones except in an emergency. Patients need rest, and needless honking raises stress for everyone on the road.",
+       "source": "Noise Pollution Rules 2000 (as amended 2010)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transit",
+   "title": "On foot and in transit",
+   "blurb": "Walk, queue and ride so that every fellow passenger gets there safely too.",
+   "lessons": [
+    {
+     "title": "Walking safely",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "On a road with no footpath, which side is safest to walk on?",
+       "options": [
+        "The side facing oncoming traffic",
+        "With your back to the traffic",
+        "The middle, where the road is smooth",
+        "Whichever side has more shade"
+       ],
+       "answer": 0,
+       "explain": "Walking on the side that faces oncoming vehicles lets you see them and step aside in time. Drivers can also see your face and movements.",
+       "source": "MoRTH road safety guidance"
+      },
+      {
+       "type": "tf",
+       "prompt": "A foot overbridge or subway is the safest way to cross a busy road, even if it takes a little longer.",
+       "answer": 0,
+       "explain": "True. It separates you completely from moving traffic. Two extra minutes on the stairs are better than a dash between fast vehicles.",
+       "source": "MoRTH road safety guidance"
+      },
+      {
+       "type": "scenario",
+       "prompt": "Your bus is pulling in across the road. The zebra crossing is 50 metres away and traffic is heavy. What do you do?",
+       "options": [
+        "Run across right here between the vehicles",
+        "Walk to the zebra crossing, even if you miss this bus",
+        "Climb over the divider railing to save time"
+       ],
+       "answer": 1,
+       "explain": "Drivers expect people at crossings, not in the middle of the road. Another bus will come; a sudden dash leaves a driver no time to brake.",
+       "source": "Motor Vehicles (Driving) Regulations 2017"
+      },
+      {
+       "type": "fill",
+       "prompt": "Before crossing a two-way road, look right, look left, then look ___ once more.",
+       "options": [
+        "up",
+        "right",
+        "down"
+       ],
+       "answer": 1,
+       "explain": "In India the nearest lane of traffic comes from your right, so check it last as well as first. One more look catches the fast bike you missed.",
+       "source": "MoRTH road safety guidance"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Why should a motorcycle never be parked or ridden on the footpath?",
+       "options": [
+        "It may get scratched there",
+        "Footpaths are reserved for shops",
+        "It is fine if done for a short while",
+        "It pushes walkers and wheelchair users onto the road"
+       ],
+       "answer": 3,
+       "explain": "Footpaths are for people on foot. A blocked footpath forces children, older people and wheelchair users into moving traffic.",
+       "source": "Motor Vehicles (Driving) Regulations 2017"
+      },
+      {
+       "type": "mcq",
+       "prompt": "You are about to cross the road while on a phone call with earphones in. What is the best habit?",
+       "options": [
+        "Keep talking but walk faster",
+        "Turn the volume up to hear over traffic",
+        "Pause the call and keep eyes and ears on the road",
+        "Cross behind someone else and follow them"
+       ],
+       "answer": 2,
+       "explain": "You need both your eyes and ears to judge traffic. A call can wait twenty seconds; drivers cannot always avoid a distracted walker.",
+       "source": "Good practice"
+      },
+      {
+       "type": "order",
+       "prompt": "Put the steps for crossing at a pedestrian signal in order",
+       "steps": [
+        "Stop at the edge of the footpath",
+        "Wait for the green walking figure",
+        "Check that vehicles have actually stopped",
+        "Walk straight across without running"
+       ],
+       "explain": "A green figure gives you the right of way, but one quick check guards against a driver who has not stopped. Walking, not running, keeps you steady.",
+       "source": "Motor Vehicles (Driving) Regulations 2017"
+      }
+     ]
+    },
+    {
+     "title": "Queues and seats",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "The metro arrives and the doors open. What do you do first?",
+       "options": [
+        "Stand to the side and let passengers get off",
+        "Push in quickly to find a seat",
+        "Stand in the middle of the doorway",
+        "Hold the door for friends who are behind"
+       ],
+       "answer": 0,
+       "explain": "Letting people off first makes room inside and gets everyone moving faster. It also protects children and older passengers from being shoved.",
+       "source": "Good practice"
+      },
+      {
+       "type": "tf",
+       "prompt": "If a priority seat is empty you may sit there, but you should give it up when someone who needs it boards.",
+       "answer": 0,
+       "explain": "True. Priority seats exist so that seniors, pregnant women and persons with disabilities are not left standing in a moving vehicle.",
+       "source": "Good practice"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are sitting in a bus seat reserved for persons with disabilities. A passenger using a crutch gets on. What do you do?",
+       "options": [
+        "Look at your phone until someone else gets up",
+        "Wait for the conductor to ask you",
+        "Stand up and offer the seat straight away"
+       ],
+       "answer": 2,
+       "explain": "Offering the seat at once spares the person from having to ask. Standing in a braking bus is risky for someone who cannot balance easily.",
+       "source": "Rights of Persons with Disabilities Act 2016"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Where should you wait on a metro or railway platform?",
+       "options": [
+        "At the very edge, to board first",
+        "Behind the yellow line",
+        "Sitting on the platform edge",
+        "Wherever the crowd is thinnest"
+       ],
+       "answer": 1,
+       "explain": "The yellow line keeps you clear of the moving train and of a push from the crowd. It also gives the driver a clear, calm platform to enter.",
+       "source": "Good practice"
+      },
+      {
+       "type": "fill",
+       "prompt": "In a packed coach, carry your backpack in ___ of you or keep it at your feet.",
+       "options": [
+        "front",
+        "back",
+        "place"
+       ],
+       "answer": 0,
+       "explain": "A bag on your back takes up one more person's space and bumps people you cannot see. Holding it in front keeps it safe and others comfortable.",
+       "source": "Good practice"
+      },
+      {
+       "type": "mcq",
+       "prompt": "The train doors are closing as you reach the platform. What is the right thing to do?",
+       "options": [
+        "Put your bag between the doors",
+        "Ask a friend inside to hold the door",
+        "Pull the doors apart with your hands",
+        "Wait for the next train"
+       ],
+       "answer": 3,
+       "explain": "Blocking doors delays everyone down the line and can injure you. The next train is usually only minutes away.",
+       "source": "Metro Railways (Operation and Maintenance) Act 2002"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each situation to the considerate habit",
+       "pairs": [
+        {
+         "left": "Phone call inside the coach",
+         "right": "Speak softly and keep it short"
+        },
+        {
+         "left": "Watching videos on the bus",
+         "right": "Use earphones"
+        },
+        {
+         "left": "Crowded ticket counter",
+         "right": "Join the end of the queue"
+        },
+        {
+         "left": "Snack wrapper at the station",
+         "right": "Hold it until you find a bin"
+        }
+       ],
+       "explain": "Shared transport works when each person takes up only their share of space, sound and time. Clean stations and quiet coaches make the ride easier for all.",
+       "source": "Good practice"
+      }
+     ]
+    },
+    {
+     "title": "Railway safety",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "What is the safe and lawful way to get to another railway platform?",
+       "options": [
+        "Walk across the tracks when no train is in sight",
+        "Use the foot overbridge, subway or lift",
+        "Climb down and cross behind a standing train",
+        "Follow the porters across the tracks"
+       ],
+       "answer": 1,
+       "explain": "Walking on the tracks is trespass under the Railways Act. Trains are faster and quieter than they look, and many lives are lost on the tracks every year.",
+       "source": "Railways Act 1989, s.147"
+      },
+      {
+       "type": "tf",
+       "prompt": "It is acceptable to pull the alarm chain because a friend is running late to board.",
+       "answer": 1,
+       "explain": "False. The Railways Act forbids pulling the chain without a real emergency, and it attracts a penalty. It delays every passenger on your train and the trains behind it.",
+       "source": "Railways Act 1989, s.141"
+      },
+      {
+       "type": "scenario",
+       "prompt": "The level crossing gate is closed, no train is visible yet, and a few people are ducking under the barrier. What do you do?",
+       "options": [
+        "Wait until the gate opens",
+        "Duck under quickly while it is clear",
+        "Push your two-wheeler through the side gap"
+       ],
+       "answer": 0,
+       "explain": "A closed gate means a train is near, even if you cannot see or hear it. Waiting a few minutes protects you and spares the loco pilot a tragedy.",
+       "source": "Railways Act 1989, s.147"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Why must you never travel on the roof or footboard of a train?",
+       "options": [
+        "It is fine for short suburban trips",
+        "It is only a problem on express trains",
+        "It is prohibited by law and falls are often fatal",
+        "Only because your ticket cannot be checked there"
+       ],
+       "answer": 2,
+       "explain": "The Railways Act prohibits travelling on the roof, steps or footboard. Poles, overhead wires and sudden jerks leave no margin for error.",
+       "source": "Railways Act 1989, s.156"
+      },
+      {
+       "type": "fill",
+       "prompt": "For help or to report a problem on a train journey, call the national railway helpline ___.",
+       "options": [
+        "100",
+        "139",
+        "1930",
+        "1098"
+       ],
+       "answer": 1,
+       "explain": "139 is the Indian Railways helpline for security, medical help and complaints. Reporting a problem properly gets help faster than stopping the train.",
+       "source": "Indian Railways (Rail Madad 139)"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Why buy a ticket even for a one-station ride?",
+       "options": [
+        "Only because checking is strict these days",
+        "You need not, if the coach is crowded",
+        "Tickets matter only on long-distance trains",
+        "Fares pay for the service, and ticketless travel attracts a penalty"
+       ],
+       "answer": 3,
+       "explain": "Under the Railways Act, travelling without a ticket means paying the fare plus a penalty. Fares keep trains running and affordable for the many who depend on them.",
+       "source": "Railways Act 1989, s.137 and s.138"
+      },
+      {
+       "type": "order",
+       "prompt": "Put the steps for driving across an unmanned level crossing in order",
+       "steps": [
+        "Stop the vehicle before the crossing",
+        "Get down, or send a helper, to check both directions for a train",
+        "Cross only when no train or trolley is coming",
+        "Move clear of the tracks without stopping"
+       ],
+       "explain": "The law makes the driver stop and have someone check on foot that no train is coming from either side. A train cannot swerve or stop quickly, so never halt on the tracks.",
+       "source": "Motor Vehicles Act 1988, s.131"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clean",
+   "title": "Clean streets",
+   "blurb": "Bin it, sort it, carry your own: clean shared spaces start in your hands.",
+   "lessons": [
+    {
+     "title": "Bin it right",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "You finish a packet of chips on the street and there is no dustbin nearby. What should you do?",
+       "options": [
+        "Carry it until you find a bin",
+        "Drop it near other litter",
+        "Tuck it into a roadside plant pot",
+        "Throw it into the open drain"
+       ],
+       "answer": 0,
+       "explain": "Litter does not vanish; it reaches drains, animals and the hands of sanitation workers. A wrapper in your pocket for ten minutes costs you nothing.",
+       "source": "Solid Waste Management Rules 2026"
+      },
+      {
+       "type": "tf",
+       "prompt": "Spitting in public places is harmless as long as it is outdoors.",
+       "answer": 1,
+       "explain": "False. Spit spreads germs and stains walls and floors that others must clean. It is prohibited and penalised on railway premises and under many local laws.",
+       "source": "Railway cleanliness rules 2012; local municipal laws"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are in a car and your friend is about to throw an empty bottle out of the window. What do you do?",
+       "options": [
+        "Say nothing; it is only one bottle",
+        "Ask them to keep it in the car and bin it later",
+        "Suggest throwing it where no one is looking"
+       ],
+       "answer": 1,
+       "explain": "A bottle thrown from a moving car can hit a rider or end up in a drain. A small bag kept in the car makes binning it later easy.",
+       "source": "Good practice"
+      },
+      {
+       "type": "fill",
+       "prompt": "Carrying your own cloth ___ to the market means refusing dozens of plastic carry bags every month.",
+       "options": [
+        "straw",
+        "banner",
+        "bag"
+       ],
+       "answer": 2,
+       "explain": "Thin plastic bags clog drains and are eaten by cattle. A cloth bag folded into your pocket solves the problem before it starts.",
+       "source": "Plastic Waste Management Rules 2016"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What is the considerate habit when you use a public toilet?",
+       "options": [
+        "Leave quickly; cleaning is the staff's job",
+        "Flush sanitary pads down the toilet",
+        "Flush, leave it clean, and put waste in the bin",
+        "Skip washing your hands to save water"
+       ],
+       "answer": 2,
+       "explain": "The next person, and the worker who cleans it, deserve a usable toilet. Pads and wrappers block pipes, so they belong in the bin.",
+       "source": "Good practice"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Why should waste never be thrown into a roadside drain?",
+       "options": [
+        "Drains are cleaned every day anyway",
+        "Rain will wash it away safely",
+        "Only large items cause any problem",
+        "It chokes the drain, causing flooding and mosquito breeding"
+       ],
+       "answer": 3,
+       "explain": "Blocked drains flood streets and homes in the monsoon and breed mosquitoes. Those living in low-lying areas suffer first and worst.",
+       "source": "Solid Waste Management Rules 2026"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each throwaway item to the better choice",
+       "pairs": [
+        {
+         "left": "Plastic carry bag",
+         "right": "Cloth or jute bag"
+        },
+        {
+         "left": "Packaged water bottle",
+         "right": "Refillable steel bottle"
+        },
+        {
+         "left": "Plastic straw",
+         "right": "Sip straight from the glass"
+        },
+        {
+         "left": "Thermocol plate",
+         "right": "Steel or leaf plate"
+        }
+       ],
+       "explain": "The cleanest waste is the waste never created. Reusable choices cut the load on our streets, landfills and sanitation workers.",
+       "source": "Good practice"
+      }
+     ]
+    },
+    {
+     "title": "Sort at source",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Under the Solid Waste Management Rules 2026, into how many streams must you sort your waste at home?",
+       "options": [
+        "Two: wet and dry",
+        "Three: wet, dry and plastic",
+        "Four: wet, dry, sanitary and special care",
+        "None; the municipality sorts it"
+       ],
+       "answer": 2,
+       "explain": "The 2026 Rules, in force from 1 April 2026, require four streams. Sorted waste can be composted or recycled; mixed waste just ends up in a dump.",
+       "source": "Solid Waste Management Rules 2026"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each item to its waste stream",
+       "pairs": [
+        {
+         "left": "Vegetable peels and leftovers",
+         "right": "Wet waste"
+        },
+        {
+         "left": "Paper and clean plastic bottles",
+         "right": "Dry waste"
+        },
+        {
+         "left": "Used diaper",
+         "right": "Sanitary waste"
+        },
+        {
+         "left": "Old bulbs and paint cans",
+         "right": "Special care waste"
+        }
+       ],
+       "explain": "Each stream is handled differently: composting, recycling or safe disposal. Sorting right at home is what makes all of that possible.",
+       "source": "Solid Waste Management Rules 2026"
+      },
+      {
+       "type": "tf",
+       "prompt": "Used sanitary pads and diapers should be wrapped securely and kept separate from wet and dry waste.",
+       "answer": 0,
+       "explain": "True. Sanitary waste is its own stream. Wrapping it protects the workers who collect and sort waste, often by hand.",
+       "source": "Solid Waste Management Rules 2026"
+      },
+      {
+       "type": "scenario",
+       "prompt": "In your building, everyone puts all their waste into one common bin. You want to do the right thing. What do you do?",
+       "options": [
+        "Keep mixing; one home cannot change anything",
+        "Sort at home in separate bins and raise it with the society",
+        "Burn your dry waste on the terrace instead"
+       ],
+       "answer": 1,
+       "explain": "Segregation is every waste generator's duty, and habits spread from one home to the next. Sorted waste also means safer work for collectors.",
+       "source": "Solid Waste Management Rules 2026"
+      },
+      {
+       "type": "fill",
+       "prompt": "Kitchen waste can be turned into ___ at home or in your housing society.",
+       "options": [
+        "compost",
+        "plastic",
+        "glass"
+       ],
+       "answer": 0,
+       "explain": "Wet waste is about half of what many homes throw away. Composting it feeds plants and keeps tonnes of rotting waste out of landfills.",
+       "source": "Solid Waste Management Rules 2026"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Where should an old mobile phone or charger go?",
+       "options": [
+        "Into the dry waste bin",
+        "Into any roadside garbage heap",
+        "Into a drawer forever",
+        "To an authorised e-waste collection point or recycler"
+       ],
+       "answer": 3,
+       "explain": "E-waste contains lead, mercury and other toxins, plus metals worth recovering. Authorised recyclers handle it without poisoning workers or soil.",
+       "source": "E-Waste (Management) Rules 2022"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Why rinse and dry milk packets and food containers before putting them in dry waste?",
+       "options": [
+        "It makes the bin look nicer",
+        "Clean items can be recycled and are safer for sorters",
+        "It is required only in big cities",
+        "Wet packets weigh more on the scale"
+       ],
+       "answer": 1,
+       "explain": "Food residue rots and spoils the paper and plastic around it. A quick rinse keeps the whole bag recyclable and less hazardous to handle.",
+       "source": "Good practice"
+      }
+     ]
+    },
+    {
+     "title": "Beyond the bin",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Which of these has been banned across India as a single-use plastic item since 1 July 2022?",
+       "options": [
+        "PET water bottles",
+        "Plastic straws",
+        "Milk pouches",
+        "Plastic buckets"
+       ],
+       "answer": 1,
+       "explain": "Straws, plastic cutlery, thermocol decoration and similar low-use, high-litter items are banned nationally. They are used for minutes and pollute for centuries.",
+       "source": "Plastic Waste Management (Amendment) Rules 2021"
+      },
+      {
+       "type": "tf",
+       "prompt": "Burning dry leaves and garbage in the open is an acceptable way to clear them.",
+       "answer": 1,
+       "explain": "False. Open burning of waste is prohibited. The smoke carries toxic particles straight into the lungs of neighbours, children and the elderly.",
+       "source": "Solid Waste Management Rules; National Green Tribunal order, 2016"
+      },
+      {
+       "type": "scenario",
+       "prompt": "After a picnic beside a lake, you have two bags of leftover waste and there is no dustbin in sight. What do you do?",
+       "options": [
+        "Carry the bags back and bin them properly",
+        "Leave them neatly tied near the bank",
+        "Empty the food into the water for the fish"
+       ],
+       "answer": 0,
+       "explain": "Waste left near water ends up in it, harming fish, birds and the people who depend on the lake. What you carried in, you can carry out.",
+       "source": "Water (Prevention and Control of Pollution) Act 1974"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What should you do with expired medicines?",
+       "options": [
+        "Flush them down the toilet",
+        "Mix them into the wet waste",
+        "Hand them over separately as special care waste",
+        "Pour them into the nearest drain"
+       ],
+       "answer": 2,
+       "explain": "Medicines in drains and dumps contaminate water and can harm animals and waste pickers. Kept separate, they can be disposed of safely.",
+       "source": "Solid Waste Management Rules 2026"
+      },
+      {
+       "type": "fill",
+       "prompt": "Under the central rules, plastic carry bags thinner than ___ microns are not allowed.",
+       "options": [
+        "20",
+        "50",
+        "75",
+        "120"
+       ],
+       "answer": 3,
+       "explain": "Since 31 December 2022 plastic carry bags must be at least 120 microns thick. Thin bags tear at once, are rarely collected for recycling and choke drains.",
+       "source": "Plastic Waste Management (Amendment) Rules 2021"
+      },
+      {
+       "type": "mcq",
+       "prompt": "You are hosting a family function for 300 guests. What is the responsible plan for the waste?",
+       "options": [
+        "Use reusable plates, set out sorted bins, arrange proper handover",
+        "Leave it at the venue gate for the morning",
+        "Burn the leftovers behind the venue at night",
+        "Use thermocol plates and bag everything together"
+       ],
+       "answer": 0,
+       "explain": "A big event creates a week's waste in one evening. Planning for it keeps the neighbourhood clean and the cleaning staff from a mountain of mess.",
+       "source": "Good practice"
+      },
+      {
+       "type": "order",
+       "prompt": "Put the waste habits in order, from first choice to last resort",
+       "steps": [
+        "Refuse what you do not need",
+        "Reduce what you use",
+        "Reuse what you can",
+        "Recycle what is left"
+       ],
+       "explain": "Recycling still uses energy and water, so it comes last. Refusing and reducing stop waste before anyone has to carry, sort or bury it.",
+       "source": "Good practice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "title": "Quiet and clean air",
+   "blurb": "Less noise, less smoke: let neighbours sleep and everyone breathe easier.",
+   "lessons": [
+    {
+     "title": "Keeping it down",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Under the Noise Pollution Rules, loudspeakers must not be used in the open at night. Which hours count as night?",
+       "options": [
+        "8 pm to 5 am",
+        "10 pm to 6 am",
+        "11 pm to 4 am",
+        "Midnight to 6 am"
+       ],
+       "answer": 1,
+       "explain": "Night time is 10 pm to 6 am, when loudspeakers are allowed only inside closed premises. Those are the hours when children, patients and workers sleep.",
+       "source": "Noise Pollution Rules 2000, r.5"
+      },
+      {
+       "type": "tf",
+       "prompt": "Honking again and again at a red light helps the traffic move sooner.",
+       "answer": 1,
+       "explain": "False. The signal does not hear you. Needless honking only raises stress and harms hearing, most of all for traffic police and street vendors.",
+       "source": "Motor Vehicles Act 1988, s.194F"
+      },
+      {
+       "type": "scenario",
+       "prompt": "It is 10:30 pm and the music at your house party is still loud enough to be heard down the lane. What do you do?",
+       "options": [
+        "Carry on; it is only once a year",
+        "Turn it up so the neighbours can enjoy it too",
+        "Lower the volume and shut the doors and windows"
+       ],
+       "answer": 2,
+       "explain": "After 10 pm, sound should stay within your own walls. Next door there may be a baby, a student before an exam or someone on an early shift.",
+       "source": "Noise Pollution Rules 2000"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What must you avoid inside a silence zone?",
+       "options": [
+        "Horns, loudspeakers and firecrackers",
+        "Walking in groups",
+        "Driving below 30 km/h",
+        "Using a mobile phone"
+       ],
+       "answer": 0,
+       "explain": "Silence zones protect people who most need quiet: patients recovering, students learning and courts at work.",
+       "source": "Noise Pollution Rules 2000, r.5A and r.6"
+      },
+      {
+       "type": "fill",
+       "prompt": "A silence zone covers an area of at least ___ metres around hospitals, educational institutions and courts.",
+       "options": [
+        "10",
+        "50",
+        "100",
+        "500"
+       ],
+       "answer": 2,
+       "explain": "The Rules provide for silence zones of not less than 100 metres around these places. Rest and concentration need a buffer from street noise.",
+       "source": "Noise Pollution Rules 2000, r.3"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What do you need before using a loudspeaker in a public place?",
+       "options": [
+        "Nothing, if it is for a celebration",
+        "A verbal okay from one neighbour",
+        "Only a booking receipt from the sound vendor",
+        "Written permission from the designated authority"
+       ],
+       "answer": 3,
+       "explain": "The Rules require written permission for any loudspeaker or public address system. It lets the authority limit volume and timing for residents' sake.",
+       "source": "Noise Pollution Rules 2000, r.5(1)"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each source of noise to the considerate habit",
+       "pairs": [
+        {
+         "left": "Music at home after 10 pm",
+         "right": "Keep it inside your own walls"
+        },
+        {
+         "left": "Vehicle horn",
+         "right": "Use only to warn of danger"
+        },
+        {
+         "left": "Drilling during renovation",
+         "right": "Daytime only, after telling neighbours"
+        },
+        {
+         "left": "Car alarm that keeps going off",
+         "right": "Get it repaired promptly"
+        }
+       ],
+       "explain": "Noise travels through walls and across lanes. A little thought about timing and volume lets everyone around you rest, study and work.",
+       "source": "Good practice"
+      }
+     ]
+    },
+    {
+     "title": "Festivals and processions",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Where bursting firecrackers is permitted at all, which kind has the Supreme Court allowed?",
+       "options": [
+        "Any cracker sold in a sealed box",
+        "Only imported crackers",
+        "Only green crackers with reduced emissions",
+        "Joined crackers (laris), as they finish quickly"
+       ],
+       "answer": 2,
+       "explain": "The Supreme Court allows only certified green crackers, and many places restrict or ban crackers entirely. Check local orders; smoke hits children and the elderly hardest.",
+       "source": "Supreme Court, Arjun Gopal v. Union of India (2018 and later orders)"
+      },
+      {
+       "type": "tf",
+       "prompt": "On a festival day, sound-emitting firecrackers may be burst inside a silence zone.",
+       "answer": 1,
+       "explain": "False. Sound-emitting crackers are not allowed in silence zones or at night, festival or not. Hospital patients cannot take a day off from being ill.",
+       "source": "Noise Pollution Rules 2000, r.5A and r.6"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are in a wedding procession with a DJ truck. It is nearly 10 pm and the route passes a hospital. What do you suggest?",
+       "options": [
+        "Switch off the music near the hospital and wind up by 10 pm",
+        "Play louder so the procession passes quickly",
+        "Carry on; weddings are an exception"
+       ],
+       "answer": 0,
+       "explain": "The night-time and silence-zone rules apply to celebrations too. Joy that respects patients and sleeping neighbours earns blessings, not complaints.",
+       "source": "Noise Pollution Rules 2000"
+      },
+      {
+       "type": "mcq",
+       "prompt": "A procession is moving along a main road. What should it always leave room for?",
+       "options": [
+        "Extra dancers",
+        "Ambulances and fire engines",
+        "Parked vehicles of guests",
+        "Food stalls"
+       ],
+       "answer": 1,
+       "explain": "Drivers must by law draw aside for ambulances and fire engines; a procession owes them the same clear path. One open lane means no patient or fire victim pays for a celebration.",
+       "source": "Motor Vehicles Act 1988, s.194E (duty on drivers)"
+      },
+      {
+       "type": "fill",
+       "prompt": "With special State permission, loudspeakers may run until ___ on a few notified festival days in a year.",
+       "options": [
+        "midnight",
+        "2 am",
+        "sunrise"
+       ],
+       "answer": 0,
+       "explain": "The State may relax the 10 pm limit only up to midnight, and only on a limited number of days it notifies. Even festive nights must end so that people can sleep.",
+       "source": "Noise Pollution Rules 2000, r.5(3)"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Your housing society wants a DJ night for a festival. What is the considerate plan?",
+       "options": [
+        "Biggest speakers facing the street",
+        "Start late so more people can join",
+        "No need to tell anyone; it is our premises",
+        "Get permission, keep volume moderate, end by 10 pm"
+       ],
+       "answer": 3,
+       "explain": "Permission, moderate volume and a firm closing time let everyone celebrate, including neighbours who are unwell, elderly or simply tired.",
+       "source": "Noise Pollution Rules 2000, r.5"
+      },
+      {
+       "type": "order",
+       "prompt": "Put the steps for a function with a sound system in order",
+       "steps": [
+        "Get written permission for the loudspeaker",
+        "Tell neighbours the approved date and timings",
+        "Keep the volume within limits during the event",
+        "Switch off the sound system by 10 pm"
+       ],
+       "explain": "Permission first, then information, then restraint. Neighbours who know what to expect, and when it will end, are spared a sleepless night.",
+       "source": "Noise Pollution Rules 2000, r.5"
+      }
+     ]
+    },
+    {
+     "title": "Clean air habits",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "What does a valid PUC certificate show about your vehicle?",
+       "options": [
+        "That its insurance is paid",
+        "That its emissions are within the permitted limits",
+        "That it has passed a speed test",
+        "That its road tax is paid"
+       ],
+       "answer": 1,
+       "explain": "Pollution Under Control means the exhaust has been tested. A well-tuned engine puts less soot into the air that everyone on the street breathes.",
+       "source": "Central Motor Vehicles Rules 1989, r.115"
+      },
+      {
+       "type": "tf",
+       "prompt": "Fitting a modified silencer to make your motorcycle louder is legal because it is your own vehicle.",
+       "answer": 1,
+       "explain": "False. Vehicles must have a proper silencer and meet noise standards. A loud exhaust startles the elderly, wakes infants and can panic other road users.",
+       "source": "Central Motor Vehicles Rules 1989, r.120"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You stop at a red light and the countdown timer shows 90 seconds. What do you do?",
+       "options": [
+        "Keep revving so you can take off fast",
+        "Creep forward past the stop line",
+        "Switch off the engine until it is about to turn green"
+       ],
+       "answer": 2,
+       "explain": "An idling engine burns fuel and pumps fumes into the faces of riders, pedestrians and traffic police at the junction. Switching off saves money too.",
+       "source": "Good practice"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Which horn is not allowed on a private vehicle?",
+       "options": [
+        "The standard horn fitted by the maker",
+        "A horn used only to warn of danger",
+        "A multi-toned or shrill pressure horn",
+        "A horn that has been tested and works"
+       ],
+       "answer": 2,
+       "explain": "Multi-toned horns and horns that give a harsh, shrill, loud or alarming noise are prohibited. They can damage hearing and frighten people into accidents.",
+       "source": "Central Motor Vehicles Rules 1989, r.119"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each zone to its daytime ambient noise limit",
+       "pairs": [
+        {
+         "left": "Industrial area",
+         "right": "75 dB(A)"
+        },
+        {
+         "left": "Commercial area",
+         "right": "65 dB(A)"
+        },
+        {
+         "left": "Residential area",
+         "right": "55 dB(A)"
+        },
+        {
+         "left": "Silence zone",
+         "right": "50 dB(A)"
+        }
+       ],
+       "explain": "The limits get stricter where people live, heal and learn. Knowing your zone helps you judge what is fair to those around you.",
+       "source": "Noise Pollution Rules 2000, Schedule"
+      },
+      {
+       "type": "fill",
+       "prompt": "In a residential area, the night-time ambient noise limit is ___ dB(A).",
+       "options": [
+        "45",
+        "65",
+        "85"
+       ],
+       "answer": 0,
+       "explain": "45 dB(A) is about the level of a quiet room. Sound sleep is not a luxury; it protects the health of children, the elderly and working people.",
+       "source": "Noise Pollution Rules 2000, Schedule"
+      },
+      {
+       "type": "mcq",
+       "prompt": "A banquet hall near your home plays very loud music well past 10 pm, and a polite request has not helped. What next?",
+       "options": [
+        "Play louder music back at them",
+        "Cut their power supply",
+        "Put up with it; nothing can be done",
+        "Complain to the police on 112 or the pollution control board"
+       ],
+       "answer": 3,
+       "explain": "The Rules let anyone complain to the authority about excessive noise. Using the proper channel protects the whole neighbourhood without a quarrel.",
+       "source": "Noise Pollution Rules 2000, r.7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shared",
+   "title": "Shared spaces",
+   "blurb": "Parks, monuments, queues and societies work best when each of us takes a little care.",
+   "lessons": [
+    {
+     "title": "Everyday courtesy",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "You reach a ticket counter where several people are already waiting. What is the fair thing to do?",
+       "options": [
+        "Go straight to the window",
+        "Ask a friend in front to buy yours",
+        "Join the end of the queue",
+        "Stand beside the first person"
+       ],
+       "answer": 2,
+       "explain": "A queue treats everyone's time as equal. Joining at the end spares elders, children and tired commuters the pushing and arguments that queue-jumping causes.",
+       "source": "Good practice"
+      },
+      {
+       "type": "tf",
+       "prompt": "When a lift or metro door opens, it is polite to let people come out before you step in.",
+       "answer": 0,
+       "explain": "True. Letting people exit first makes boarding quicker and safer for everyone, especially elders, children and people carrying luggage.",
+       "source": "Good practice"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are the last person leaving a classroom and the fans and lights are still on. What do you do?",
+       "options": [
+        "Switch them off before you leave",
+        "Leave them, someone else will do it",
+        "Leave them on so the room stays cool"
+       ],
+       "answer": 0,
+       "explain": "Switching off takes two seconds and saves electricity that everyone pays for. Small habits like this keep bills and power cuts down for all.",
+       "source": "Good practice"
+      },
+      {
+       "type": "mcq",
+       "prompt": "You finish a snack on the beach and there is no dustbin nearby. What is the best thing to do with the wrapper?",
+       "options": [
+        "Bury it in the sand",
+        "Carry it with you until you find a bin",
+        "Leave it near the water for the tide",
+        "Tuck it under a bench"
+       ],
+       "answer": 1,
+       "explain": "Litter left on beaches and in parks harms animals and spoils the place for the next family. Carrying your waste to a bin keeps shared spaces clean.",
+       "source": "Solid Waste Management Rules 2026"
+      },
+      {
+       "type": "fill",
+       "prompt": "A dripping tap can waste many litres of water every day, so it should be repaired ___.",
+       "options": [
+        "only in summer",
+        "when guests come",
+        "promptly"
+       ],
+       "answer": 2,
+       "explain": "Water is a shared and limited resource. Fixing leaks quickly means more water for your neighbours and less strain in the dry months.",
+       "source": "Good practice"
+      },
+      {
+       "type": "scenario",
+       "prompt": "At a medical shop, someone walks past the waiting line and stands right at the counter. What do you do?",
+       "options": [
+        "Push ahead of them to make a point",
+        "Politely tell them where the queue ends",
+        "Shout at them in front of everyone"
+       ],
+       "answer": 1,
+       "explain": "A calm, polite reminder usually works and keeps the peace. People may simply not have noticed the line; courtesy protects everyone's dignity.",
+       "source": "Good practice"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Which of these is the right way to enjoy a public park?",
+       "options": [
+        "Plucking flowers to take home",
+        "Playing music on a loud speaker",
+        "Leaving leftover food on the walking path",
+        "Using the paths and putting waste in the bins"
+       ],
+       "answer": 3,
+       "explain": "Parks belong to everyone. Keeping plants unharmed, noise low and paths clean lets walkers, children and elders all enjoy the same space in peace.",
+       "source": "Good practice"
+      }
+     ]
+    },
+    {
+     "title": "Good neighbours",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Where should you park your vehicle in a housing society?",
+       "options": [
+        "In your own allotted slot",
+        "In any empty slot you find",
+        "In front of the main gate",
+        "Next to the fire exit, briefly"
+       ],
+       "answer": 0,
+       "explain": "Using only your own slot avoids daily quarrels and keeps gates and driveways clear, so an ambulance or fire engine can enter when it is needed.",
+       "source": "Good practice"
+      },
+      {
+       "type": "tf",
+       "prompt": "Smoking is allowed inside a public place like a bus stand or hospital as long as you stand near the door.",
+       "answer": 1,
+       "explain": "False. The central tobacco law bans smoking in public places. Second-hand smoke harms children, elders and patients who did not choose to breathe it.",
+       "source": "COTPA 2003, s.4"
+      },
+      {
+       "type": "scenario",
+       "prompt": "While you are walking your dog, it dirties the footpath inside your society. What do you do?",
+       "options": [
+        "Walk on quickly before anyone sees",
+        "Cover it with some leaves",
+        "Pick it up with a bag and put it in a bin"
+       ],
+       "answer": 2,
+       "explain": "Cleaning up after your pet keeps paths hygienic for children and elders, and keeps neighbours friendly towards pets and their owners.",
+       "source": "Good practice"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each shared area in a housing society to the right courtesy.",
+       "pairs": [
+        {
+         "left": "Lift",
+         "right": "Let people come out first"
+        },
+        {
+         "left": "Staircase and corridor",
+         "right": "Keep clear of shoes and boxes"
+        },
+        {
+         "left": "Parking area",
+         "right": "Use only your own slot"
+        },
+        {
+         "left": "Overhead water tank",
+         "right": "Report overflow or leaks quickly"
+        }
+       ],
+       "explain": "Common areas are everyone's. Clear stairs are a fire escape route, and saved water and orderly parking spare all residents daily trouble.",
+       "source": "Good practice"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Your family wants to put up a tent on the public road outside your house for a function. What is the right approach?",
+       "options": [
+        "Just put it up; it is only one day",
+        "Block the road at night when traffic is low",
+        "Use a hall, or get permission and keep a lane clear",
+        "Ask neighbours to park elsewhere and close the road"
+       ],
+       "answer": 2,
+       "explain": "Roads are for everyone, including ambulances and fire engines. Obstructing a public way without permission is an offence and can cost someone precious minutes.",
+       "source": "Bharatiya Nyaya Sanhita 2023, s.285"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You see some children throwing stones at a street dog sleeping near your lane. What do you do?",
+       "options": [
+        "Gently stop them and explain that hurting animals is wrong",
+        "Join in so the dog goes away",
+        "Ignore it; it is not your dog"
+       ],
+       "answer": 0,
+       "explain": "Cruelty to any animal is an offence, and compassion for living creatures is a Fundamental Duty. Frightened, injured animals are also more likely to bite.",
+       "source": "Prevention of Cruelty to Animals Act 1960, s.11"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Under the central tobacco law (COTPA 2003), in which of these places is smoking prohibited?",
+       "options": [
+        "Inside your own home",
+        "On your own farm field",
+        "On your private terrace",
+        "In a hospital, school or railway waiting room"
+       ],
+       "answer": 3,
+       "explain": "Public places are smoke-free so that others are not forced to breathe smoke. Under the central Act the fine for smoking in a public place is up to Rs 200.",
+       "source": "COTPA 2003, s.4 and s.21"
+      }
+     ]
+    },
+    {
+     "title": "Protecting shared heritage",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Scratching your name on the wall of a centrally protected monument is:",
+       "options": [
+        "Allowed if the writing is small",
+        "A punishable offence under the monuments law",
+        "Fine if you paid for the entry ticket",
+        "Allowed on the outer walls only"
+       ],
+       "answer": 1,
+       "explain": "Monuments have survived for centuries and cannot be replaced. Defacing them is an offence, and it takes away something that belongs to every future visitor.",
+       "source": "AMASR Act 1958, s.30"
+      },
+      {
+       "type": "tf",
+       "prompt": "Public buses, benches and street lights are paid for with public money, so damaging them harms everyone.",
+       "answer": 0,
+       "explain": "True. Repairs come out of taxes that could have built schools or clinics, and a broken bus or street light makes daily life less safe for all of us.",
+       "source": "Constitution of India, Article 51A(i)"
+      },
+      {
+       "type": "fill",
+       "prompt": "Under the central monuments law, defacing a protected monument can bring up to ___ years in jail, a fine up to Rs 1 lakh, or both.",
+       "options": [
+        "2",
+        "7",
+        "10"
+       ],
+       "answer": 0,
+       "explain": "The central Act allows up to 2 years' imprisonment, a fine up to Rs 1 lakh, or both. The law is strict because damage to heritage is usually permanent.",
+       "source": "AMASR Act 1958, s.30 (as amended in 2010)"
+      },
+      {
+       "type": "scenario",
+       "prompt": "At an old fort, your friend takes out a key to carve both your initials on a wall. What do you do?",
+       "options": [
+        "Let it happen; many names are already there",
+        "Carve yours in a hidden corner instead",
+        "Ask your friend to stop and suggest taking a photo instead"
+       ],
+       "answer": 2,
+       "explain": "A photo keeps the memory without harming the wall. One friendly word from you can protect a monument that millions of others also want to see.",
+       "source": "AMASR Act 1958, s.30"
+      },
+      {
+       "type": "mcq",
+       "prompt": "During a protest, a few people start breaking bus windows. Which central law makes this a serious offence?",
+       "options": [
+        "Right to Information Act 2005",
+        "Consumer Protection Act 2019",
+        "Prevention of Damage to Public Property Act 1984",
+        "COTPA 2003"
+       ],
+       "answer": 2,
+       "explain": "Peaceful protest is a right; destroying public property is a crime that can bring up to 5 years in jail and a fine. It also hurts the commuters who rely on that bus.",
+       "source": "Prevention of Damage to Public Property Act 1984, s.3"
+      },
+      {
+       "type": "order",
+       "prompt": "You notice a street light pole in the park giving off sparks. Put these steps in order.",
+       "steps": [
+        "Move to a safe distance from the pole",
+        "Warn people nearby to stay away",
+        "Report it to the electricity or municipal helpline",
+        "Follow up with the complaint number if it is not fixed"
+       ],
+       "explain": "Your own safety comes first, then other people's, then the report. Following up makes sure the danger is actually removed for children playing nearby.",
+       "source": "Good practice"
+      },
+      {
+       "type": "scenario",
+       "prompt": "The overhead tank in your building overflows every morning for several minutes. What do you do?",
+       "options": [
+        "Enjoy it; the plants get watered",
+        "Tell the society office and suggest an auto cut-off switch",
+        "Wait for someone else to complain"
+       ],
+       "answer": 1,
+       "explain": "Hundreds of litres can be lost every day from one overflowing tank. Reporting it saves water and pumping costs that every family in the building shares.",
+       "source": "Good practice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "title": "Emergencies and helping",
+   "blurb": "Know the numbers, stay calm, and be the person who helps when it matters most.",
+   "lessons": [
+    {
+     "title": "Numbers to remember",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Which single emergency number connects you to police, fire and ambulance help anywhere in India?",
+       "options": [
+        "100 only",
+        "1915",
+        "14567",
+        "112"
+       ],
+       "answer": 3,
+       "explain": "112 is India's single emergency number. Remembering one number saves precious seconds when you are frightened or in a hurry.",
+       "source": "Emergency Response Support System (112)"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each helpline number to the help it gives.",
+       "pairs": [
+        {
+         "left": "108",
+         "right": "Ambulance"
+        },
+        {
+         "left": "101",
+         "right": "Fire brigade"
+        },
+        {
+         "left": "1098",
+         "right": "Child in distress"
+        },
+        {
+         "left": "181",
+         "right": "Women's helpline"
+        }
+       ],
+       "explain": "Each helpline has trained people for one kind of trouble. 108 is the ambulance number in most states; if you are unsure or forget, 112 works for any emergency everywhere.",
+       "source": "Government of India helplines"
+      },
+      {
+       "type": "tf",
+       "prompt": "Making a prank call to 112 or 108 is harmless fun.",
+       "answer": 1,
+       "explain": "False. Every fake call keeps a line and a vehicle busy while someone with a real emergency waits. It can also lead to police action against the caller.",
+       "source": "Good practice"
+      },
+      {
+       "type": "scenario",
+       "prompt": "At a bus stand you meet an elderly man who seems lost and says he has nobody to look after him. What do you do?",
+       "options": [
+        "Walk away; it is a family matter",
+        "Call Elderline 14567 and stay with him till help is arranged",
+        "Give him money and leave quickly"
+       ],
+       "answer": 1,
+       "explain": "Elderline 14567 is the national helpline for senior citizens and can arrange guidance and support. If he is in immediate danger, call 112.",
+       "source": "Elderline 14567, Ministry of Social Justice and Empowerment"
+      },
+      {
+       "type": "fill",
+       "prompt": "To report an online financial fraud, call the national cyber-crime helpline ___.",
+       "options": [
+        "1915",
+        "1930",
+        "1098",
+        "101"
+       ],
+       "answer": 1,
+       "explain": "1930 is the national cyber-fraud helpline. Calling quickly gives banks a chance to freeze the stolen money before it is withdrawn.",
+       "source": "Indian Cyber Crime Coordination Centre (I4C), MHA"
+      },
+      {
+       "type": "mcq",
+       "prompt": "A shop sold you a faulty mixer and refuses to replace or repair it. Which helpline can guide you?",
+       "options": [
+        "1915, the National Consumer Helpline",
+        "101",
+        "1098",
+        "14567"
+       ],
+       "answer": 0,
+       "explain": "The National Consumer Helpline (1915) advises you and takes up your complaint with the company, so you need not fight an unfair seller alone.",
+       "source": "National Consumer Helpline, Department of Consumer Affairs"
+      },
+      {
+       "type": "mcq",
+       "prompt": "When you call an emergency number, what should you tell the operator first?",
+       "options": [
+        "Your opinion on who is at fault",
+        "Your full family details",
+        "The exact location and what has happened",
+        "That you will call back later"
+       ],
+       "answer": 2,
+       "explain": "Location and the type of emergency let the operator send the right help at once. Clear, calm information can save minutes for the person in danger.",
+       "source": "Good practice"
+      }
+     ]
+    },
+    {
+     "title": "Fire and gas safety",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "You smell cooking gas in the kitchen. What must you NOT do?",
+       "options": [
+        "Open the windows",
+        "Turn off the regulator",
+        "Take everyone outside",
+        "Switch any light or fan on or off"
+       ],
+       "answer": 3,
+       "explain": "A tiny spark from a switch or match can ignite leaked gas. Leaving switches untouched keeps your family and the neighbours safe from an explosion.",
+       "source": "LPG safety guidelines of oil marketing companies"
+      },
+      {
+       "type": "order",
+       "prompt": "You smell an LPG leak at home. Put these steps in order.",
+       "steps": [
+        "Turn off the regulator and burner knobs",
+        "Open doors and windows as everyone leaves",
+        "Once outside, call the LPG helpline 1906",
+        "Go back in only after the mechanic says it is safe"
+       ],
+       "explain": "Cut the gas, air the house as you leave, call from outside where a phone cannot ignite the gas, and return only when it is declared safe. This protects family and neighbours.",
+       "source": "LPG safety guidelines of oil marketing companies"
+      },
+      {
+       "type": "tf",
+       "prompt": "During a building fire, the lift is the fastest and safest way out.",
+       "answer": 1,
+       "explain": "False. Power can fail and trap you inside a lift filling with smoke. Use the stairs, which is why staircases must always be kept clear.",
+       "source": "National Building Construction Standards 2026 (SP 7:2026), Part F, cl. 4.2.2"
+      },
+      {
+       "type": "scenario",
+       "prompt": "While frying, the oil in the kadhai suddenly catches fire. What do you do?",
+       "options": [
+        "Turn off the gas and cover the kadhai with a lid",
+        "Pour a mug of water on it",
+        "Carry the burning kadhai to the sink"
+       ],
+       "answer": 0,
+       "explain": "A lid cuts off air and the flame dies. Water on burning oil makes it splash and spread, which can badly burn you and others in the kitchen.",
+       "source": "Fire safety good practice"
+      },
+      {
+       "type": "fill",
+       "prompt": "The emergency helpline for an LPG cylinder leak is ___.",
+       "options": [
+        "1915",
+        "14567",
+        "1906",
+        "1930"
+       ],
+       "answer": 2,
+       "explain": "1906 is the round-the-clock LPG leak helpline. A trained mechanic can make the cylinder safe before a small leak becomes a danger to the whole building.",
+       "source": "LPG Emergency Helpline 1906, Ministry of Petroleum and Natural Gas"
+      },
+      {
+       "type": "mcq",
+       "prompt": "If your clothes catch fire, what should you do?",
+       "options": [
+        "Run fast to find water",
+        "Stop, drop to the ground and roll",
+        "Wave your arms to put it out",
+        "Stand still and call for help"
+       ],
+       "answer": 1,
+       "explain": "Running fans the flames. Stopping, dropping and rolling smothers the fire and protects your face, which can prevent serious burns.",
+       "source": "Fire safety good practice"
+      },
+      {
+       "type": "scenario",
+       "prompt": "The fire alarm rings and the corridor of your building is filling with smoke. What do you do?",
+       "options": [
+        "Go back to collect your valuables",
+        "Wait in the lift lobby for the lift",
+        "Stay low, cover your nose with a cloth and use the stairs"
+       ],
+       "answer": 2,
+       "explain": "Smoke rises, so cleaner air is near the floor. Leaving at once by the stairs keeps you safe and keeps the way clear for firefighters. Call 101 once outside.",
+       "source": "Fire safety good practice"
+      }
+     ]
+    },
+    {
+     "title": "At a road crash",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "What is the \"golden hour\" after a serious road injury?",
+       "options": [
+        "The first hour, when quick treatment is most likely to save life",
+        "The hour when traffic is lightest",
+        "The time allowed to file an insurance claim",
+        "The hour after the police arrive"
+       ],
+       "answer": 0,
+       "explain": "Most lives are saved when treatment begins within the first hour after a serious injury. That is why a bystander's quick call matters so much.",
+       "source": "Motor Vehicles Act 1988, s.2(12A)"
+      },
+      {
+       "type": "tf",
+       "prompt": "A bystander who helps a crash victim in good faith can be forced to give personal details and become a witness.",
+       "answer": 1,
+       "explain": "False. A Good Samaritan cannot be forced to share personal details or be a witness, and is protected from liability. The law wants people to help without fear.",
+       "source": "Motor Vehicles Act 1988, s.134A; Good Samaritan Rules 2020"
+      },
+      {
+       "type": "scenario",
+       "prompt": "A biker has been hit and is lying on the road. A crowd has gathered and some people are filming. What do you do?",
+       "options": [
+        "Record a video to post later",
+        "Call 112 or 108 and help keep the area safe and clear",
+        "Drive on, since many people are already there"
+       ],
+       "answer": 1,
+       "explain": "Everyone often assumes someone else has called. Your call starts the help. Filming delays aid and takes away an injured person's dignity.",
+       "source": "Motor Vehicles Act 1988, s.134A"
+      },
+      {
+       "type": "order",
+       "prompt": "You are first to reach a road crash. Put these steps in order.",
+       "steps": [
+        "Make sure you are safe from passing traffic",
+        "Call 112 or 108 and give the exact location",
+        "Give basic help, such as pressing on a bleeding wound",
+        "Stay until help arrives and tell them what you saw"
+       ],
+       "explain": "You cannot help if you are hit too. Then call, then give simple first aid, then hand over. Avoid moving the injured person unless there is danger.",
+       "source": "Good Samaritan Rules 2020; first-aid good practice"
+      },
+      {
+       "type": "mcq",
+       "prompt": "An ambulance with its siren on is behind you in traffic. What should you do?",
+       "options": [
+        "Speed up and stay ahead of it",
+        "Follow close behind it to save time",
+        "Stop exactly where you are",
+        "Move to the side and let it pass"
+       ],
+       "answer": 3,
+       "explain": "A few seconds of space can save a life. Under the central Act, not giving way brings a Rs 10,000 penalty the first time; a repeat can mean up to 6 months in jail, a fine up to Rs 10,000, or both.",
+       "source": "Motor Vehicles Act 1988, s.194E (as amended 2026)"
+      },
+      {
+       "type": "mcq",
+       "prompt": "You take a crash victim to hospital as a Good Samaritan. What can the hospital NOT do?",
+       "options": [
+        "Start emergency treatment",
+        "Demand payment from you or detain you",
+        "Inform the police about the accident",
+        "Ask if you wish to share your name"
+       ],
+       "answer": 1,
+       "explain": "A Good Samaritan cannot be asked to pay or made to stay back. Sharing your name is your choice. This protection exists so helpers are never punished.",
+       "source": "Good Samaritan Rules 2020"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Why should people not crowd around an accident scene?",
+       "options": [
+        "It blocks the ambulance and takes away the victim's privacy",
+        "It is bad luck",
+        "The police will fine everyone watching",
+        "Only doctors are allowed to look"
+       ],
+       "answer": 0,
+       "explain": "Crowds slow down ambulances and leave the injured without air, space or dignity. If you are not helping, the kindest thing is to make room.",
+       "source": "Good practice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "digital",
+   "title": "Digital good sense",
+   "blurb": "Protect your money, your privacy and other people's peace when you are on your phone.",
+   "lessons": [
+    {
+     "title": "Guard your secrets",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Who is it safe to share your OTP or UPI PIN with?",
+       "options": [
+        "A bank officer who calls you",
+        "A courier delivery agent",
+        "Nobody at all",
+        "A customer-care number found online"
+       ],
+       "answer": 2,
+       "explain": "Banks and genuine companies never ask for your OTP or PIN. They are the final lock on your money, so keeping them secret protects your savings.",
+       "source": "RBI customer awareness advisories"
+      },
+      {
+       "type": "tf",
+       "prompt": "On UPI, you enter your PIN to send money or to check your balance, but never to receive money.",
+       "answer": 0,
+       "explain": "True. Sending money and checking your balance need your UPI PIN; receiving money never does. Anyone asking you to enter it to \"receive\" money is trying to take yours.",
+       "source": "NPCI UPI safety guidelines; RBI BE(A)WARE booklet"
+      },
+      {
+       "type": "scenario",
+       "prompt": "A caller says he is from your bank, your KYC has expired, and your card will be blocked unless you read out the OTP. What do you do?",
+       "options": [
+        "Hang up and call the number printed on your card",
+        "Read out the OTP quickly to avoid blocking",
+        "Share only half the OTP to be safe"
+       ],
+       "answer": 0,
+       "explain": "Fraudsters create panic so you act without thinking. Calling the bank on its official number yourself is the safe way to check any such claim.",
+       "source": "RBI customer awareness advisories"
+      },
+      {
+       "type": "fill",
+       "prompt": "A strong password is long and mixes letters, numbers and ___.",
+       "options": [
+        "your birth date",
+        "symbols",
+        "your own name"
+       ],
+       "answer": 1,
+       "explain": "Names and birth dates are easy to guess. A long mix of letters, numbers and symbols keeps strangers out of your accounts and your family's information.",
+       "source": "CERT-In cyber safety guidance"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What does 2-step verification do for your account?",
+       "options": [
+        "Makes your internet faster",
+        "Removes the need for a password",
+        "Shares your password with a friend for backup",
+        "Asks for a second proof, so a stolen password is not enough"
+       ],
+       "answer": 3,
+       "explain": "With 2-step verification, a thief needs both your password and your phone or code. That extra step blocks most account takeovers.",
+       "source": "CERT-In cyber safety guidance"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are selling an old cycle online. The buyer sends a QR code and says, \"Scan this to receive the payment.\" What do you do?",
+       "options": [
+        "Scan it and enter your PIN",
+        "Scan it but enter a small amount first",
+        "Refuse, and ask them to pay to your UPI ID or number"
+       ],
+       "answer": 2,
+       "explain": "Scanning a QR code and entering your PIN always sends money out. To receive money you only need to share your UPI ID or number.",
+       "source": "NPCI UPI safety guidelines"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Which of these is the safest password habit?",
+       "options": [
+        "A different password for each important account",
+        "One easy password for everything",
+        "Writing the password on the back of your phone",
+        "Sharing it in the family chat group"
+       ],
+       "answer": 0,
+       "explain": "If one website leaks your password, different passwords keep your bank, email and other accounts safe from the same thief.",
+       "source": "CERT-In cyber safety guidance"
+      }
+     ]
+    },
+    {
+     "title": "Spot the scam",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "Someone on a video call, dressed as a police officer, says you are under \"digital arrest\". What is this?",
+       "options": [
+        "A new court procedure",
+        "A scam; no such thing exists in Indian law",
+        "A routine police check",
+        "A step in bank KYC"
+       ],
+       "answer": 1,
+       "explain": "There is no \"digital arrest\" in Indian law. Real agencies do not arrest or question people over video calls. Disconnect and report it on 1930.",
+       "source": "I4C, Ministry of Home Affairs advisory"
+      },
+      {
+       "type": "tf",
+       "prompt": "A real police or CBI officer may ask you on a call to move your money to a \"safe account\" for checking.",
+       "answer": 1,
+       "explain": "False. No government agency asks citizens to transfer money for verification. This lie has cost families their life savings; hang up and tell someone you trust.",
+       "source": "I4C, Ministry of Home Affairs advisory"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You realise that Rs 20,000 left your account ten minutes ago through a fraud link. What do you do?",
+       "options": [
+        "Wait a few days to see if it comes back",
+        "Call 1930 at once and inform your bank",
+        "Keep quiet out of embarrassment"
+       ],
+       "answer": 1,
+       "explain": "Speed matters most: an early report gives banks a chance to freeze the money. Anyone can be cheated, so there is no shame in reporting.",
+       "source": "I4C, Ministry of Home Affairs; cybercrime.gov.in"
+      },
+      {
+       "type": "order",
+       "prompt": "You have lost money in an online fraud. Put these steps in order.",
+       "steps": [
+        "Call 1930 right away with the transaction details",
+        "Note the acknowledgement number you are given",
+        "Complete the complaint on cybercrime.gov.in",
+        "Follow up with your bank and the police using that number"
+       ],
+       "explain": "The 1930 call starts the effort to freeze the stolen money and gives you an acknowledgement number. Completing the complaint online puts it on record so police and banks can act.",
+       "source": "I4C, Ministry of Home Affairs; cybercrime.gov.in"
+      },
+      {
+       "type": "mcq",
+       "prompt": "A message says \"Enter your UPI PIN to claim Rs 500 cashback\". What happens if you enter your PIN on the payment screen?",
+       "options": [
+        "Money goes out of your account",
+        "You receive Rs 500",
+        "Nothing happens",
+        "Your account is verified"
+       ],
+       "answer": 0,
+       "explain": "Entering your UPI PIN approves a payment out of your account. Genuine cashback and refunds never need your PIN, so decline and report the sender.",
+       "source": "NPCI UPI safety guidelines"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What does a masked Aadhaar show?",
+       "options": [
+        "No name or photo",
+        "Only your address",
+        "A new temporary Aadhaar number",
+        "Only the last 4 digits of your Aadhaar number"
+       ],
+       "answer": 3,
+       "explain": "A masked Aadhaar hides the first 8 digits, so your identity can be checked without revealing the full number. It lowers the risk of misuse.",
+       "source": "UIDAI"
+      },
+      {
+       "type": "scenario",
+       "prompt": "A hotel asks for a copy of your Aadhaar at check-in. What do you do?",
+       "options": [
+        "Refuse to show any identity proof",
+        "Give a masked Aadhaar, or offer QR-code verification",
+        "Send a photo of the full card to the clerk's personal number"
+       ],
+       "answer": 1,
+       "explain": "Hotels do need to check identity. A masked Aadhaar or a QR-code check does that without exposing your full number; full copies lying around can be misused.",
+       "source": "UIDAI"
+      }
+     ]
+    },
+    {
+     "title": "Kind and careful online",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "You receive a shocking message that says \"Forward to everyone!\". What should you do first?",
+       "options": [
+        "Forward it to be on the safe side",
+        "Add a few more details and forward it",
+        "Check it against a trusted or official source",
+        "Post it on your status"
+       ],
+       "answer": 2,
+       "explain": "False messages spread fear and have led to real harm. If you cannot confirm it from an official source such as PIB Fact Check, do not forward it.",
+       "source": "PIB Fact Check; good practice"
+      },
+      {
+       "type": "tf",
+       "prompt": "It is fine to post a friend's photo or phone number online without asking, as long as you mean well.",
+       "answer": 1,
+       "explain": "False. A person's photo and details are theirs to share. Posting without consent can expose them to harassment, fraud or embarrassment.",
+       "source": "Good practice; consent principle of the DPDP Act 2023"
+      },
+      {
+       "type": "scenario",
+       "prompt": "Your family group gets a photo of a man with the message \"Child-lifter seen in our area, share fast!\". What do you do?",
+       "options": [
+        "Forward it to all your groups",
+        "Print the photo and paste it in the market",
+        "Do not forward it; say it is unverified and ask the police if worried"
+       ],
+       "answer": 2,
+       "explain": "Rumours like this have led crowds to attack innocent people. Not forwarding protects a stranger's life; the police on 112 can check a real concern.",
+       "source": "Bharatiya Nyaya Sanhita 2023, s.353"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each situation to the considerate habit.",
+       "pairs": [
+        {
+         "left": "Watching videos on a train",
+         "right": "Use earphones"
+        },
+        {
+         "left": "Phone call in a waiting room",
+         "right": "Speak softly, speaker off"
+        },
+        {
+         "left": "An unverified forward",
+         "right": "Check first, or do not share"
+        },
+        {
+         "left": "A friend's photo",
+         "right": "Ask before you post"
+        }
+       ],
+       "explain": "Shared spaces, online and offline, stay peaceful when we keep our noise to ourselves and treat other people's information as theirs.",
+       "source": "Good practice"
+      },
+      {
+       "type": "mcq",
+       "prompt": "A classmate is getting abusive messages from an account online. What is the best way to help?",
+       "options": [
+        "Reply with abuse from your own account",
+        "Help them save proof, block and report the account",
+        "Share the messages widely for sympathy",
+        "Tell them to leave the internet"
+       ],
+       "answer": 1,
+       "explain": "Screenshots, blocking and reporting on the platform or cybercrime.gov.in stop the abuse without making it worse. Standing by someone reduces their fear.",
+       "source": "cybercrime.gov.in; Information Technology Act 2000"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Which of these can be punishable under Indian law?",
+       "options": [
+        "Knowingly spreading a false rumour that causes public alarm",
+        "Politely disagreeing with a post",
+        "Sharing an official government advisory",
+        "Muting a noisy chat group"
+       ],
+       "answer": 0,
+       "explain": "Free speech does not cover knowingly false rumours that cause public fear. The law protects people from panic and violence set off by lies.",
+       "source": "Bharatiya Nyaya Sanhita 2023, s.353"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are in a crowded metro coach and want to watch cricket highlights on your phone. What do you do?",
+       "options": [
+        "Use earphones",
+        "Play it on speaker at low volume",
+        "Play it loudly so others can enjoy too"
+       ],
+       "answer": 0,
+       "explain": "Others in the coach may be tired, unwell or on a call. Earphones let you enjoy the match without taking away anyone else's peace.",
+       "source": "Good practice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "citizen",
+   "title": "Citizen's rights and duties",
+   "blurb": "Know your rights, do your duties, and help keep public life fair for everyone.",
+   "lessons": [
+    {
+     "title": "Everyday citizen",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "From what age can an Indian citizen vote in elections?",
+       "options": [
+        "16",
+        "21",
+        "25",
+        "18"
+       ],
+       "answer": 3,
+       "explain": "Every citizen aged 18 or above can register and vote. Each vote counts equally, which is how ordinary people shape the government.",
+       "source": "Constitution of India, Article 326"
+      },
+      {
+       "type": "tf",
+       "prompt": "The MRP printed on a packet already includes all taxes.",
+       "answer": 0,
+       "explain": "True. MRP means Maximum Retail Price inclusive of all taxes, so a shop cannot add anything on top. This protects every buyer from overcharging.",
+       "source": "Legal Metrology (Packaged Commodities) Rules 2011"
+      },
+      {
+       "type": "scenario",
+       "prompt": "A shop asks Rs 25 for a water bottle with MRP Rs 20, calling the extra a \"cooling charge\". What do you do?",
+       "options": [
+        "Pay the extra; it is only Rs 5",
+        "Politely point to the MRP and offer to pay only that",
+        "Argue loudly and throw the bottle down"
+       ],
+       "answer": 1,
+       "explain": "Charging above MRP is not allowed. A calm reminder usually works, and if it does not, the National Consumer Helpline 1915 can take it up.",
+       "source": "Legal Metrology (Packaged Commodities) Rules 2011"
+      },
+      {
+       "type": "fill",
+       "prompt": "When the National Anthem is sung or played, people present should ___ as a mark of respect.",
+       "options": [
+        "keep walking",
+        "clap along",
+        "stand at attention"
+       ],
+       "answer": 2,
+       "explain": "Standing at attention for the Anthem's 52 seconds is a simple, shared way of honouring the country and everyone who has served it.",
+       "source": "Ministry of Home Affairs orders relating to the National Anthem"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Why is it a good habit to ask for a bill for whatever you buy?",
+       "options": [
+        "It is your proof for a replacement, refund or complaint",
+        "It makes the item cheaper",
+        "It is needed only for costly items",
+        "Shops give better service to those who ask"
+       ],
+       "answer": 0,
+       "explain": "A bill proves what you bought, where and for how much. It protects you if the product is faulty and helps ensure the tax you paid reaches the government.",
+       "source": "Consumer Protection Act 2019"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Why does paying your taxes honestly matter?",
+       "options": [
+        "It only helps government officers",
+        "It is optional for small earners who owe tax",
+        "It pays for roads, schools, hospitals and safety for all",
+        "It matters only for big companies"
+       ],
+       "answer": 2,
+       "explain": "Taxes fund the public services everyone uses every day. When each person pays their fair share, the burden does not fall unfairly on others.",
+       "source": "Income-tax and GST laws"
+      },
+      {
+       "type": "scenario",
+       "prompt": "A new classmate from another state speaks a different language at home, and a few students tease her about it. What do you do?",
+       "options": [
+        "Laugh along so you fit in",
+        "Stay out of it completely",
+        "Include her and ask the others to stop"
+       ],
+       "answer": 2,
+       "explain": "Promoting harmony across language, region and religion is a Fundamental Duty. A small act of welcome can change someone's whole experience of a new place.",
+       "source": "Constitution of India, Article 51A(e)"
+      }
+     ]
+    },
+    {
+     "title": "Vote and flag",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "What is essential for you to be able to vote at your polling station?",
+       "options": [
+        "A bank passbook",
+        "Your name on the electoral roll",
+        "A letter from a political party",
+        "A smartphone with the voter app"
+       ],
+       "answer": 1,
+       "explain": "Only people on the electoral roll can vote; you then show your EPIC or another approved photo ID. Check your name well before polling day.",
+       "source": "Representation of the People Act 1951, s.62"
+      },
+      {
+       "type": "tf",
+       "prompt": "You may take a selfie inside the voting compartment showing whom you voted for.",
+       "answer": 1,
+       "explain": "False. Photography is not allowed inside the voting compartment and your vote must stay secret. Secrecy means nobody can pressure or pay you over your choice.",
+       "source": "Conduct of Elections Rules 1961, r.49M (r.39 for ballot papers); Election Commission of India instructions"
+      },
+      {
+       "type": "scenario",
+       "prompt": "Before an election, someone offers you Rs 500 and a gift to vote for a particular candidate. What do you do?",
+       "options": [
+        "Refuse, and report it on the cVIGIL app or 1950",
+        "Take it and vote as you like anyway",
+        "Take it and ask for more for your family"
+       ],
+       "answer": 0,
+       "explain": "Giving or accepting anything for a vote is bribery, an electoral offence. A vote that is not for sale keeps leaders answerable to the people.",
+       "source": "Bharatiya Nyaya Sanhita 2023, s.170 and s.173; Representation of the People Act 1951, s.123"
+      },
+      {
+       "type": "match",
+       "prompt": "Match each election term to its meaning.",
+       "pairs": [
+        {
+         "left": "EPIC",
+         "right": "Voter photo identity card"
+        },
+        {
+         "left": "NOTA",
+         "right": "None of the Above option"
+        },
+        {
+         "left": "EVM",
+         "right": "Machine that records your vote"
+        },
+        {
+         "left": "VVPAT",
+         "right": "Paper slip to verify your vote"
+        }
+       ],
+       "explain": "Knowing these terms makes voting simple and builds trust: you can see that your vote went where you meant it to, or choose NOTA to reject all candidates.",
+       "source": "Election Commission of India"
+      },
+      {
+       "type": "mcq",
+       "prompt": "When the National Flag is displayed, which colour band must be on top?",
+       "options": [
+        "Green",
+        "White",
+        "Saffron",
+        "Blue"
+       ],
+       "answer": 2,
+       "explain": "The saffron band is always on top. Displaying the Flag upside down is disrespectful, so take a moment to check before you hoist or hang it.",
+       "source": "Flag Code of India 2002"
+      },
+      {
+       "type": "mcq",
+       "prompt": "After the 2022 amendment to the Flag Code, when may a member of the public fly the National Flag at home?",
+       "options": [
+        "Only on Republic Day and Independence Day",
+        "Only between sunrise and sunset",
+        "Only with written permission",
+        "Day and night, if displayed in the open with dignity"
+       ],
+       "answer": 3,
+       "explain": "The Flag Code now allows a member of the public to fly the Flag in the open or at home day and night. It must be clean, undamaged and treated with respect.",
+       "source": "Flag Code of India 2002 (as amended in 2022)"
+      },
+      {
+       "type": "fill",
+       "prompt": "A damaged National Flag should be disposed of in ___, with dignity.",
+       "options": [
+        "private",
+        "a roadside dustbin",
+        "a river"
+       ],
+       "answer": 0,
+       "explain": "The Flag Code says a damaged Flag should be destroyed as a whole in private, in a dignified way. It should never be left lying on the ground after an event.",
+       "source": "Flag Code of India 2002"
+      }
+     ]
+    },
+    {
+     "title": "Rights with responsibility",
+     "questions": [
+      {
+       "type": "mcq",
+       "prompt": "How many Fundamental Duties does Article 51A of the Constitution list for every citizen?",
+       "options": [
+        "11",
+        "6",
+        "10",
+        "22"
+       ],
+       "answer": 0,
+       "explain": "Article 51A lists 11 Fundamental Duties, such as respecting the Constitution, promoting harmony and protecting the environment. Rights work best alongside duties.",
+       "source": "Constitution of India, Article 51A"
+      },
+      {
+       "type": "tf",
+       "prompt": "Under the Right to Information Act, you must explain why you want the information.",
+       "answer": 1,
+       "explain": "False. An applicant need not give any reason. This lets ordinary citizens ask how public money and power are used without fear of being questioned.",
+       "source": "Right to Information Act 2005, s.6(2)"
+      },
+      {
+       "type": "fill",
+       "prompt": "A public authority must normally reply to an RTI application within ___ days.",
+       "options": [
+        "7",
+        "30",
+        "90",
+        "365"
+       ],
+       "answer": 1,
+       "explain": "The normal limit is 30 days, and 48 hours if a person's life or liberty is at stake. A fixed time limit stops citizens from being kept waiting endlessly.",
+       "source": "Right to Information Act 2005, s.7"
+      },
+      {
+       "type": "scenario",
+       "prompt": "A clerk hints that Rs 500 for \"chai-paani\" will get your certificate processed faster. What do you do?",
+       "options": [
+        "Pay it; everyone does",
+        "Offer Rs 200 instead",
+        "Refuse politely, ask for the official fee and timeline, and complain if needed"
+       ],
+       "answer": 2,
+       "explain": "Both taking and giving a bribe are offences under the central anti-corruption law. Each refusal makes the system fairer for those who cannot afford to pay.",
+       "source": "Prevention of Corruption Act 1988 (as amended in 2018)"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Which of these is a Fundamental Duty under Article 51A?",
+       "options": [
+        "To join a political party",
+        "To protect and improve the natural environment",
+        "To own a vehicle",
+        "To subscribe to a newspaper"
+       ],
+       "answer": 1,
+       "explain": "Article 51A(g) asks every citizen to protect forests, lakes, rivers and wildlife and to have compassion for living creatures. Clean surroundings benefit all.",
+       "source": "Constitution of India, Article 51A(g)"
+      },
+      {
+       "type": "mcq",
+       "prompt": "A company refuses to fix a defective product even after you complain. Where can you take the matter under consumer law?",
+       "options": [
+        "Election Commission of India",
+        "Central Information Commission",
+        "The traffic police",
+        "Consumer Disputes Redressal Commission"
+       ],
+       "answer": 3,
+       "explain": "Consumer Commissions hear complaints about defective goods and poor service, and you can file online on the e-Jagriti portal. Sellers stay fair when buyers can be heard.",
+       "source": "Consumer Protection Act 2019"
+      },
+      {
+       "type": "scenario",
+       "prompt": "Your train is very late and some passengers begin abusing and pushing the station staff. What do you do?",
+       "options": [
+        "Stay calm and use the official complaint channel",
+        "Join in so the staff act faster",
+        "Record it and encourage the crowd"
+       ],
+       "answer": 0,
+       "explain": "Staff on duty rarely cause the delay, and assaulting a public servant on duty is a crime. A written complaint gets results without anyone being hurt.",
+       "source": "Bharatiya Nyaya Sanhita 2023, s.132"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+};
