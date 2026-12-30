@@ -1129,7 +1129,7 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "Peels and food scraps are wet waste. Kept apart from dry waste, they become compost instead of rotting in a mixed heap. Public wet-waste bins are painted green.",
-       "source": "Solid Waste Management Rules 2026, r.5"
+       "source": "Solid Waste Management Rules 2026, r.5 and r.39(51)"
       },
       {
        "type": "mcq",
@@ -1348,7 +1348,7 @@ window.NAGRIK_CONTENT = {
         "Any cracker sold in a sealed box",
         "Only imported crackers",
         "Only green crackers with reduced emissions",
-        "Joined crackers (laris), as they finish quickly"
+        "Any cracker, if it is burst in an open ground"
        ],
        "answer": 2,
        "explain": "The Supreme Court allows only certified green crackers, and many places restrict or ban crackers entirely. Check local orders; smoke hits children and the elderly hardest.",
@@ -1978,8 +1978,8 @@ window.NAGRIK_CONTENT = {
        "prompt": "This sign outside a hospital or school means you may still honk, as long as you keep it short.",
        "visual": "shared-no-horn",
        "answer": 1,
-       "explain": "A horn inside a red circle with a diagonal bar means honking is prohibited here. The 100 metres around hospitals, schools and courts are silence zones, so patients can rest and students can study.",
-       "source": "Motor Vehicles (Driving) Regulations 2017, Schedule; Noise Pollution (Regulation and Control) Rules 2000"
+       "explain": "A horn inside a red circle with a diagonal bar means honking is prohibited here. States can notify silence zones around hospitals, schools and courts, so patients can rest and students can study.",
+       "source": "IRC:67 road signs code; Driving Regulations 2017, reg. 23; Noise Pollution Rules 2000, r.3 (as amended 2017)"
       },
       {
        "type": "scenario",
@@ -2336,7 +2336,7 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 3,
        "explain": "A white running figure on green marks the escape route. Notice these signs when you enter a mall, cinema or office, so you already know the way out if there is smoke.",
-       "source": "National Building Code of India 2016, Part 4 (Fire and Life Safety)"
+       "source": "National Building Construction Standards 2026 (SP 7:2026), Part F, cl. 3.5.6.4"
       },
       {
        "type": "mcq",
@@ -2350,7 +2350,7 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 1,
        "explain": "It is a manual fire-alarm call point. Breaking the glass or pressing it rings the alarm for the whole building, so everyone gets time to leave. Never use it as a prank.",
-       "source": "National Building Code of India 2016, Part 4 (Fire and Life Safety)"
+       "source": "National Building Construction Standards 2026 (SP 7:2026), Part F, cl. 3.5.6.1 and 4.9"
       },
       {
        "type": "pick",
@@ -2371,7 +2371,7 @@ window.NAGRIK_CONTENT = {
        "visual": "help-assembly-point",
        "answer": 0,
        "explain": "This sign marks the assembly point. Gathering there lets wardens count heads quickly and tell firefighters if anyone is still inside, instead of people scattering.",
-       "source": "National Building Code of India 2016, Part 4 (Fire and Life Safety)"
+       "source": "Fire safety good practice"
       },
       {
        "type": "scenario",
@@ -2464,7 +2464,7 @@ window.NAGRIK_CONTENT = {
        "type": "tf",
        "prompt": "On UPI, you enter your PIN to send money or to check your balance, but never to receive money.",
        "answer": 0,
-       "explain": "True. Sending money and checking your balance need your UPI PIN; receiving money never does. Anyone asking you to enter it to \"receive\" money is trying to take yours.",
+       "explain": "True. The PIN is for sending money or checking your balance; receiving money never needs it. Anyone asking you to enter it to \"receive\" money is trying to take yours.",
        "source": "NPCI UPI safety guidelines; RBI BE(A)WARE booklet"
       },
       {

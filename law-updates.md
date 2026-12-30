@@ -2,6 +2,70 @@
 
 Newest first. Written by the `/update-laws` command.
 
+## 2026-12-30
+
+- **Run:** started 21:52 IST, artifact updated 22:08 IST (within the 12-hour window). Scheduled run.
+- **Checked:** 200 questions that rest on a law, rule or official guidance. 192 confirmed, 7 corrected, 1 not confirmed.
+- **Laws and sources checked:** Motor Vehicles Act 1988, Central Motor Vehicles Rules 1989, Driving Regulations 2017, IRC road sign
+  and signal codes, Railways Act 1989, Metro Railways Act 2002, Rights of Persons with Disabilities Act 2016, Solid Waste
+  Management Rules 2026, Plastic, E-Waste and Battery Waste rules, Water Act 1974, Noise Pollution Rules 2000, Supreme Court
+  firecracker orders, COTPA 2003 and the 2008 smoking rules, AMASR Act 1958, Prevention of Damage to Public Property Act 1984,
+  Prevention of Cruelty to Animals Act 1960, Bharatiya Nyaya Sanhita 2023, Good Samaritan rules, National Building Construction
+  Standards 2026, the Constitution, Representation of the People Act 1951, Conduct of Elections Rules 1961, Legal Metrology
+  rules, Flag Code, National Anthem orders, RTI Act 2005, Prevention of Corruption Act 1988, Consumer Protection Act 2019,
+  RBI, UPI, UIDAI, I4C and CERT-In guidance, and the national helplines.
+
+### Changed (no answer index changed)
+
+- **air.1.0** (which crackers are allowed): replaced the wrong option about joined crackers (laris). On 30 September 2026 the
+  Supreme Court accepted a limited, conditional relaxation for "specified Next Generation Joined Green Crackers", so that
+  option was no longer plainly wrong. It now reads "Any cracker, if it is burst in an open ground".
+  https://api.sci.gov.in/supremecourt/2015/32461/32461_2015_3_23_74831_Order_30-Sep-2026.pdf
+- **clean.3.0** (bin for a banana peel): source line only. Bin colours are in r.39(51), not r.5: "storage of wet waste shall
+  be painted green".
+  https://goaprintingpress.gov.in/downloads/2627/2627-11-SI-SUG-1.pdf
+- **shared.3.3** (no-horn sign): the explanation said the 100 metres around hospitals, schools and courts are always silence
+  zones. Since 2017 an area is not one "unless notified by the State Government". The source line cited a Schedule to the
+  Driving Regulations 2017 that this run did not find; it now cites IRC:67, reg. 23 and r.3 of the Noise Rules.
+  https://indiacode.gov.in/server/api/core/bitstreams/ffb429fe-5e48-4cb1-8d50-fec711d4a7e8/content
+- **help.3.0** (exit sign), **help.3.1** (fire alarm call point), **help.3.3** (assembly point): source lines only. The
+  National Building Code 2016 (SP 7:2016) was withdrawn on 30 April 2026 and replaced by SP 7:2026.
+  https://egazette.gov.in/WriteReadData/2026/272177.pdf
+  Exit signs are in Part F cl. 3.5.6.4 ("The colour of the exit signs should be green"); call points are mentioned in
+  cl. 3.5.6.1 and alarms in cl. 4.9. No assembly point provision was found in Part F, so help.3.3 now cites good practice.
+  https://dfes.goa.gov.in/wp-content/uploads/2026/05/sp7_2026_nbcs-212-1480.pdf
+- **digital.0.1** (UPI PIN): the explanation no longer says that sending money always needs the PIN, because UPI now allows
+  "payments through smartphone fingerprint or face unlock". The balance-check wording settled on 28 December is kept.
+  https://www.pib.gov.in/PressReleasePage.aspx?PRID=2302664
+
+### Not confirmed (left as written)
+
+- **road.3.2** (no-parking sign): the app shows a black P struck out by a red bar. The official documents opened show the older
+  blue disc with one red bar. The current code, IRC:67-2022, is a priced publication and its text was not available.
+
+### Limits of this run
+
+- npci.org.in refused automated access, so the UPI answers rest on RBI and PIB pages.
+- India Code has moved to indiacode.gov.in and several consolidated Acts did not load there; copies on other government and
+  court sites were used, some with earlier cut-off dates.
+- transit.0.1 and transit.0.3, open since 28 December, are now supported by a Jharkhand Police page credited to MoRTH, not by
+  a page on MoRTH's own site.
+
+### Watch next run
+
+- Motor Vehicles (Amendment) Bill 2026 (Bill 185): introduced on 28 December 2026 and sent to a Standing Committee; not law.
+  If enacted, recheck road.0.5, road.2.3 and air.0.1. https://prsindia.org/billtrack/the-motor-vehicles-amendment-bill-2026
+- Railways (Amendment) Bill 2026: passed by both Houses by 29 December 2026; no assent found. No change seen to the sections
+  the app cites. https://prsindia.org/billtrack/the-railways-amendment-bill-2026
+- Arjun Gopal firecracker case: further orders, including on barium, may affect air.1.0 and air.1.1.
+- Press reports say UIDAI plans to stop hotels taking Aadhaar photocopies; no notified ban found (digital.1.6).
+
+### Result
+
+- Validator: VALID, 7 questions changed.
+- Artifact updated: version `1798648690-7f3d` (content.js only).
+- Backup: `backups/content-2026-12-30-run2152.js` (a backup with today's date already existed and was kept).
+
 ## 2026-12-28
 
 - **Run:** started 14:08 IST, finished 14:25 IST (within the 12-hour window). Run by hand, not by the schedule.
