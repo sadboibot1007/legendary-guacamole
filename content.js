@@ -76,7 +76,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "A posted limit is the maximum, not a target. Lower speed gives you time to stop for a child who steps out suddenly.",
-       "source": "Motor Vehicles Act 1988, s.112"
+       "source": "Motor Vehicles Act 1988, s.112",
+       "visual": "road-speed-limit-40"
       },
       {
        "type": "match",
@@ -125,7 +126,8 @@ window.NAGRIK_CONTENT = {
        "prompt": "At a zebra crossing that has no signal, vehicles must slow down and give way to pedestrians.",
        "answer": 0,
        "explain": "True. Drivers must slow down, stop and give way to people on foot and wheelchair users at an uncontrolled crossing. A few seconds of your time lets someone cross safely.",
-       "source": "Motor Vehicles (Driving) Regulations 2017"
+       "source": "Motor Vehicles (Driving) Regulations 2017",
+       "visual": "road-stop-line-zebra"
       },
       {
        "type": "scenario",
@@ -150,7 +152,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 1,
        "explain": "Amber means prepare to stop, not race the red. Vehicles and pedestrians on the other road are about to start moving.",
-       "source": "Motor Vehicles (Driving) Regulations 2017"
+       "source": "Motor Vehicles (Driving) Regulations 2017",
+       "visual": "road-signal-amber"
       },
       {
        "type": "fill",
@@ -289,6 +292,126 @@ window.NAGRIK_CONTENT = {
        "source": "Noise Pollution Rules 2000 (as amended 2010)"
       }
      ]
+    },
+    {
+     "title": "Read the signs",
+     "questions": [
+      {
+       "type": "pick",
+       "prompt": "Tap the sign that tells you to come to a complete stop.",
+       "options": [
+        "road-give-way",
+        "road-stop-sign",
+        "road-no-entry",
+        "road-speed-limit-40"
+       ],
+       "answer": 1,
+       "explain": "The eight-sided red STOP sign means halt fully before the line, look, and go only when clear. No other sign has this shape, so it can be recognised even when dusty.",
+       "source": "Motor Vehicles Act 1988, s.119; IRC:67 road signs code"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What does this sign tell you?",
+       "visual": "road-no-entry",
+       "options": [
+        "Do not enter this road",
+        "No parking here",
+        "Stop, look, then go ahead",
+        "One-way road, enter freely"
+       ],
+       "answer": 0,
+       "explain": "A red disc with a white bar means no entry. Traffic is coming out of that road towards you, so entering puts you head-on with others.",
+       "source": "IRC:67 road signs code (mandatory signs)"
+      },
+      {
+       "type": "pick",
+       "prompt": "Tap the sign that means no parking.",
+       "options": [
+        "road-no-stopping",
+        "road-horn-prohibited",
+        "road-no-parking",
+        "road-no-entry"
+       ],
+       "answer": 2,
+       "explain": "A black P struck out by a red bar means no parking. A vehicle left here narrows the road and blocks the view for everyone else.",
+       "source": "IRC:67 road signs code (no parking sign)"
+      },
+      {
+       "type": "tf",
+       "prompt": "A triangle with a red border, like this one, is a warning sign: slow down and watch for what lies ahead.",
+       "visual": "road-speed-breaker",
+       "answer": 0,
+       "explain": "Red-bordered triangles are cautionary signs. This one warns of a speed breaker ahead; slowing early keeps riders and passengers from being thrown about.",
+       "source": "IRC:67 road signs code (cautionary signs)"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What does this blue disc with two crossed red bars tell you?",
+       "visual": "road-no-stopping",
+       "options": [
+        "Parking is allowed only at night",
+        "Only two-wheelers may park here",
+        "The road ahead is closed",
+        "Do not halt here at all, not even to drop someone"
+       ],
+       "answer": 3,
+       "explain": "Two crossed red bars on blue mean no stopping and no standing. Even a brief halt here can block a busy lane and cause a crash from behind.",
+       "source": "IRC:67 road signs code (no stopping and no standing sign)"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You reach a junction from a side road and see this sign. Vehicles are moving on the main road. What do you do?",
+       "visual": "road-give-way",
+       "options": [
+        "Enter quickly; the others will slow down for you",
+        "Slow down, let main-road traffic pass, then go",
+        "Honk and merge without slowing"
+       ],
+       "answer": 1,
+       "explain": "The inverted triangle means give way: traffic on the main road goes first. Waiting a few seconds avoids forcing others to brake hard or swerve.",
+       "source": "Motor Vehicles (Driving) Regulations 2017; IRC:67 road signs code"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are driving up to this zebra crossing. There is no signal, and an elderly man has just stepped onto the stripes. What do you do?",
+       "visual": "photo-road-zebra-crossing",
+       "options": [
+        "Honk so that he hurries across",
+        "Stop before the crossing and let him walk across",
+        "Steer around him without stopping"
+       ],
+       "answer": 1,
+       "explain": "At a crossing without a signal, drivers must slow down, stop and give way to people on foot. Stopping before the crossing gives him room and time to walk without fear.",
+       "source": "Motor Vehicles (Driving) Regulations 2017, reg. 39"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What is this roadside sign telling drivers?",
+       "visual": "photo-road-curve-sign",
+       "options": [
+        "You must turn left at the next junction",
+        "Turning left is not allowed here",
+        "The road ahead is one-way",
+        "The road bends left ahead, so slow down"
+       ],
+       "answer": 3,
+       "explain": "A red-bordered triangle is a warning. This one means a left-hand curve is coming. Slow down before the bend, because you may not see who is walking or driving on the other side.",
+       "source": "IRC:67 road signs code (cautionary signs)"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You see a road accident close to this stone and call 112. The operator asks where you are. What do you do?",
+       "visual": "photo-road-milestone",
+       "options": [
+        "Read out the highway number, place and distance on the stone",
+        "Say you are somewhere in the hills and hang up",
+        "End the call, since someone else will surely report it"
+       ],
+       "answer": 0,
+       "explain": "\"NH 1, Leh 19 km\" tells the ambulance where to come, and every minute counts. The law protects Good Samaritans who help accident victims in good faith.",
+       "source": "Motor Vehicles Act 1988, s.134A"
+      }
+     ]
     }
    ]
   },
@@ -318,7 +441,8 @@ window.NAGRIK_CONTENT = {
        "prompt": "A foot overbridge or subway is the safest way to cross a busy road, even if it takes a little longer.",
        "answer": 0,
        "explain": "True. It separates you completely from moving traffic. Two extra minutes on the stairs are better than a dash between fast vehicles.",
-       "source": "MoRTH road safety guidance"
+       "source": "MoRTH road safety guidance",
+       "visual": "transit-foot-overbridge"
       },
       {
        "type": "scenario",
@@ -417,7 +541,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "Offering the seat at once spares the person from having to ask. Standing in a braking bus is risky for someone who cannot balance easily.",
-       "source": "Rights of Persons with Disabilities Act 2016"
+       "source": "Rights of Persons with Disabilities Act 2016",
+       "visual": "transit-priority-seat"
       },
       {
        "type": "mcq",
@@ -455,7 +580,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 3,
        "explain": "Blocking doors delays everyone down the line and can injure you. The next train is usually only minutes away.",
-       "source": "Metro Railways (Operation and Maintenance) Act 2002"
+       "source": "Metro Railways (Operation and Maintenance) Act 2002",
+       "visual": "photo-transit-platform-doors"
       },
       {
        "type": "match",
@@ -504,7 +630,8 @@ window.NAGRIK_CONTENT = {
        "prompt": "It is acceptable to pull the alarm chain because a friend is running late to board.",
        "answer": 1,
        "explain": "False. The Railways Act forbids pulling the chain without a real emergency, and it attracts a penalty. It delays every passenger on your train and the trains behind it.",
-       "source": "Railways Act 1989, s.141"
+       "source": "Railways Act 1989, s.141",
+       "visual": "transit-alarm-chain"
       },
       {
        "type": "scenario",
@@ -516,7 +643,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 0,
        "explain": "A closed gate means a train is near, even if you cannot see or hear it. Waiting a few minutes protects you and spares the loco pilot a tragedy.",
-       "source": "Railways Act 1989, s.147"
+       "source": "Railways Act 1989, s.147",
+       "visual": "transit-gate-closed"
       },
       {
        "type": "mcq",
@@ -570,6 +698,126 @@ window.NAGRIK_CONTENT = {
        "source": "Motor Vehicles Act 1988, s.131"
       }
      ]
+    },
+    {
+     "title": "Spot the signals",
+     "questions": [
+      {
+       "type": "pick",
+       "prompt": "Tap the signal that tells you that you may start crossing the road.",
+       "options": [
+        "transit-ped-red",
+        "transit-gate-closed",
+        "transit-ped-green",
+        "transit-level-unguarded"
+       ],
+       "answer": 2,
+       "explain": "The green walking figure means pedestrians may cross. Still glance both ways before stepping off, as a turning vehicle may not have seen you.",
+       "source": "Motor Vehicles (Driving) Regulations 2017; IRC:93 road traffic signals"
+      },
+      {
+       "type": "mcq",
+       "prompt": "The pedestrian signal shows this. What should you do?",
+       "visual": "transit-ped-red",
+       "options": [
+        "Wait on the footpath",
+        "Cross quickly if the road looks empty",
+        "Walk to the middle and wait there",
+        "Follow whoever steps out first"
+       ],
+       "answer": 0,
+       "explain": "The red standing figure means do not start crossing. Vehicles have a green light and are not expecting anyone on the road.",
+       "source": "IRC:93 road traffic signals; IRC:103 pedestrian facilities"
+      },
+      {
+       "type": "pick",
+       "prompt": "Tap the sign that warns of a railway level crossing with NO gate or gatekeeper.",
+       "options": [
+        "transit-level-guarded",
+        "transit-level-unguarded",
+        "transit-ped-crossing-sign",
+        "transit-foot-overbridge"
+       ],
+       "answer": 1,
+       "explain": "The engine in a red triangle warns of an unguarded level crossing; the fence symbol means a guarded one. With no gate, checking for a train is entirely up to you.",
+       "source": "IRC:67 road signs code (cautionary signs)"
+      },
+      {
+       "type": "tf",
+       "prompt": "It is fine to stand on or beyond the yellow line as long as the train has not yet arrived.",
+       "visual": "transit-platform-yellow-line",
+       "answer": 1,
+       "explain": "Stay behind the yellow line until the train has stopped. A fast train creates a pull of air, and a small push from the crowd can send someone onto the track.",
+       "source": "Indian Railways and metro rail passenger safety instructions"
+      },
+      {
+       "type": "fill",
+       "prompt": "A seat marked with this symbol is kept for persons with ___.",
+       "visual": "transit-priority-seat",
+       "options": [
+        "season tickets",
+        "heavy luggage",
+        "reserved tickets",
+        "disabilities"
+       ],
+       "answer": 3,
+       "explain": "The wheelchair symbol marks seats kept for persons with disabilities. Keeping them free lets someone who cannot stand safely travel with dignity.",
+       "source": "Rights of Persons with Disabilities Act 2016, s.41 (access to transport)"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are riding a scooter on a village road and see this sign. There is no gate at the tracks ahead. What do you do?",
+       "visual": "transit-level-unguarded",
+       "options": [
+        "Speed up to clear the tracks quickly",
+        "Stop before the tracks, look both ways, listen, then cross",
+        "Honk and cross without slowing"
+       ],
+       "answer": 1,
+       "explain": "At an unguarded crossing the law requires you to stop and make sure no train is coming from either side. A train cannot brake or swerve for you.",
+       "source": "Motor Vehicles Act 1988, s.131"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What is the yellow ridged strip along the floor of this metro platform for?",
+       "visual": "photo-transit-platform-doors",
+       "options": [
+        "To stop the floor tiles from cracking",
+        "To show where to keep luggage",
+        "To guide people who are blind or have low vision",
+        "To mark the way for cleaning machines"
+       ],
+       "answer": 2,
+       "explain": "The raised ridges can be felt underfoot or with a white cane, so a person who cannot see well can find the way on their own. Keep bags off the strip so that the path stays clear.",
+       "source": "Harmonised Guidelines and Standards for Universal Accessibility in India 2021"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are waiting on this platform when your phone slips and falls onto the tracks. No train is in sight. What do you do?",
+       "visual": "photo-transit-station-tracks",
+       "options": [
+        "Climb down quickly and pick it up",
+        "Stay on the platform and ask railway staff for help",
+        "Ask a friend to jump down while you keep watch"
+       ],
+       "answer": 1,
+       "explain": "Going onto the tracks without permission is against the law, and a train can arrive sooner than you expect. Climbing back up is slow and hard. A phone can be replaced; you cannot.",
+       "source": "Railways Act 1989, s.147"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You and three friends are walking side by side on a walkway like this at rush hour. People behind you cannot get past. What do you do?",
+       "visual": "photo-transit-skywalk",
+       "options": [
+        "Move to one side and walk in single file or pairs",
+        "Carry on; they can wait until the walkway ends",
+        "Stop in the middle to finish your chat"
+       ],
+       "answer": 0,
+       "explain": "A walkway is shared by everyone. Keeping to one side lets people hurrying to a train, and those who need more space, pass safely. You can still enjoy your chat.",
+       "source": "Good practice"
+      }
+     ]
     }
    ]
   },
@@ -611,7 +859,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 1,
        "explain": "A bottle thrown from a moving car can hit a rider or end up in a drain. A small bag kept in the car makes binning it later easy.",
-       "source": "Good practice"
+       "source": "Good practice",
+       "visual": "clean-plastic-bottle"
       },
       {
        "type": "fill",
@@ -636,7 +885,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "The next person, and the worker who cleans it, deserve a usable toilet. Pads and wrappers block pipes, so they belong in the bin.",
-       "source": "Good practice"
+       "source": "Good practice",
+       "visual": "photo-clean-public-toilet"
       },
       {
        "type": "mcq",
@@ -746,7 +996,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 0,
        "explain": "Wet waste is about half of what many homes throw away. Composting it feeds plants and keeps tonnes of rotting waste out of landfills.",
-       "source": "Solid Waste Management Rules 2026"
+       "source": "Solid Waste Management Rules 2026",
+       "visual": "clean-banana-peel"
       },
       {
        "type": "mcq",
@@ -863,6 +1114,120 @@ window.NAGRIK_CONTENT = {
        "source": "Good practice"
       }
      ]
+    },
+    {
+     "title": "Know your bins",
+     "questions": [
+      {
+       "type": "pick",
+       "prompt": "Tap the bin where a banana peel goes.",
+       "options": [
+        "clean-bin-blue-dry",
+        "clean-bin-red-sanitary",
+        "clean-bin-green-wet",
+        "clean-bin-grey-special"
+       ],
+       "answer": 2,
+       "explain": "Peels and food scraps are wet waste. Kept apart from dry waste, they become compost instead of rotting in a mixed heap. Public wet-waste bins are painted green.",
+       "source": "Solid Waste Management Rules 2026, r.5"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Which waste stream does this belong in when it is used up?",
+       "visual": "clean-used-battery",
+       "options": [
+        "Wet waste",
+        "Dry waste",
+        "Sanitary waste",
+        "Special care waste"
+       ],
+       "answer": 3,
+       "explain": "Used batteries, bulbs, tube lights and expired medicines are special care waste. Their chemicals can leak and harm waste workers, soil and water, so they are handed over separately.",
+       "source": "Solid Waste Management Rules 2026, r.3 and r.5"
+      },
+      {
+       "type": "pick",
+       "prompt": "Tap the symbol that tells you: never put this product in an ordinary dustbin.",
+       "options": [
+        "clean-crossed-bin",
+        "clean-recycle-triangle",
+        "clean-litter-in-bin",
+        "clean-carry-bag-120"
+       ],
+       "answer": 0,
+       "explain": "Batteries must carry the crossed-out wheeled bin mark. It means: do not bin this with household waste; hand it to an authorised collection point so harmful metals are recovered safely.",
+       "source": "Battery Waste Management Rules 2022, Schedule I"
+      },
+      {
+       "type": "tf",
+       "prompt": "A used diaper or sanitary pad wrapped like this can go into the dry waste bin along with paper and plastic.",
+       "visual": "clean-wrapped-sanitary",
+       "answer": 1,
+       "explain": "False. Wrapping is right, but sanitary waste is its own stream with its own bin. Kept apart, it does not spoil recyclables and waste workers need not handle it by hand.",
+       "source": "Solid Waste Management Rules 2026, r.5"
+      },
+      {
+       "type": "mcq",
+       "prompt": "This mark is moulded into the base of a plastic bottle. What does the number tell you?",
+       "visual": "clean-recycle-triangle",
+       "options": [
+        "How many litres it holds",
+        "How many times it was recycled",
+        "The type of plastic it is made of",
+        "The year it was made"
+       ],
+       "answer": 2,
+       "explain": "The number is a plastic identification code; 1 means PET. It helps sorters and recyclers keep the same plastics together, so a rinsed bottle in dry waste can be used again.",
+       "source": "IS 14534 plastics identification code"
+      },
+      {
+       "type": "scenario",
+       "prompt": "A shop packs your things in a flimsy plastic carry bag. You look for a thickness mark like the one shown, but there is none. What do you do?",
+       "visual": "clean-carry-bag-120",
+       "options": [
+        "Take it; a bag is a bag",
+        "Politely refuse it and use your own cloth bag",
+        "Ask for two bags so they do not tear"
+       ],
+       "answer": 1,
+       "explain": "Plastic carry bags thinner than 120 microns are not allowed. Thin bags tear, are rarely recycled and choke drains and animals. A cloth bag ends the problem.",
+       "source": "Plastic Waste Management Rules 2016 (as amended 2021), r.4"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You finish a snack near these two bins and are left with orange peels and an empty plastic bottle. What do you do?",
+       "visual": "photo-clean-two-bins",
+       "options": [
+        "Put both into whichever bin is nearer",
+        "Bottle in the green bin, peels in the blue bin",
+        "Peels in the green bin, bottle in the blue bin"
+       ],
+       "answer": 2,
+       "explain": "Green is for wet waste like peels and leaves; blue is for dry waste like paper, cans and bottles. Kept apart, peels can become compost and the bottle can be recycled.",
+       "source": "Solid Waste Management Rules 2026, r.39(51)"
+      },
+      {
+       "type": "tf",
+       "prompt": "Fallen leaves can turn into compost in an airy mesh bin like this one, so there is no need to burn them.",
+       "visual": "photo-clean-leaf-composter",
+       "answer": 0,
+       "explain": "True. With air, a little moisture and time, leaves break down into compost that feeds the soil. Burning them only makes smoke that everyone nearby has to breathe.",
+       "source": "Good practice"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You use a public toilet like this one and find that the flush is not working. What do you do?",
+       "visual": "photo-clean-public-toilet",
+       "options": [
+        "Tell the caretaker so that it can be fixed",
+        "Leave quietly; someone else will report it",
+        "Stop using public toilets and go in the open"
+       ],
+       "answer": 0,
+       "explain": "A quick word to the caretaker helps get it repaired sooner. A working, clean toilet protects the health and dignity of everyone who depends on it.",
+       "source": "Good practice"
+      }
+     ]
     }
    ]
   },
@@ -930,7 +1295,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "The Rules provide for silence zones of not less than 100 metres around these places. Rest and concentration need a buffer from street noise.",
-       "source": "Noise Pollution Rules 2000, r.3"
+       "source": "Noise Pollution Rules 2000, r.3",
+       "visual": "air-no-horn"
       },
       {
        "type": "mcq",
@@ -943,7 +1309,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 3,
        "explain": "The Rules require written permission for any loudspeaker or public address system. It lets the authority limit volume and timing for residents' sake.",
-       "source": "Noise Pollution Rules 2000, r.5(1)"
+       "source": "Noise Pollution Rules 2000, r.5(1)",
+       "visual": "air-loudspeaker"
       },
       {
        "type": "match",
@@ -992,7 +1359,8 @@ window.NAGRIK_CONTENT = {
        "prompt": "On a festival day, sound-emitting firecrackers may be burst inside a silence zone.",
        "answer": 1,
        "explain": "False. Sound-emitting crackers are not allowed in silence zones or at night, festival or not. Hospital patients cannot take a day off from being ill.",
-       "source": "Noise Pollution Rules 2000, r.5A and r.6"
+       "source": "Noise Pollution Rules 2000, r.5A and r.6",
+       "visual": "air-firecracker"
       },
       {
        "type": "scenario",
@@ -1072,7 +1440,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 1,
        "explain": "Pollution Under Control means the exhaust has been tested. A well-tuned engine puts less soot into the air that everyone on the street breathes.",
-       "source": "Central Motor Vehicles Rules 1989, r.115"
+       "source": "Central Motor Vehicles Rules 1989, r.115",
+       "visual": "air-puc-certificate"
       },
       {
        "type": "tf",
@@ -1156,6 +1525,127 @@ window.NAGRIK_CONTENT = {
        "source": "Noise Pollution Rules 2000, r.7"
       }
      ]
+    },
+    {
+     "title": "Signs of quiet",
+     "questions": [
+      {
+       "type": "pick",
+       "prompt": "Tap the road sign that means: do not use your horn here.",
+       "options": [
+        "air-loudspeaker",
+        "air-no-horn",
+        "air-pressure-horn",
+        "air-engine-off-signal"
+       ],
+       "answer": 1,
+       "explain": "A red-bordered disc with a horn struck through means horn prohibited. You will see it near hospitals, schools and courts, where people need quiet to heal, study and work.",
+       "source": "IRC:67 road signs code; Motor Vehicles (Driving) Regulations 2017, reg. 23"
+      },
+      {
+       "type": "mcq",
+       "prompt": "The shaded hours on this clock are night under the noise rules. What must not be used in the open during these hours?",
+       "visual": "air-clock-night",
+       "options": [
+        "Street lights",
+        "A torch",
+        "Loudspeakers and sound systems",
+        "Mobile phones"
+       ],
+       "answer": 2,
+       "explain": "Night under the noise rules is 10 pm to 6 am. Loudspeakers and sound systems stay off in the open then, so children, elders, patients and early-shift workers can sleep.",
+       "source": "Noise Pollution (Regulation and Control) Rules 2000, r.5(2)"
+      },
+      {
+       "type": "pick",
+       "prompt": "Tap the thing you need written permission for before using it in a public place.",
+       "options": [
+        "air-loudspeaker",
+        "air-puc-certificate",
+        "air-clock-night",
+        "air-exhaust-smoke"
+       ],
+       "answer": 0,
+       "explain": "A loudspeaker or public address system may be used in public only with written permission from the designated authority, so that sound stays within limits for everyone nearby.",
+       "source": "Noise Pollution (Regulation and Control) Rules 2000, r.5(1)"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are driving past a hospital and see this sign. The vehicle ahead is moving slowly. What do you do?",
+       "visual": "air-no-horn",
+       "options": [
+        "Give one short honk to hurry it along",
+        "Stay patient and overtake only when it is safe, without honking",
+        "Flash your lights and honk together"
+       ],
+       "answer": 1,
+       "explain": "Horns are not to be used in a silence zone except in a real emergency. Patients inside need rest, and a few seconds of patience costs you nothing.",
+       "source": "Noise Pollution (Regulation and Control) Rules 2000, r.5A; Driving Regulations 2017, reg. 23"
+      },
+      {
+       "type": "mcq",
+       "prompt": "These are the daytime and night noise limits for one kind of area. Which area is it?",
+       "visual": "air-sound-scale",
+       "options": [
+        "Industrial area",
+        "Commercial area",
+        "Silence zone",
+        "Residential area"
+       ],
+       "answer": 3,
+       "explain": "Residential areas: 55 dB(A) by day and 45 dB(A) at night. The night limit is lower because homes are where people sleep, and broken sleep harms health.",
+       "source": "Noise Pollution (Regulation and Control) Rules 2000, Schedule"
+      },
+      {
+       "type": "tf",
+       "prompt": "A shrill, multi-toned air horn like this may be fitted to a private car as long as it is used only on highways.",
+       "visual": "air-pressure-horn",
+       "answer": 1,
+       "explain": "False. Multi-toned, harsh or shrill horns are not allowed on any private vehicle, anywhere. They startle other road users and can damage hearing; the maker's standard horn is enough.",
+       "source": "Central Motor Vehicles Rules 1989, r.119"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are on a picnic bus with songs playing on a big speaker, and you see this board ahead. What do you do?",
+       "visual": "photo-air-no-loud-music-board",
+       "options": [
+        "Play it louder until the bus has passed",
+        "Ask for the speaker to be switched off",
+        "Keep it on, as the bus is only passing by"
+       ],
+       "answer": 1,
+       "explain": "The board asks everyone entering to keep loud music off. A monastery is a place of prayer and study, and a little quiet from you costs nothing.",
+       "source": "Good practice"
+      },
+      {
+       "type": "mcq",
+       "prompt": "On a morning as hazy as this, which daily figure tells you how polluted the air really is?",
+       "visual": "photo-air-hazy-road",
+       "options": [
+        "The humidity level",
+        "The UV Index",
+        "The wind speed",
+        "The Air Quality Index (AQI)"
+       ],
+       "answer": 3,
+       "explain": "Haze can be fog, pollution or both, and eyes alone cannot tell. The AQI turns pollution readings into one number, so you can plan outdoor time, above all for children, elders and the unwell.",
+       "source": "National Air Quality Index, Central Pollution Control Board"
+      },
+      {
+       "type": "mcq",
+       "prompt": "This bus says \"Zero Emission\". What does that mean for people on the street as it passes?",
+       "visual": "photo-air-electric-bus",
+       "options": [
+        "It never needs to be charged",
+        "It gives out no exhaust smoke",
+        "It makes no sound at all",
+        "It creates no road dust"
+       ],
+       "answer": 1,
+       "explain": "An electric bus runs on a battery, so it has no exhaust pipe and no smoke. It still needs charging, but sharing one cleaner bus instead of many vehicles helps everyone breathe easier.",
+       "source": "Good practice"
+      }
+     ]
     }
    ]
   },
@@ -1178,7 +1668,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "A queue treats everyone's time as equal. Joining at the end spares elders, children and tired commuters the pushing and arguments that queue-jumping causes.",
-       "source": "Good practice"
+       "source": "Good practice",
+       "visual": "shared-queue"
       },
       {
        "type": "tf",
@@ -1222,7 +1713,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "Water is a shared and limited resource. Fixing leaks quickly means more water for your neighbours and less strain in the dry months.",
-       "source": "Good practice"
+       "source": "Good practice",
+       "visual": "shared-dripping-tap"
       },
       {
        "type": "scenario",
@@ -1346,7 +1838,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 3,
        "explain": "Public places are smoke-free so that others are not forced to breathe smoke. Under the central Act the fine for smoking in a public place is up to Rs 200.",
-       "source": "COTPA 2003, s.4 and s.21"
+       "source": "COTPA 2003, s.4 and s.21",
+       "visual": "shared-no-smoking-board"
       }
      ]
     },
@@ -1364,7 +1857,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 1,
        "explain": "Monuments have survived for centuries and cannot be replaced. Defacing them is an offence, and it takes away something that belongs to every future visitor.",
-       "source": "AMASR Act 1958, s.30"
+       "source": "AMASR Act 1958, s.30",
+       "visual": "shared-monument-board"
       },
       {
        "type": "tf",
@@ -1433,6 +1927,111 @@ window.NAGRIK_CONTENT = {
        "answer": 1,
        "explain": "Hundreds of litres can be lost every day from one overflowing tank. Reporting it saves water and pumping costs that every family in the building shares.",
        "source": "Good practice"
+      }
+     ]
+    },
+    {
+     "title": "Signs around us",
+     "questions": [
+      {
+       "type": "pick",
+       "prompt": "Tap the board that tells you smoking is not allowed in this place.",
+       "options": [
+        "shared-no-smoking-board",
+        "shared-no-horn",
+        "shared-no-defacing",
+        "shared-no-litter"
+       ],
+       "answer": 0,
+       "explain": "Public places must display a board with a crossed-out cigarette and the words 'No Smoking Area - Smoking Here is an Offence'. It protects everyone nearby from second-hand smoke.",
+       "source": "COTPA 2003, s.4; Prohibition of Smoking in Public Places Rules 2008, Schedule II"
+      },
+      {
+       "type": "mcq",
+       "prompt": "You see this sign in a park. What is it asking you to do?",
+       "visual": "shared-use-bin",
+       "options": [
+        "Leave waste beside the bench",
+        "Burn your waste in a corner",
+        "Hand your waste to the gardener",
+        "Put your waste in the dustbin"
+       ],
+       "answer": 3,
+       "explain": "The figure dropping an item into a bin means 'use the dustbin'. Litter left in the open blocks drains, harms animals and spoils the place for the next visitor.",
+       "source": "Solid Waste Management Rules 2026"
+      },
+      {
+       "type": "pick",
+       "prompt": "Tap the sign that marks a seat, ramp, toilet or parking space kept for persons with disabilities.",
+       "options": [
+        "shared-use-bin",
+        "shared-no-horn",
+        "shared-wheelchair",
+        "shared-monument-board"
+       ],
+       "answer": 2,
+       "explain": "The white wheelchair figure on blue marks accessible facilities. Keeping them free lets persons with disabilities travel and use public places with dignity.",
+       "source": "Rights of Persons with Disabilities Act 2016; Harmonised Guidelines for Universal Accessibility 2021"
+      },
+      {
+       "type": "tf",
+       "prompt": "This sign outside a hospital or school means you may still honk, as long as you keep it short.",
+       "visual": "shared-no-horn",
+       "answer": 1,
+       "explain": "A horn inside a red circle with a diagonal bar means honking is prohibited here. The 100 metres around hospitals, schools and courts are silence zones, so patients can rest and students can study.",
+       "source": "Motor Vehicles (Driving) Regulations 2017, Schedule; Noise Pollution (Regulation and Control) Rules 2000"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You visit an old fort with this board at the gate. Someone offers you chalk to write your name on the wall 'for good luck'. What do you do?",
+       "visual": "shared-monument-board",
+       "options": [
+        "Write it small in a corner nobody visits",
+        "Say no, leave the wall untouched and take a photo instead",
+        "Write it and rub it off before you leave"
+       ],
+       "answer": 1,
+       "explain": "Writing on, scratching or damaging a protected monument is a punishable offence. These walls have stood for centuries and belong to every generation, not just ours.",
+       "source": "Ancient Monuments and Archaeological Sites and Remains Act 1958, s.30"
+      },
+      {
+       "type": "fill",
+       "prompt": "The person in charge of a hotel, office or cinema must put up this board prominently at the ___ and at visible places inside.",
+       "visual": "shared-no-smoking-board",
+       "options": [
+        "back store room",
+        "manager's desk only",
+        "entrance"
+       ],
+       "answer": 2,
+       "explain": "The board must be seen at the entrance and inside, so that nobody can say they did not know. The owner or manager is responsible for keeping the place smoke-free.",
+       "source": "Prohibition of Smoking in Public Places Rules 2008, rule 3(1)(b)"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are packing leftover firecrackers for a train trip to your cousin's home, and you remember seeing these signs at the station. What do you do?",
+       "visual": "photo-shared-station-signs",
+       "options": [
+        "Hide them deep inside your bag",
+        "Do not take them on the train",
+        "Carry them, but keep them away from the window"
+       ],
+       "answer": 1,
+       "explain": "The third panel bars things that catch fire easily, and that includes firecrackers. In a packed coach, one spark can put hundreds of people in danger.",
+       "source": "Railways Act 1989, s.67 and s.164 (dangerous goods)"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are waiting at this station entrance with two big suitcases. The foot of the ramp looks like a handy spot to leave them. What do you do?",
+       "visual": "photo-shared-station-ramp",
+       "options": [
+        "Leave them on the ramp for a few minutes",
+        "Keep them well clear of the ramp",
+        "Stand them halfway up, beside the handrail"
+       ],
+       "answer": 1,
+       "explain": "For a wheelchair user, the ramp may be the only way in. It also helps elders and parents with prams, so a clear ramp lets everyone enter with ease and dignity.",
+       "source": "Good practice; Rights of Persons with Disabilities Act 2016 (accessibility)"
       }
      ]
     }
@@ -1539,7 +2138,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "Location and the type of emergency let the operator send the right help at once. Clear, calm information can save minutes for the person in danger.",
-       "source": "Good practice"
+       "source": "Good practice",
+       "visual": "help-dial-112"
       }
      ]
     },
@@ -1557,7 +2157,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 3,
        "explain": "A tiny spark from a switch or match can ignite leaked gas. Leaving switches untouched keeps your family and the neighbours safe from an explosion.",
-       "source": "LPG safety guidelines of oil marketing companies"
+       "source": "LPG safety guidelines of oil marketing companies",
+       "visual": "help-lpg-cylinder"
       },
       {
        "type": "order",
@@ -1601,7 +2202,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "1906 is the round-the-clock LPG leak helpline. A trained mechanic can make the cylinder safe before a small leak becomes a danger to the whole building.",
-       "source": "LPG Emergency Helpline 1906, Ministry of Petroleum and Natural Gas"
+       "source": "LPG Emergency Helpline 1906, Ministry of Petroleum and Natural Gas",
+       "visual": "photo-help-lpg-cylinder"
       },
       {
        "type": "mcq",
@@ -1626,7 +2228,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "Smoke rises, so cleaner air is near the floor. Leaving at once by the stairs keeps you safe and keeps the way clear for firefighters. Call 101 once outside.",
-       "source": "Fire safety good practice"
+       "source": "Fire safety good practice",
+       "visual": "help-call-point"
       }
      ]
     },
@@ -1688,7 +2291,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 3,
        "explain": "A few seconds of space can save a life. Under the central Act, not giving way brings a Rs 10,000 penalty the first time; a repeat can mean up to 6 months in jail, a fine up to Rs 10,000, or both.",
-       "source": "Motor Vehicles Act 1988, s.194E (as amended 2026)"
+       "source": "Motor Vehicles Act 1988, s.194E (as amended 2026)",
+       "visual": "photo-help-ambulance-front"
       },
       {
        "type": "mcq",
@@ -1715,6 +2319,121 @@ window.NAGRIK_CONTENT = {
        "answer": 0,
        "explain": "Crowds slow down ambulances and leave the injured without air, space or dignity. If you are not helping, the kindest thing is to make room.",
        "source": "Good practice"
+      }
+     ]
+    },
+    {
+     "title": "Spot the lifesavers",
+     "questions": [
+      {
+       "type": "pick",
+       "prompt": "Tap the sign that shows you the way out of a building in an emergency.",
+       "options": [
+        "help-first-aid",
+        "help-assembly-point",
+        "help-no-lift-fire",
+        "help-exit-sign"
+       ],
+       "answer": 3,
+       "explain": "A white running figure on green marks the escape route. Notice these signs when you enter a mall, cinema or office, so you already know the way out if there is smoke.",
+       "source": "National Building Code of India 2016, Part 4 (Fire and Life Safety)"
+      },
+      {
+       "type": "mcq",
+       "prompt": "You see this red box on a corridor wall. What is it for?",
+       "visual": "help-call-point",
+       "options": [
+        "Switching on the corridor lights",
+        "Raising the fire alarm by hand",
+        "Calling the lift to your floor",
+        "Storing the fire hose"
+       ],
+       "answer": 1,
+       "explain": "It is a manual fire-alarm call point. Breaking the glass or pressing it rings the alarm for the whole building, so everyone gets time to leave. Never use it as a prank.",
+       "source": "National Building Code of India 2016, Part 4 (Fire and Life Safety)"
+      },
+      {
+       "type": "pick",
+       "prompt": "Your car has broken down on a highway. Tap what you should place on the road behind it to warn other drivers.",
+       "options": [
+        "help-first-aid",
+        "help-extinguisher",
+        "help-warning-triangle",
+        "help-assembly-point"
+       ],
+       "answer": 2,
+       "explain": "Switch on the hazard lights at once and place the reflective warning triangle 50 metres behind the vehicle, before the bend if you are on a curve. It gives fast traffic time to slow down.",
+       "source": "Motor Vehicles (Driving) Regulations 2017, regulation 28"
+      },
+      {
+       "type": "tf",
+       "prompt": "After leaving a building during a fire or a drill, you should gather at the place marked with this sign so that everyone can be counted.",
+       "visual": "help-assembly-point",
+       "answer": 0,
+       "explain": "This sign marks the assembly point. Gathering there lets wardens count heads quickly and tell firefighters if anyone is still inside, instead of people scattering.",
+       "source": "National Building Code of India 2016, Part 4 (Fire and Life Safety)"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are driving and an ambulance with its siren on has just gone past you, leaving the lane behind it clear as in the picture. What do you do?",
+       "visual": "help-ambulance-rear",
+       "options": [
+        "Stay well back and keep the lane clear",
+        "Tuck in right behind it to beat the traffic",
+        "Race alongside it in the next lane"
+       ],
+       "answer": 0,
+       "explain": "Every driver must give free passage to an ambulance. Tailing it is dangerous if it brakes suddenly and can block the next emergency vehicle. Minutes matter for the patient inside.",
+       "source": "Motor Vehicles Act 1988, s.194E; Motor Vehicles (Driving) Regulations 2017"
+      },
+      {
+       "type": "fill",
+       "prompt": "To use this on a small fire: pull the pin, aim at the ___ of the fire, squeeze the lever and sweep from side to side.",
+       "visual": "help-extinguisher",
+       "options": [
+        "top of the flames",
+        "smoke",
+        "base"
+       ],
+       "answer": 2,
+       "explain": "Aim at the base, where the fuel is burning; spraying at the flames or smoke does not put the fire out. Use it only on a small fire with your exit behind you, otherwise leave and call 112.",
+       "source": "Standard fire-extinguisher drill (PASS method)"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Look at the bonnet of this ambulance. Why is the word AMBULANCE written in reverse?",
+       "visual": "photo-help-ambulance-front",
+       "options": [
+        "It is a painting mistake",
+        "It is a code for hospital staff",
+        "It shows that the ambulance is empty",
+        "Drivers ahead can read it correctly in their mirrors"
+       ],
+       "answer": 3,
+       "explain": "A mirror flips the letters, so a driver in front reads the word the right way round and can move aside at once. For the patient inside, every minute counts.",
+       "source": "Good practice; Motor Vehicles Act 1988, s.194E (giving way)"
+      },
+      {
+       "type": "mcq",
+       "prompt": "This fire extinguisher has a boxed letter B on its label. Which kind of fire is class B?",
+       "visual": "photo-help-fire-extinguisher",
+       "options": [
+        "Burning wood and paper",
+        "Burning liquids such as petrol or diesel",
+        "Burning metals",
+        "Burning cooking gas from a cylinder"
+       ],
+       "answer": 1,
+       "explain": "Class B means flammable liquids. The wrong extinguisher can fail or even spread a fire, so read the label on the ones near you before you ever need them.",
+       "source": "IS 2190 (Bureau of Indian Standards), classes of fire"
+      },
+      {
+       "type": "tf",
+       "prompt": "Drivers must by law give way to ambulances, but not to a fire engine like this one on its way to a fire.",
+       "visual": "photo-help-fire-engine",
+       "answer": 1,
+       "explain": "False. The law asks drivers to draw to the side for fire engines as well as ambulances. A fire grows quickly, and a clear road can save the people waiting for help.",
+       "source": "Motor Vehicles Act 1988, s.194E"
       }
      ]
     }
@@ -1795,7 +2514,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 2,
        "explain": "Scanning a QR code and entering your PIN always sends money out. To receive money you only need to share your UPI ID or number.",
-       "source": "NPCI UPI safety guidelines"
+       "source": "NPCI UPI safety guidelines",
+       "visual": "digital-qr-code"
       },
       {
        "type": "mcq",
@@ -1826,7 +2546,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 1,
        "explain": "There is no \"digital arrest\" in Indian law. Real agencies do not arrest or question people over video calls. Disconnect and report it on 1930.",
-       "source": "I4C, Ministry of Home Affairs advisory"
+       "source": "I4C, Ministry of Home Affairs advisory",
+       "visual": "digital-fake-officer-call"
       },
       {
        "type": "tf",
@@ -1997,6 +2718,113 @@ window.NAGRIK_CONTENT = {
        "source": "Good practice"
       }
      ]
+    },
+    {
+     "title": "Read the screen",
+     "questions": [
+      {
+       "type": "pick",
+       "prompt": "Tap the picture that shows something you must never share with anyone.",
+       "options": [
+        "digital-qr-code",
+        "digital-masked-aadhaar",
+        "digital-otp-sms",
+        "digital-https-padlock"
+       ],
+       "answer": 2,
+       "explain": "An OTP is a one-time key to your money or account. No bank, courier or officer ever needs it, so anyone who asks for it is trying to cheat you.",
+       "source": "RBI customer awareness guidance on safe digital banking"
+      },
+      {
+       "type": "mcq",
+       "prompt": "A UPI screen like this asks for your PIN. What happens when you enter it?",
+       "visual": "digital-pin-pay-screen",
+       "options": [
+        "Rs 2,000 comes into your account",
+        "Rs 2,000 goes out of your account",
+        "Your KYC gets updated",
+        "Nothing; it is only a check"
+       ],
+       "answer": 1,
+       "explain": "You enter a UPI PIN only to pay or to check your balance, never to receive money. Read the amount and the word PAY before you type it.",
+       "source": "NPCI UPI safety guidance"
+      },
+      {
+       "type": "pick",
+       "prompt": "Tap the password that is hardest for someone else to guess.",
+       "options": [
+        "digital-password-digits",
+        "digital-password-common-word",
+        "digital-password-name-digits",
+        "digital-password-mixed"
+       ],
+       "answer": 3,
+       "explain": "A long password mixing capital and small letters, numbers and symbols is far harder to guess than common words or number runs, which are tried first.",
+       "source": "CERT-In guidance on strong passwords"
+      },
+      {
+       "type": "tf",
+       "prompt": "To receive money that someone is sending you, you must tap PAY and enter your PIN on a request like this.",
+       "visual": "digital-collect-request",
+       "answer": 1,
+       "explain": "False. Money reaches you without any PIN. A request like this takes money from you, so decline it if you were expecting to be paid.",
+       "source": "NPCI UPI safety guidance"
+      },
+      {
+       "type": "scenario",
+       "prompt": "A stranger in uniform on a video call says you are under \"digital arrest\" and must stay on camera and transfer money. What do you do?",
+       "visual": "digital-fake-officer-call",
+       "options": [
+        "Cut the call and report it on 1930 or cybercrime.gov.in",
+        "Stay on the call and do as you are told",
+        "Send a small amount to settle the matter"
+       ],
+       "answer": 0,
+       "explain": "No law allows arrest over a video call, and no agency asks for money on a call. Scammers use fear, so disconnect, tell your family and report.",
+       "source": "Indian Cyber Crime Coordination Centre (I4C), MHA advisory on digital arrest scams"
+      },
+      {
+       "type": "mcq",
+       "prompt": "Why is a copy that shows only the last 4 digits, like this, safer to hand over as identity proof?",
+       "visual": "digital-masked-aadhaar",
+       "options": [
+        "It works without your name or photo",
+        "It expires after one use",
+        "Most of the number is hidden, so it is harder to misuse",
+        "It can be used by anyone in your family"
+       ],
+       "answer": 2,
+       "explain": "A masked Aadhaar hides the first 8 digits and shows only the last 4. You still prove who you are, but a leaked copy is of less use to a fraudster.",
+       "source": "UIDAI guidance on masked Aadhaar"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are stuck at a step inside an ATM like this one. A stranger comes in and offers to help if you give him your card and PIN. What do you do?",
+       "visual": "photo-digital-atm-entrance",
+       "options": [
+        "Give him the card but whisper the PIN",
+        "Say no, cancel, and contact your bank",
+        "Let him press the keys while you watch"
+       ],
+       "answer": 1,
+       "explain": "Never hand over your card or tell anyone your PIN. A \"helper\" can swap the card or remember the PIN. Press Cancel, take your card, and call the number printed on it.",
+       "source": "RBI BE(A)WARE booklet"
+      },
+      {
+       "type": "mcq",
+       "prompt": "You reach an ATM room like this and someone is already using the machine. Where should you wait?",
+       "visual": "photo-digital-atm-entrance",
+       "options": [
+        "Just behind them, to save time",
+        "Beside them, so you can help",
+        "Outside, until they have finished",
+        "At the open door, watching the screen"
+       ],
+       "answer": 2,
+       "explain": "One person at a time keeps everyone's PIN and cash private. Waiting outside gives the other person space, and you will want the same when your turn comes.",
+       "source": "Good practice"
+      }
+     ]
     }
    ]
   },
@@ -2019,7 +2847,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 3,
        "explain": "Every citizen aged 18 or above can register and vote. Each vote counts equally, which is how ordinary people shape the government.",
-       "source": "Constitution of India, Article 326"
+       "source": "Constitution of India, Article 326",
+       "visual": "photo-citizen-inked-finger"
       },
       {
        "type": "tf",
@@ -2038,7 +2867,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 1,
        "explain": "Charging above MRP is not allowed. A calm reminder usually works, and if it does not, the National Consumer Helpline 1915 can take it up.",
-       "source": "Legal Metrology (Packaged Commodities) Rules 2011"
+       "source": "Legal Metrology (Packaged Commodities) Rules 2011",
+       "visual": "citizen-mrp-label"
       },
       {
        "type": "fill",
@@ -2063,7 +2893,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 0,
        "explain": "A bill proves what you bought, where and for how much. It protects you if the product is faulty and helps ensure the tax you paid reaches the government.",
-       "source": "Consumer Protection Act 2019"
+       "source": "Consumer Protection Act 2019",
+       "visual": "citizen-shop-bill"
       },
       {
        "type": "mcq",
@@ -2113,7 +2944,8 @@ window.NAGRIK_CONTENT = {
        "prompt": "You may take a selfie inside the voting compartment showing whom you voted for.",
        "answer": 1,
        "explain": "False. Photography is not allowed inside the voting compartment and your vote must stay secret. Secrecy means nobody can pressure or pay you over your choice.",
-       "source": "Conduct of Elections Rules 1961, r.49M (r.39 for ballot papers); Election Commission of India instructions"
+       "source": "Conduct of Elections Rules 1961, r.49M (r.39 for ballot papers); Election Commission of India instructions",
+       "visual": "photo-citizen-ballot-unit"
       },
       {
        "type": "scenario",
@@ -2175,7 +3007,8 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 3,
        "explain": "The Flag Code now allows a member of the public to fly the Flag in the open or at home day and night. It must be clean, undamaged and treated with respect.",
-       "source": "Flag Code of India 2002 (as amended in 2022)"
+       "source": "Flag Code of India 2002 (as amended in 2022)",
+       "visual": "citizen-flag-correct"
       },
       {
        "type": "fill",
@@ -2276,6 +3109,121 @@ window.NAGRIK_CONTENT = {
        "answer": 0,
        "explain": "Staff on duty rarely cause the delay, and assaulting a public servant on duty is a crime. A written complaint gets results without anyone being hurt.",
        "source": "Bharatiya Nyaya Sanhita 2023, s.132"
+      }
+     ]
+    },
+    {
+     "title": "Know your symbols",
+     "questions": [
+      {
+       "type": "pick",
+       "prompt": "Tap the National Flag that is displayed correctly.",
+       "options": [
+        "citizen-flag-inverted",
+        "citizen-flag-vertical-saffron-right",
+        "citizen-flag-correct",
+        "citizen-flag-below-pennant"
+       ],
+       "answer": 2,
+       "explain": "Saffron stays on top, with the navy Ashoka Chakra in the white band. Hung lengthwise, saffron goes on the viewer's left, and no other flag may fly above it. Getting this right shows respect.",
+       "source": "Flag Code of India 2002"
+      },
+      {
+       "type": "mcq",
+       "prompt": "What does the price printed on this label tell you?",
+       "visual": "citizen-mrp-label",
+       "options": [
+        "The most a shop may charge, with taxes included",
+        "The price before GST is added",
+        "A starting price; shops may add charges",
+        "A price that applies only in big cities"
+       ],
+       "answer": 0,
+       "explain": "MRP is the maximum retail price and already includes all taxes. Nobody may charge more than it, so every buyer pays a fair, known price.",
+       "source": "Legal Metrology (Packaged Commodities) Rules 2011"
+      },
+      {
+       "type": "pick",
+       "prompt": "Tap the ballot unit of an electronic voting machine, where you cast your vote.",
+       "options": [
+        "citizen-vvpat-slip-window",
+        "citizen-evm-ballot-unit",
+        "citizen-shop-bill",
+        "citizen-refuse-cash"
+       ],
+       "answer": 1,
+       "explain": "On the ballot unit you press the blue button next to your choice. NOTA is the last option, for voters who do not want any of the candidates.",
+       "source": "Conduct of Elections Rules 1961; ECI EVM and VVPAT manual"
+      },
+      {
+       "type": "tf",
+       "prompt": "At the polling station, indelible ink is put on the voter's left forefinger, as shown, so that nobody can vote twice.",
+       "visual": "citizen-inked-left-hand",
+       "answer": 0,
+       "explain": "True. The ink mark on the left forefinger shows you have voted and cannot be washed off quickly. It protects the rule of one person, one vote.",
+       "source": "Conduct of Elections Rules 1961, rule 49K"
+      },
+      {
+       "type": "scenario",
+       "prompt": "You are at the voting compartment and see a notice like this. A friend has messaged, \"Send a photo of your vote!\" What do you do?",
+       "visual": "citizen-no-camera-booth",
+       "options": [
+        "Take a quick photo; nobody will know",
+        "Make a video call from the compartment",
+        "Take no photo and cast your vote in secret"
+       ],
+       "answer": 2,
+       "explain": "Your vote is secret by law, and phones and photos are not allowed in the voting compartment. Secrecy keeps every voter free from pressure and vote-buying.",
+       "source": "Conduct of Elections Rules 1961, rule 49M; ECI instructions on mobile phones at polling stations"
+      },
+      {
+       "type": "mcq",
+       "prompt": "After you press the button, a printed slip shows behind a window like this for about 7 seconds. What is it for?",
+       "visual": "citizen-vvpat-slip-window",
+       "options": [
+        "To take home as your receipt",
+        "To check your vote was recorded as you cast it",
+        "To show to people waiting outside",
+        "To let you vote a second time"
+       ],
+       "answer": 1,
+       "explain": "The VVPAT slip shows the serial number, name and symbol you chose, then drops into a sealed box. You verify your vote and it still stays secret.",
+       "source": "Conduct of Elections Rules 1961, rule 49M; ECI EVM and VVPAT manual"
+      },
+      {
+       "type": "mcq",
+       "prompt": "The last row on this sample ballot unit says \"None of The Above\". What is that button for?",
+       "visual": "photo-citizen-ballot-unit",
+       "options": [
+        "To cancel your vote and start again",
+        "To call the polling officer for help",
+        "To vote for all the candidates together",
+        "To record that you choose none of the candidates"
+       ],
+       "answer": 3,
+       "explain": "NOTA lets you take part and still say that no candidate has your support. Your choice stays secret, like any other vote. It came after a Supreme Court judgment in 2013.",
+       "source": "PUCL v. Union of India (Supreme Court, 2013); Election Commission of India"
+      },
+      {
+       "type": "tf",
+       "prompt": "If a person's Fundamental Rights are violated, the Constitution allows them to approach this court, the Supreme Court of India, directly.",
+       "visual": "photo-citizen-supreme-court",
+       "answer": 0,
+       "explain": "True. Article 32 makes this a Fundamental Right in itself, because rights mean little without a way to enforce them. High Courts can also help, under Article 226.",
+       "source": "Constitution of India, Articles 32 and 226"
+      },
+      {
+       "type": "scenario",
+       "prompt": "On voting day you see this notice near your polling station. A friend asks you to stand at the gate and ask voters to support a candidate. What do you do?",
+       "visual": "photo-citizen-canvassing-notice",
+       "options": [
+        "Do it, but speak softly",
+        "Say no; voters must be left to choose freely here",
+        "Do it only until the queue gets long"
+       ],
+       "answer": 1,
+       "explain": "On polling day, asking for votes within 100 metres of a polling station is an offence. The space is kept calm so that everyone can vote without pressure.",
+       "source": "Representation of the People Act 1951, Section 130"
       }
      ]
     }

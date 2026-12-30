@@ -5,6 +5,10 @@
   'use strict';
 
   var CONTENT = window.NAGRIK_CONTENT || { units: [] };
+  var VISUALS = {};   // id -> { alt, svg } drawings from visuals.js, or { alt, img, author, license, ... } photographs from photos.js
+  var PHOTOS = window.NAGRIK_PHOTOS || {};
+  Object.keys(window.NAGRIK_VISUALS || {}).forEach(function (k) { VISUALS[k] = window.NAGRIK_VISUALS[k]; });
+  Object.keys(PHOTOS).forEach(function (k) { VISUALS[k] = PHOTOS[k]; });
   var LS_KEY = 'nagrik.v1';
   var DAILY_GOAL = 40;
   var MAX_CHALLANS = 3;
@@ -141,6 +145,32 @@
     for (var i = 0; i < 3; i++) w.appendChild(icon(STAR, i < n ? 'on' : ''));
     return w;
   }
+  function safeUrl(u) { return typeof u === 'string' && /^https:\/\//.test(u) ? u : null; }
+  // Attribution the photo's licence asks for: author, licence, and a link to the original.
+  function creditLine(v) {
+    var c = el('span', { class: 'credit' }, 'Photo: ' + (v.author || 'Unknown author') + ', ');
+    var lu = safeUrl(v.licenseUrl), su = safeUrl(v.sourceUrl);
+    c.appendChild(lu ? el('a', { href: lu, rel: 'noopener', text: v.license }) : document.createTextNode(v.license || ''));
+    c.appendChild(document.createTextNode(', '));
+    c.appendChild(su ? el('a', { href: su, rel: 'noopener', text: 'Wikimedia Commons' }) : document.createTextNode('Wikimedia Commons'));
+    return c;
+  }
+  // A drawing on a white plate, so sign colours stay true in the dark theme.
+  function plate(id, cls) {
+    var v = VISUALS[id];
+    var box = el('span', { class: 'plate' + (cls ? ' ' + cls : '') });
+    if (!v) { box.textContent = '?'; return box; }
+    if (v.img) {
+      box.className += ' photo';
+      box.appendChild(el('img', { src: v.img, alt: v.alt, width: v.w, height: v.h }));
+      box.appendChild(creditLine(v));
+      return box;
+    }
+    box.innerHTML = v.svg;   // trusted: authored in visuals.js and checked by tools/validate-content.js
+    var svg = box.querySelector('svg');
+    if (svg) { svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', v.alt); svg.setAttribute('focusable', 'false'); }
+    return box;
+  }
   function shuffle(a) {
     a = a.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -161,7 +191,7 @@
   }
 
   // ---------- home: the road ----------
-  function unlocked(i) { return i === 0 || !!state.done[LESSONS[i - 1].key]; }
+  function unlocked(i) { return i === 0 || !!state.done[LESSONS[i].key] || !!state.done[LESSONS[i - 1].key]; }
   function nextIndex() {
     for (var i = 0; i < LESSONS.length; i++) if (!state.done[LESSONS[i].key]) return i;
     return -1;
@@ -231,13 +261,21 @@
     });
     if (LESSONS.length) root.appendChild(el('p', { class: 'end', text: nx < 0 ? 'You have reached the end of the road. Revise to keep it fresh.' : LESSONS.length + ' lessons across ' + CONTENT.units.length + ' stretches.' }));
     else root.appendChild(el('p', { class: 'end', text: 'Lessons could not be loaded. Reload the page to try again.' }));
+    var pids = Object.keys(PHOTOS);
+    if (pids.length) {
+      var list = el('ul');
+      pids.forEach(function (id) { list.appendChild(el('li', null, PHOTOS[id].alt + '. ', creditLine(PHOTOS[id]))); });
+      root.appendChild(el('details', { class: 'credits', id: 'photo-credits' },
+        el('summary', { text: 'Photo credits (' + pids.length + ')' }),
+        el('p', { text: 'Photographs are from Wikimedia Commons, resized, and used under the licence shown for each.' }), list));
+    }
     show(root, true);
   }
 
   // ---------- lesson session ----------
   function makeItem(id) {
     var q = QINDEX[id], it = { id: id };
-    if (q.type === 'mcq' || q.type === 'scenario' || q.type === 'fill') it.perm = shuffle(range(q.options.length));
+    if (q.type === 'mcq' || q.type === 'scenario' || q.type === 'fill' || q.type === 'pick') it.perm = shuffle(range(q.options.length));
     else if (q.type === 'order') {
       var p = shuffle(range(q.steps.length));
       if (p.every(function (v, i) { return v === i; })) p.reverse();
@@ -263,7 +301,7 @@
     renderQuestion();
   }
 
-  var KIND = { mcq: 'Pick the right answer', scenario: 'What would you do?', tf: 'True or false?', fill: 'Fill the blank', match: 'Match the pairs', order: 'Put in order' };
+  var KIND = { mcq: 'Pick the right answer', scenario: 'What would you do?', tf: 'True or false?', fill: 'Fill the blank', pick: 'Tap the right picture', match: 'Match the pairs', order: 'Put in order' };
 
   function renderQuestion() {
     var it = session.items[session.queue[session.pos]], q = QINDEX[it.id];
@@ -289,6 +327,7 @@
       h.appendChild(document.createTextNode(parts.slice(1).join('___')));
     } else h.textContent = q.prompt;
     qbox.appendChild(h);
+    if (q.visual && VISUALS[q.visual]) qbox.appendChild(plate(q.visual, 'hero'));
     root.appendChild(qbox);
 
     var body = el('div', { id: 'q-body' });
@@ -298,9 +337,10 @@
 
     var checkBtn = el('button', { class: 'btn', type: 'button', id: 'check-btn', disabled: true, text: 'Check', onclick: function () { check(); } });
 
-    if (q.type === 'mcq' || q.type === 'scenario' || q.type === 'fill' || q.type === 'tf') {
+    if (q.type === 'mcq' || q.type === 'scenario' || q.type === 'fill' || q.type === 'tf' || q.type === 'pick') {
       var labels = q.type === 'tf' ? ['True', 'False'] : it.perm.map(function (oi) { return q.options[oi]; });
-      var wrap = el('div', { class: 'opts' + (q.type === 'tf' ? ' two' : ''), role: 'group', 'aria-labelledby': 'q-prompt' });
+      var isPick = q.type === 'pick';
+      var wrap = el('div', { class: 'opts' + (q.type === 'tf' ? ' two' : '') + (isPick ? ' pics' : ''), role: 'group', 'aria-labelledby': 'q-prompt' });
       labels.forEach(function (text, k) {
         wrap.appendChild(el('button', { class: 'opt', type: 'button', id: 'opt-' + k, 'aria-pressed': 'false', onclick: function () {
           if (ui.answered) return;
@@ -308,7 +348,7 @@
           Array.prototype.forEach.call(wrap.children, function (b, j) { b.setAttribute('aria-pressed', j === k ? 'true' : 'false'); });
           if (q.type === 'fill') document.getElementById('blank').textContent = text;
           checkBtn.disabled = false;
-        } }, q.type === 'tf' ? null : el('span', { class: 'key', text: String(k + 1) }), el('span', { text: text })));
+        } }, q.type === 'tf' ? null : el('span', { class: 'key', text: String(k + 1) }), isPick ? plate(text) : el('span', { text: text })));
       });
       body.appendChild(wrap);
       act.appendChild(checkBtn);
@@ -390,7 +430,7 @@
       if (ui.sel == null) return;
       k = it.perm.indexOf(q.answer);
       ok = ui.sel === k;
-      correctText = q.options[q.answer];
+      correctText = q.type === 'pick' ? null : q.options[q.answer];   // the right picture is already outlined
       mark(ui.sel, k);
     }
     finishAnswer(ok, ok ? null : correctText);
