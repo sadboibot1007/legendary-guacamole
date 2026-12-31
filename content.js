@@ -7,6 +7,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Safety basics",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -107,6 +108,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Signals and lanes",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -196,6 +198,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "The responsible driver",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -295,6 +298,8 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Read the signs",
+     "verified": "2026-12-30",
+     "open": [2],
      "questions": [
       {
        "type": "pick",
@@ -422,6 +427,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Walking safely",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -510,6 +516,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Queues and seats",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -611,6 +618,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Railway safety",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -701,6 +709,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Spot the signals",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "pick",
@@ -828,6 +837,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Bin it right",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -929,6 +939,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Sort at source",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -1029,6 +1040,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Beyond the bin",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -1117,6 +1129,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Know your bins",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "pick",
@@ -1238,6 +1251,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Keeping it down",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -1340,6 +1354,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Festivals and processions",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -1428,6 +1443,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Clean air habits",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -1528,6 +1544,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Signs of quiet",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "pick",
@@ -1656,6 +1673,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Everyday courtesy",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -1745,6 +1763,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Good neighbours",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -1845,6 +1864,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Protecting shared heritage",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -1932,6 +1952,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Signs around us",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "pick",
@@ -2044,6 +2065,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Numbers to remember",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -2145,6 +2167,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Fire and gas safety",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -2235,6 +2258,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "At a road crash",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -2324,6 +2348,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Spot the lifesavers",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "pick",
@@ -2446,6 +2471,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Guard your secrets",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -2534,6 +2560,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Spot the scam",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -2622,6 +2649,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Kind and careful online",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -2721,6 +2749,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Read the screen",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "pick",
@@ -2835,6 +2864,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Everyday citizen",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -2925,6 +2955,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Vote and flag",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -3026,6 +3057,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Rights with responsibility",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "mcq",
@@ -3114,6 +3146,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Know your symbols",
+     "verified": "2026-12-30",
      "questions": [
       {
        "type": "pick",

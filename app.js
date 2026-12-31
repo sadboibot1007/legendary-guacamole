@@ -9,6 +9,10 @@
   var PHOTOS = window.NAGRIK_PHOTOS || {};
   Object.keys(window.NAGRIK_VISUALS || {}).forEach(function (k) { VISUALS[k] = window.NAGRIK_VISUALS[k]; });
   Object.keys(PHOTOS).forEach(function (k) { VISUALS[k] = PHOTOS[k]; });
+  // Local rules from local.js: cities [{ id, name, state }], notes [{ city, unit, text, source, url, verified }].
+  var LOCAL = window.NAGRIK_LOCAL || { cities: [], notes: [] };
+  var CITY = {};
+  LOCAL.cities.forEach(function (c) { CITY[c.id] = c; });
   var LS_KEY = 'nagrik.v1';
   var DAILY_GOAL = 40;
   var MAX_CHALLANS = 3;
@@ -27,9 +31,11 @@
   });
 
   // ---------- state ----------
-  var state = { xp: 0, streak: 0, lastDay: '', dayXp: 0, done: {}, miss: [] };
+  var state = { xp: 0, streak: 0, lastDay: '', dayXp: 0, done: {}, miss: [], city: '' };   // city '' means all India
   var session = null;   // lesson in progress (plain JSON, survives a page update)
   var ui = null;        // per-question transient picks
+  var view = '';        // screen on show: home, brief, question or result
+  var briefIdx = -1;    // lesson whose opening screen is on show
 
   function dayStr(offset) {
     var d = new Date();
@@ -38,7 +44,7 @@
     return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (dd < 10 ? '0' : '') + dd;
   }
   function clean(s) {
-    var o = { xp: 0, streak: 0, lastDay: '', dayXp: 0, done: {}, miss: [] };
+    var o = { xp: 0, streak: 0, lastDay: '', dayXp: 0, done: {}, miss: [], city: '' };
     if (!s || typeof s !== 'object') return o;
     o.xp = Math.max(0, s.xp | 0);
     o.streak = Math.max(0, s.streak | 0);
@@ -50,6 +56,7 @@
         if (n > 0) o.done[k] = Math.min(3, n);
       });
     }
+    if (typeof s.city === 'string' && Object.prototype.hasOwnProperty.call(CITY, s.city)) o.city = s.city;
     if (Array.isArray(s.miss)) o.miss = s.miss.filter(function (id) { return typeof id === 'string' && QINDEX[id]; }).slice(-60);
     return o;
   }
@@ -77,6 +84,7 @@
       state.lastDay = o.lastDay; state.streak = o.streak; state.dayXp = o.dayXp; changed = true;
     }
     if (!state.miss.length && o.miss.length) { state.miss = o.miss; changed = true; }
+    if (!state.city && o.city) { state.city = o.city; changed = true; }
     return changed;
   }
   function pushRemote() {
@@ -104,7 +112,8 @@
         if (snap.exists && merge(snap.data())) {
           saveLocal();
           renderStats();
-          if (!session) renderHome();
+          if (view === 'home') renderHome();
+          else if (view === 'brief') renderBrief(briefIdx);
         }
         if (remoteDirty) pushRemote();
       });
@@ -190,6 +199,64 @@
     document.getElementById('stat-xp').textContent = state.xp;
   }
 
+  // ---------- last verified date and city rules ----------
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  function niceDate(s) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(s || '');
+    return m && MONTHS[m[2] - 1] ? Number(m[3]) + ' ' + MONTHS[m[2] - 1] + ' ' + m[1] : '';
+  }
+  function verifiedLine(L) {
+    var d = niceDate(L.lesson.verified), n = (L.lesson.open || []).length;
+    return el('p', { class: 'verified', id: 'verified' },
+      el('b', { text: d ? 'Last verified: ' + d : 'Not verified yet' }),
+      el('span', { text: 'National rules in this lesson, checked against official sources.' + (n ? ' ' + n + (n === 1 ? ' answer is' : ' answers are') + ' still being confirmed.' : '') })
+    );
+  }
+  function localNote(unitId) {
+    var c = CITY[state.city];
+    if (!c) return el('p', { class: 'local-none', text: 'Fines and local rules differ by state and city. Choose your city to see a local rule for this topic.' });
+    var found = LOCAL.notes.filter(function (n) { return n.city === c.id && n.unit === unitId; });
+    if (!found.length) return el('p', { class: 'local-none', text: 'No ' + c.name + ' rule has been confirmed for this topic yet. The national rules in this lesson still apply. Check with your municipal corporation or the police for local fines.' });
+    var box = el('div', { class: 'local-notes' });
+    found.forEach(function (n) {
+      var u = safeUrl(n.url);
+      box.appendChild(el('div', { class: 'local-note' },
+        el('h2', { text: 'In ' + c.name }),
+        el('p', { text: n.text }),
+        el('p', { class: 'src' }, u ? el('a', { href: u, rel: 'noopener', text: n.source }) : n.source, '. Verified ' + niceDate(n.verified) + '.')
+      ));
+    });
+    return box;
+  }
+  function cityPanel(unitId) {
+    var slot = el('div', { id: 'local', 'aria-live': 'polite' }, localNote(unitId));
+    var sel = el('select', { id: 'city', onchange: function () {
+      state.city = CITY[sel.value] ? sel.value : '';
+      save();
+      slot.textContent = '';
+      slot.appendChild(localNote(unitId));
+    } }, el('option', { value: '', text: 'All India (national rules)' }));
+    LOCAL.cities.forEach(function (c) { sel.appendChild(el('option', { value: c.id, text: c.name + ', ' + c.state })); });
+    sel.value = state.city;
+    return el('div', { class: 'city' }, el('label', { for: 'city', text: 'Your city' }), sel, slot);
+  }
+  function renderBrief(idx) {
+    var L = LESSONS[idx];
+    if (!L || !unlocked(idx)) return;
+    session = null; ui = null; view = 'brief'; briefIdx = idx;
+    var root = el('div', { class: 'brief' },
+      el('div', { class: 'lbar' }, el('button', { class: 'x', type: 'button', id: 'quit-btn', 'aria-label': 'Back to the road', onclick: renderHome }, icon(CLOSE)),
+        el('span', { class: 'kind', text: 'KM ' + (idx + 1) + ' \u00b7 ' + L.unit.title })),
+      el('h1', { text: L.lesson.title }),
+      el('p', { class: 'brief-n', text: L.lesson.questions.length + ' questions' }),
+      verifiedLine(L),
+      LOCAL.cities.length ? cityPanel(L.unit.id) : null,
+      el('button', { class: 'btn', type: 'button', id: 'begin-btn', text: 'Start lesson', onclick: function () { startLesson(idx); } })
+    );
+    show(root, false);
+    document.getElementById('begin-btn').focus({ preventScroll: true });
+  }
+
   // ---------- home: the road ----------
   function unlocked(i) { return i === 0 || !!state.done[LESSONS[i].key] || !!state.done[LESSONS[i - 1].key]; }
   function nextIndex() {
@@ -205,7 +272,7 @@
   }
 
   function renderHome() {
-    session = null; ui = null;
+    session = null; ui = null; view = 'home';
     renderStats();
     var root = el('div');
     var nx = nextIndex();
@@ -225,7 +292,7 @@
       )
     );
     if (nx >= 0) {
-      todayBox.appendChild(el('button', { class: 'btn', type: 'button', id: 'continue-btn', text: doneCount ? 'Continue' : 'Start', onclick: function () { startLesson(nx); } }));
+      todayBox.appendChild(el('button', { class: 'btn', type: 'button', id: 'continue-btn', text: doneCount ? 'Continue' : 'Start', onclick: function () { renderBrief(nx); } }));
     }
     if (reviewPool().length) {
       todayBox.appendChild(el('button', { class: 'btn quiet', type: 'button', id: 'review-btn', text: state.miss.length ? 'Revise mistakes' : 'Revise', onclick: startReview }));
@@ -245,7 +312,7 @@
         var idx = n++, key = u.id + '.' + li, got = state.done[key] || 0, open = unlocked(idx);
         var cls = 'km ' + (idx % 2 ? 'r' : 'l') + (idx === nx ? ' next' : '') + (open ? '' : ' locked');
         var label = 'Lesson ' + (idx + 1) + ': ' + l.title + (got ? ', done, ' + got + ' of 3 stars' : open ? ', ready' : ', locked');
-        var stone = el('button', { class: 'stone' + (got ? ' done' : ''), type: 'button', id: 'km-' + (idx + 1), disabled: !open, 'aria-label': label, onclick: function () { startLesson(idx); } },
+        var stone = el('button', { class: 'stone' + (got ? ' done' : ''), type: 'button', id: 'km-' + (idx + 1), disabled: !open, 'aria-label': label, onclick: function () { renderBrief(idx); } },
           el('span', { class: 'cap', text: 'KM' }),
           el('span', { class: 'num', text: String(idx + 1) })
         );
@@ -305,6 +372,7 @@
 
   function renderQuestion() {
     var it = session.items[session.queue[session.pos]], q = QINDEX[it.id];
+    view = 'question';
     ui = { sel: null, placed: [], matched: {}, pick: null, slips: 0, answered: false };
 
     var root = el('div', { class: 'lesson' });
@@ -500,7 +568,7 @@
     save();
     var s = session, idx = -1;
     LESSONS.forEach(function (L, i) { if (L.key === s.key) idx = i; });
-    session = null;
+    session = null; view = 'result';
     var root = el('div', { class: 'result' },
       el('h1', { text: 'Three challans. Pulled over.' }),
       el('p', { text: 'No points lost. The ones you missed are saved for revision, and this stretch is ready when you are.' }),
@@ -551,11 +619,13 @@
       sources.slice(0, 8).forEach(function (t) { ul.appendChild(el('li', { text: t })); });
       root.appendChild(el('div', { class: 'rules' }, el('h2', { text: 'Rules you just practised' }), ul));
     }
+    var lesson = LESSONS.filter(function (L) { return L.key === s.key; })[0];
+    if (lesson) root.appendChild(el('div', { class: 'rules' }, verifiedLine(lesson), LOCAL.cities.length ? cityPanel(lesson.unit.id) : null));
     var row = el('div', { class: 'row' });
-    if (s.mode === 'lesson' && nx >= 0) row.appendChild(el('button', { class: 'btn', type: 'button', id: 'next-lesson-btn', text: 'Next: KM ' + (nx + 1), onclick: function () { startLesson(nx); } }));
+    if (s.mode === 'lesson' && nx >= 0) row.appendChild(el('button', { class: 'btn', type: 'button', id: 'next-lesson-btn', text: 'Next: KM ' + (nx + 1), onclick: function () { renderBrief(nx); } }));
     row.appendChild(el('button', { class: 'btn' + (row.children.length ? ' quiet' : ''), type: 'button', id: 'home-btn', text: 'Back to the road', onclick: renderHome }));
     root.appendChild(row);
-    session = null;
+    session = null; view = 'result';
     show(root, false);
     row.firstChild.focus();
   }
@@ -579,10 +649,12 @@
     var s = saved && saved.session;
     var valid = s && Array.isArray(s.items) && Array.isArray(s.queue) && s.pos < s.queue.length &&
       s.items.every(function (it) { return it && QINDEX[it.id]; });
-    if (valid) { session = s; renderQuestion(); } else renderHome();
+    if (valid) { session = s; renderQuestion(); }
+    else if (saved && typeof saved.brief === 'number' && LESSONS[saved.brief] && unlocked(saved.brief)) renderBrief(saved.brief);
+    else renderHome();
     initRemote();
   }
   var hot = window.claude && window.claude.hot;
-  if (hot && hot.snapshot) hot.snapshot(function () { return { session: session }; });
+  if (hot && hot.snapshot) hot.snapshot(function () { return { session: session, brief: view === 'brief' ? briefIdx : null }; });
   if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
 })();

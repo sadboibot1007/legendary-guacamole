@@ -2,6 +2,23 @@
 
 Newest first. Written by the `/update-laws` command.
 
+## 2026-12-31 (city rules added)
+
+- **Added:** `local.js` with 50 local rules, fines and helplines for eight cities, each from an official page opened on
+  31 December 2026. Every lesson now has a `verified` date; all start at 30 December 2026, the date of the last full check.
+- **Left out because they could not be confirmed as current:**
+  - Bengaluru: waste and air (only national rules found); defacing walls (the 2026 amendment to the Greater Bengaluru
+    Governance Act was not read).
+  - Chennai: waste bye-laws of 2019 (three streams, older than the Solid Waste Management Rules 2026); cracker timings
+    (the order found covered Deepavali 2026 only).
+  - Kolkata: helmet fine (official status of the page not confirmed); silence zones (2009 notification); waste and pet fines
+    (state civic rules reported from 1 September 2026 were not found).
+  - Pune: helmet fine and waste fines (not found); open burning (seen only at second hand).
+  - Ahmedabad: helmet fine and waste fines (official pages did not open or are still drafts).
+- **Worded without an amount** because official sources differ or may be out of date: Delhi Metro spitting, Mumbai helmet,
+  Mumbai waste burning, Hyderabad helmet.
+- **Watch:** Kolkata Municipal Corporation amounts rise every 1 April; firecracker orders change before each Diwali.
+
 ## 2026-12-30
 
 - **Run:** started 21:52 IST, artifact updated 22:08 IST (within the 12-hour window). Scheduled run.

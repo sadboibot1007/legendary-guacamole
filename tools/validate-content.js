@@ -68,6 +68,43 @@ function validatePhotos(p, dir) {
   });
   return errs;
 }
+// A real calendar date that is not later than tomorrow (allows for time zones).
+function goodDate(s) {
+  if (!/^\d{4}-\d\d-\d\d$/.test(s || '')) return false;
+  const t = Date.parse(s + 'T00:00:00Z');
+  return !isNaN(t) && new Date(t).toISOString().slice(0, 10) === s && t <= Date.now() + 86400000;
+}
+// Local rules: only official Indian sites may be cited.
+const OFFICIAL = /(^|\.)(gov\.in|nic\.in)$/;
+const OFFICIAL_EXTRA = [   // official metro and municipal sites without a .gov.in address
+  'new.delhimetrorail.com', 'www.bmrc.co.in', 'ltmetro.com', 'chennaimetrorail.org', 'mmrcl.com', 'www.punemetrorail.org', 'www.gujaratmetrorail.com', 'www.kmcgov.in'
+];
+function loadLocal(file) {
+  if (!fs.existsSync(file)) throw new Error('local.js is missing');
+  const sandbox = { window: {} };
+  vm.runInNewContext(fs.readFileSync(file, 'utf8'), sandbox, { filename: file });
+  const l = sandbox.window.NAGRIK_LOCAL;
+  if (!l || !Array.isArray(l.cities) || !Array.isArray(l.notes)) throw new Error('local.js does not set window.NAGRIK_LOCAL');
+  return l;
+}
+function validateLocal(l, unitIds) {
+  const errs = [], ids = l.cities.map(c => c.id), seen = new Set();
+  if (!distinct(ids)) errs.push('local: duplicate city ids');
+  l.cities.forEach(c => { if (!/^[a-z][a-z0-9-]*$/.test(c.id || '') || !str(c.name, 30) || !str(c.state, 30)) errs.push('local: bad city ' + c.id); });
+  l.notes.forEach(n => {
+    const id = n.city + '/' + n.unit, bad = m => errs.push('local ' + id + ': ' + m);
+    if (!ids.includes(n.city)) bad('unknown city');
+    if (!unitIds.includes(n.unit)) bad('unknown unit');
+    if (seen.has(id)) bad('more than one note'); seen.add(id);
+    if (!str(n.text, 200)) bad('text missing or over 200 characters');
+    if (!str(n.source, 140)) bad('source missing or over 140 characters');
+    if (!goodDate(n.verified)) bad('verified must be a past date, YYYY-MM-DD');
+    let u = null; try { u = new URL(n.url); } catch (e) { /* reported below */ }
+    if (!u || u.protocol !== 'https:' || !(OFFICIAL.test(u.hostname) || OFFICIAL_EXTRA.includes(u.hostname))) bad('url must be https on an official site');
+    if (/[<>]/.test(JSON.stringify(n))) bad('angle brackets are not allowed');
+  });
+  return errs;
+}
 function index(c) {
   const map = {};
   c.units.forEach(u => (u.lessons || []).forEach((l, li) => (l.questions || []).forEach((q, qi) => {
@@ -91,6 +128,8 @@ function validate(c, visuals, photos) {
     u.lessons.forEach((l, li) => {
       const lid = u.id + '.' + li;
       if (!str(l.title, 40)) errs.push(lid + ': lesson title');
+      if (!goodDate(l.verified)) errs.push(lid + ': verified must be a past date, YYYY-MM-DD');
+      if (l.open !== undefined && (!Array.isArray(l.open) || !distinct(l.open) || !l.open.every(i => Number.isInteger(i) && l.questions && l.questions[i]))) errs.push(lid + ': open must list question positions');
       if (!Array.isArray(l.questions) || l.questions.length < 4) { errs.push(lid + ': fewer than 4 questions'); return; }
       l.questions.forEach((q, qi) => {
         const id = lid + '.' + qi, bad = m => errs.push(id + ' (' + q.type + '): ' + m);
@@ -139,6 +178,9 @@ try {
   errs = validateVisuals(visuals).concat(validatePhotos(photos, dir));
   const all = Object.assign({}, visuals, photos);
   errs = errs.concat(validate(content, all, photos));
+  const local = loadLocal(path.join(dir, 'local.js'));
+  errs = errs.concat(validateLocal(local, content.units.map(u => u.id)));
+  console.log(local.cities.length + ' cities, ' + local.notes.length + ' local rules');
   console.log(Object.keys(visuals).length + ' drawings, ' + Object.keys(photos).length + ' photographs');
 } catch (e) { console.error('INVALID: ' + e.message); process.exit(1); }
 const cur = index(content);

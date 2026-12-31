@@ -26,6 +26,10 @@ Points, stars, a daily goal and a day streak keep the habit going.
 Each stretch ends with a picture lesson built on what people meet on the street: 82 drawings of road signs, signals,
 bins, labels and screens, and 23 photographs taken in India.
 
+Every lesson opens with the date its national rules were last verified and a city selector. Pick a city to see a local
+rule, fine or helpline for that topic. Eight cities are listed so far: Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad,
+Kolkata, Mumbai and Pune. Where no local rule could be confirmed on an official page, the app says so.
+
 ## Run it
 
 There is no build step and no dependency to install. Serve the folder with any static web server:
@@ -44,6 +48,7 @@ Then open http://localhost:8765. Opening `index.html` straight from disk also wo
 | `styles.css` | Styles, light and dark themes |
 | `app.js` | Lesson path, quiz engine, progress |
 | `content.js` | All lessons and questions |
+| `local.js` | Cities and their local rules, each with an official source and the date it was verified |
 | `visuals.js` | Drawings used by picture questions, as SVG |
 | `photos.js` | Photograph descriptions, authors, licences and source links |
 | `photos/` | The photographs |
@@ -57,7 +62,8 @@ signed-in viewer's private record; on any other host that part is skipped.
 ## Editing content
 
 `content.js` sets `window.NAGRIK_CONTENT = { units: [...] }`. Each unit has an `id`, `title`, `blurb` and
-`lessons`; each lesson has a `title` and `questions`. A question has a `type`, `prompt`, `explain` and `source`,
+`lessons`; each lesson has a `title`, a `verified` date (YYYY-MM-DD), `questions` and, if some answers could not be
+confirmed, `open` with their positions. A question has a `type`, `prompt`, `explain` and `source`,
 plus:
 
 - `mcq`: 4 `options`, `answer` is the index of the correct one
@@ -73,6 +79,9 @@ plus:
 To add a photograph, save it as `photos/<id>.jpg`, with an id starting `photo-`, and add its `alt`, `img`, `author`,
 `license`, `licenseUrl`, `sourceUrl`, `w` and `h` to `photos.js`. The validator accepts only Wikimedia Commons files that are
 CC0, public domain, GODL-India, CC BY or CC BY-SA.
+
+`local.js` sets `window.NAGRIK_LOCAL = { cities: [...], notes: [...] }`. A note has a `city`, `unit`, `text`, `source`, `url`
+and `verified` date. There is at most one note per city and unit, and the link must be to an official site.
 
 Saved progress is keyed by unit id and lesson position, so change questions in place; do not reorder or remove
 questions or lessons. New questions can go at the end of a lesson. After any edit, run:
