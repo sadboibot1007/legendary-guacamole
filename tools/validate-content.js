@@ -102,7 +102,7 @@ function validateLocal(l, unitIds) {
       const st = (l.cities.find(c => c.id === n.city) || {}).state, k = 'state ' + st + '/' + n.unit;
       if (seen.has(k)) bad('more than one statewide note'); seen.add(k);
     }
-    if (!str(n.text, 200)) bad('text missing or over 200 characters');
+    if (!str(n.text, 130)) bad('text missing or over 130 characters');
     if (!str(n.source, 140)) bad('source missing or over 140 characters');
     if (!goodDate(n.verified)) bad('verified must be a past date, YYYY-MM-DD');
     let u = null; try { u = new URL(n.url); } catch (e) { /* reported below */ }

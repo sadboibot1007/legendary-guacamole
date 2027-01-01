@@ -2,6 +2,14 @@
 
 Newest first. Written by the `/update-laws` command.
 
+## 2027-01-01 (local rules reworded)
+
+- **Checked:** all 50 local rules, each against its official page or document opened on 1 January 2027. All 50 confirmed.
+- **Reworded:** all 50, to be shorter and lead with the action or the fine. No amount, number or date was changed.
+- **Added from the same source:** the Bengaluru helmet rule now also gives the 3-month licence disqualification.
+- **Added limit:** the validator now rejects a local rule longer than 130 characters.
+- **Still without an amount:** Delhi Metro spitting, Mumbai helmet, Mumbai waste burning and Hyderabad helmet, as before.
+
 ## 2026-12-31 (city rules added)
 
 - **Added:** `local.js` with 50 local rules, fines and helplines for eight cities, each from an official page opened on
