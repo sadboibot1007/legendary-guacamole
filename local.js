@@ -235,9 +235,9 @@ window.NAGRIK_LOCAL = {
   {
    "city": "delhi",
    "unit": "transit",
-   "text": "Spitting or sitting on the floor of a metro train can bring a fine and removal from the carriage.",
-   "source": "Delhi Metro Rail Corporation, Penalties",
-   "url": "https://new.delhimetrorail.com/en/penalties",
+   "text": "Spitting or sitting on the floor of a metro train can bring a penalty of up to Rs 2,500 and removal from the carriage.",
+   "source": "Metro Railways Act 2002, section 59, as amended from 19 June 2026 (Gazette of India, Act 8 of 2026)",
+   "url": "https://egazette.gov.in/WriteReadData/2026/271642.pdf",
    "verified": "2027-01-01"
   },
   {
@@ -291,9 +291,9 @@ window.NAGRIK_LOCAL = {
   {
    "city": "hyderabad",
    "unit": "road",
-   "text": "Riding without a helmet brings a fine and can lead to licence suspension.",
-   "source": "Hyderabad Traffic Police, Helmet Safety page",
-   "url": "https://echallan.tspolice.gov.in/htp/helmet.html",
+   "text": "The law sets a Rs 1,000 penalty and a 3-month licence disqualification for riding without a helmet.",
+   "source": "Motor Vehicles Act 1988, section 194D (Motor Vehicles Amendment Act 2019)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3d827f12e35eae370ba9c65b7f6026695/uploads/2024/01/202401291919512126.pdf",
    "verified": "2027-01-01"
   },
   {
@@ -387,7 +387,7 @@ window.NAGRIK_LOCAL = {
   {
    "city": "mumbai",
    "unit": "road",
-   "text": "Riding without a helmet can bring a fine and a 3-month licence disqualification.",
+   "text": "Riding without a helmet, as rider or pillion, brings a Rs 1,000 fine and a 3-month licence disqualification.",
    "source": "Mumbai Traffic Police, Offence Details Version 21.0 (list of offences and fines)",
    "url": "https://cdnbbsr.s3waas.gov.in/s3d827f12e35eae370ba9c65b7f6026695/uploads/2025/01/202501041665079600.pdf",
    "verified": "2027-01-01"
@@ -411,7 +411,7 @@ window.NAGRIK_LOCAL = {
   {
    "city": "mumbai",
    "unit": "air",
-   "text": "Burning waste can bring a municipal (BMC) fine.",
+   "text": "Burning waste can bring a municipal (BMC) fine of up to Rs 10,000.",
    "source": "Brihanmumbai Municipal Corporation, Civic Diary 2026",
    "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/BMC_English%20Civic%20Diary_2026.pdf",
    "verified": "2027-01-01"

@@ -8,7 +8,15 @@ Newest first. Written by the `/update-laws` command.
 - **Reworded:** all 50, to be shorter and lead with the action or the fine. No amount, number or date was changed.
 - **Added from the same source:** the Bengaluru helmet rule now also gives the 3-month licence disqualification.
 - **Added limit:** the validator now rejects a local rule longer than 130 characters.
-- **Still without an amount:** Delhi Metro spitting, Mumbai helmet, Mumbai waste burning and Hyderabad helmet, as before.
+- **Amounts added** to four rules that had none:
+  - Delhi Metro spitting or sitting on the floor: up to Rs 2,500. Act 8 of 2026 raised section 59(1) from Rs 500, in force from
+    19 June 2026 (S.O. 3241(E)). Delhi Metro's own penalties page still shows Rs 200, the older amount; do not go back to it.
+  - Mumbai helmet: Rs 1,000 and 3 months, from the traffic police list, version 21.0 (items 108 to 111, section 194D).
+  - Hyderabad helmet: Rs 1,000 and 3 months, from section 194D. The Hyderabad police site still lists Rs 100 and Rs 200 under
+    section 177. Since 15 August 2026 (S.O. 4100(E)), section 200 no longer lists section 194D among offences states can compound.
+  - Mumbai waste burning: up to Rs 10,000. The Civic Diary 2026 lists Rs 10,000 for burning waste; the 2025 by-laws text ties that
+    amount to commercial or large-scale burning. The Rs 1,000 amount reported in March 2025 was not found in an official source.
+- **To check:** the Bengaluru police page still gives Rs 500 for no helmet, which may also predate the 15 August 2026 change.
 
 ## 2026-12-31 (city rules added)
 
