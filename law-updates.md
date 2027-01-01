@@ -5,8 +5,7 @@ Newest first. Written by the `/update-laws` command.
 ## 2027-01-01 (local rules reworded)
 
 - **Checked:** all 50 local rules, each against its official page or document opened on 1 January 2027. All 50 confirmed.
-- **Reworded:** all 50, to be shorter and lead with the action or the fine. No amount, number or date was changed.
-- **Added from the same source:** the Bengaluru helmet rule now also gives the 3-month licence disqualification.
+- **Reworded:** all 50, to be shorter and lead with the action or the fine. The rewording itself changed no amount, number or date.
 - **Added limit:** the validator now rejects a local rule longer than 130 characters.
 - **Amounts added** to four rules that had none:
   - Delhi Metro spitting or sitting on the floor: up to Rs 2,500. Act 8 of 2026 raised section 59(1) from Rs 500, in force from
@@ -16,7 +15,9 @@ Newest first. Written by the `/update-laws` command.
     section 177. Since 15 August 2026 (S.O. 4100(E)), section 200 no longer lists section 194D among offences states can compound.
   - Mumbai waste burning: up to Rs 10,000. The Civic Diary 2026 lists Rs 10,000 for burning waste; the 2025 by-laws text ties that
     amount to commercial or large-scale burning. The Rs 1,000 amount reported in March 2025 was not found in an official source.
-- **To check:** the Bengaluru police page still gives Rs 500 for no helmet, which may also predate the 15 August 2026 change.
+- **Amount changed:** the Bengaluru helmet rule now gives Rs 1,000 and 3 months, from section 194D, instead of Rs 500.
+  The Bengaluru police page still gives Rs 500, but since 15 August 2026 section 200 no longer lists section 194D among offences
+  states can compound. No Karnataka notice on the amount was found; do not go back to Rs 500 on the police page alone.
 
 ## 2026-12-31 (city rules added)
 

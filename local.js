@@ -135,9 +135,9 @@ window.NAGRIK_LOCAL = {
   {
    "city": "bengaluru",
    "unit": "road",
-   "text": "Riding without a helmet brings a Rs 500 fine and a 3-month licence disqualification. This covers pillion riders too.",
-   "source": "Bengaluru Traffic Police, FAQ (Wearing of Helmet)",
-   "url": "https://btp.karnataka.gov.in/220/faq/en",
+   "text": "The law sets a Rs 1,000 penalty and a 3-month licence disqualification for riding without a helmet.",
+   "source": "Motor Vehicles Act 1988, section 194D (Motor Vehicles Amendment Act 2019)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3d827f12e35eae370ba9c65b7f6026695/uploads/2024/01/202401291919512126.pdf",
    "verified": "2027-01-01"
   },
   {
