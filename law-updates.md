@@ -18,6 +18,8 @@ Newest first. Written by the `/update-laws` command.
 - **Amount changed:** the Bengaluru helmet rule now gives Rs 1,000 and 3 months, from section 194D, instead of Rs 500.
   The Bengaluru police page still gives Rs 500, but since 15 August 2026 section 200 no longer lists section 194D among offences
   states can compound. No Karnataka notice on the amount was found; do not go back to Rs 500 on the police page alone.
+- **Pillion riders:** the Bengaluru and Hyderabad helmet rules name both rider and pillion, because section 194D applies to any breach of
+  section 129, which covers everyone above four years on a motorcycle.
 
 ## 2026-12-31 (city rules added)
 

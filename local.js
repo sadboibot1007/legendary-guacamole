@@ -135,8 +135,8 @@ window.NAGRIK_LOCAL = {
   {
    "city": "bengaluru",
    "unit": "road",
-   "text": "The law sets a Rs 1,000 penalty and a 3-month licence disqualification for riding without a helmet.",
-   "source": "Motor Vehicles Act 1988, section 194D (Motor Vehicles Amendment Act 2019)",
+   "text": "If the rider or pillion has no helmet, the law sets a Rs 1,000 penalty and a 3-month licence disqualification.",
+   "source": "Motor Vehicles Act 1988, sections 129 and 194D (Motor Vehicles Amendment Act 2019)",
    "url": "https://cdnbbsr.s3waas.gov.in/s3d827f12e35eae370ba9c65b7f6026695/uploads/2024/01/202401291919512126.pdf",
    "verified": "2027-01-01"
   },
@@ -291,8 +291,8 @@ window.NAGRIK_LOCAL = {
   {
    "city": "hyderabad",
    "unit": "road",
-   "text": "The law sets a Rs 1,000 penalty and a 3-month licence disqualification for riding without a helmet.",
-   "source": "Motor Vehicles Act 1988, section 194D (Motor Vehicles Amendment Act 2019)",
+   "text": "If the rider or pillion has no helmet, the law sets a Rs 1,000 penalty and a 3-month licence disqualification.",
+   "source": "Motor Vehicles Act 1988, sections 129 and 194D (Motor Vehicles Amendment Act 2019)",
    "url": "https://cdnbbsr.s3waas.gov.in/s3d827f12e35eae370ba9c65b7f6026695/uploads/2024/01/202401291919512126.pdf",
    "verified": "2027-01-01"
   },
