@@ -26,8 +26,8 @@ Points, stars, a daily goal and a day streak keep the habit going.
 Each stretch ends with a picture lesson built on what people meet on the street: 82 drawings of road signs, signals,
 bins, labels and screens, and 23 photographs taken in India.
 
-Every lesson opens with the date its national rules were last verified and a city selector. Pick a city to see a local
-rule, fine or helpline for that topic. Eight cities are listed so far: Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad,
+Every lesson opens with the date its national rules were last verified and a state and city selector. It lists all 28 states
+and 8 union territories. Pick yours to see a local rule, fine or helpline for that topic. Eight cities are covered so far: Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad,
 Kolkata, Mumbai and Pune. Where no local rule could be confirmed on an official page, the app says so.
 
 ## Run it
@@ -80,8 +80,9 @@ To add a photograph, save it as `photos/<id>.jpg`, with an id starting `photo-`,
 `license`, `licenseUrl`, `sourceUrl`, `w` and `h` to `photos.js`. The validator accepts only Wikimedia Commons files that are
 CC0, public domain, GODL-India, CC BY or CC BY-SA.
 
-`local.js` sets `window.NAGRIK_LOCAL = { cities: [...], notes: [...] }`. A note has a `city`, `unit`, `text`, `source`, `url`
-and `verified` date. There is at most one note per city and unit, and the link must be to an official site.
+`local.js` sets `window.NAGRIK_LOCAL = { states: [...], cities: [...], notes: [...] }`. A note has a `city`, `unit`, `text`, `source`, `url`
+and `verified` date. Add `statewide: true` when the rule covers the whole
+state. There is at most one note per city and unit, and the link must be to an official site.
 
 Saved progress is keyed by unit id and lesson position, so change questions in place; do not reorder or remove
 questions or lessons. New questions can go at the end of a lesson. After any edit, run:

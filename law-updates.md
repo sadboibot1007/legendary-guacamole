@@ -17,6 +17,8 @@ Newest first. Written by the `/update-laws` command.
   - Ahmedabad: helmet fine and waste fines (official pages did not open or are still drafts).
 - **Worded without an amount** because official sources differ or may be out of date: Delhi Metro spitting, Mumbai helmet,
   Mumbai waste burning, Hyderabad helmet.
+- **State selector:** lessons list all 36 states and union territories. Six rules whose sources cover a whole state (Gujarat,
+  Karnataka and Tamil Nadu) are also shown to learners outside the listed cities.
 - **Watch:** Kolkata Municipal Corporation amounts rise every 1 April; firecracker orders change before each Diwali.
 
 ## 2026-12-30

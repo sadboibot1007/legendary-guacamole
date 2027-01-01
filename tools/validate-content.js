@@ -90,12 +90,18 @@ function loadLocal(file) {
 function validateLocal(l, unitIds) {
   const errs = [], ids = l.cities.map(c => c.id), seen = new Set();
   if (!distinct(ids)) errs.push('local: duplicate city ids');
-  l.cities.forEach(c => { if (!/^[a-z][a-z0-9-]*$/.test(c.id || '') || !str(c.name, 30) || !str(c.state, 30)) errs.push('local: bad city ' + c.id); });
+  if (!Array.isArray(l.states) || l.states.length !== 36 || !distinct(l.states) || !l.states.every(s => str(s, 50))) errs.push('local: states must list the 36 states and union territories');
+  l.cities.forEach(c => { if (!/^[a-z][a-z0-9-]*$/.test(c.id || '') || !str(c.name, 30) || !(l.states || []).includes(c.state)) errs.push('local: bad city ' + c.id); });
   l.notes.forEach(n => {
     const id = n.city + '/' + n.unit, bad = m => errs.push('local ' + id + ': ' + m);
     if (!ids.includes(n.city)) bad('unknown city');
     if (!unitIds.includes(n.unit)) bad('unknown unit');
     if (seen.has(id)) bad('more than one note'); seen.add(id);
+    if (n.statewide !== undefined && n.statewide !== true) bad('statewide must be true or left out');
+    if (n.statewide) {
+      const st = (l.cities.find(c => c.id === n.city) || {}).state, k = 'state ' + st + '/' + n.unit;
+      if (seen.has(k)) bad('more than one statewide note'); seen.add(k);
+    }
     if (!str(n.text, 200)) bad('text missing or over 200 characters');
     if (!str(n.source, 140)) bad('source missing or over 140 characters');
     if (!goodDate(n.verified)) bad('verified must be a past date, YYYY-MM-DD');

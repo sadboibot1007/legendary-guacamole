@@ -9,8 +9,10 @@
   var PHOTOS = window.NAGRIK_PHOTOS || {};
   Object.keys(window.NAGRIK_VISUALS || {}).forEach(function (k) { VISUALS[k] = window.NAGRIK_VISUALS[k]; });
   Object.keys(PHOTOS).forEach(function (k) { VISUALS[k] = PHOTOS[k]; });
-  // Local rules from local.js: cities [{ id, name, state }], notes [{ city, unit, text, source, url, verified }].
-  var LOCAL = window.NAGRIK_LOCAL || { cities: [], notes: [] };
+  // Local rules from local.js: states [name], cities [{ id, name, state }], notes [{ city, unit, text, source, url, verified, statewide? }].
+  // A statewide note is shown for its city and for the rest of that city's state.
+  var LOCAL = window.NAGRIK_LOCAL || { states: [], cities: [], notes: [] };
+  var STATES = LOCAL.states || [];
   var CITY = {};
   LOCAL.cities.forEach(function (c) { CITY[c.id] = c; });
   var LS_KEY = 'nagrik.v1';
@@ -31,7 +33,7 @@
   });
 
   // ---------- state ----------
-  var state = { xp: 0, streak: 0, lastDay: '', dayXp: 0, done: {}, miss: [], city: '' };   // city '' means all India
+  var state = { xp: 0, streak: 0, lastDay: '', dayXp: 0, done: {}, miss: [], region: '', city: '' };   // region '' means all India; city '' means elsewhere in that state
   var session = null;   // lesson in progress (plain JSON, survives a page update)
   var ui = null;        // per-question transient picks
   var view = '';        // screen on show: home, brief, question or result
@@ -44,7 +46,7 @@
     return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (dd < 10 ? '0' : '') + dd;
   }
   function clean(s) {
-    var o = { xp: 0, streak: 0, lastDay: '', dayXp: 0, done: {}, miss: [], city: '' };
+    var o = { xp: 0, streak: 0, lastDay: '', dayXp: 0, done: {}, miss: [], region: '', city: '' };
     if (!s || typeof s !== 'object') return o;
     o.xp = Math.max(0, s.xp | 0);
     o.streak = Math.max(0, s.streak | 0);
@@ -56,7 +58,8 @@
         if (n > 0) o.done[k] = Math.min(3, n);
       });
     }
-    if (typeof s.city === 'string' && Object.prototype.hasOwnProperty.call(CITY, s.city)) o.city = s.city;
+    if (STATES.indexOf(s.region) >= 0) o.region = s.region;
+    if (typeof s.city === 'string' && Object.prototype.hasOwnProperty.call(CITY, s.city) && CITY[s.city].state === o.region) o.city = s.city;
     if (Array.isArray(s.miss)) o.miss = s.miss.filter(function (id) { return typeof id === 'string' && QINDEX[id]; }).slice(-60);
     return o;
   }
@@ -84,7 +87,7 @@
       state.lastDay = o.lastDay; state.streak = o.streak; state.dayXp = o.dayXp; changed = true;
     }
     if (!state.miss.length && o.miss.length) { state.miss = o.miss; changed = true; }
-    if (!state.city && o.city) { state.city = o.city; changed = true; }
+    if (!state.region && o.region) { state.region = o.region; state.city = o.city; changed = true; }
     return changed;
   }
   function pushRemote() {
@@ -199,7 +202,7 @@
     document.getElementById('stat-xp').textContent = state.xp;
   }
 
-  // ---------- last verified date and city rules ----------
+  // ---------- last verified date and state and city rules ----------
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   function niceDate(s) {
     var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(s || '');
@@ -212,33 +215,49 @@
       el('span', { text: 'National rules in this lesson, checked against official sources.' + (n ? ' ' + n + (n === 1 ? ' answer is' : ' answers are') + ' still being confirmed.' : '') })
     );
   }
-  function localNote(unitId) {
-    var c = CITY[state.city];
-    if (!c) return el('p', { class: 'local-none', text: 'Fines and local rules differ by state and city. Choose your city to see a local rule for this topic.' });
-    var found = LOCAL.notes.filter(function (n) { return n.city === c.id && n.unit === unitId; });
-    if (!found.length) return el('p', { class: 'local-none', text: 'No ' + c.name + ' rule has been confirmed for this topic yet. The national rules in this lesson still apply. Check with your municipal corporation or the police for local fines.' });
-    var box = el('div', { class: 'local-notes' });
-    found.forEach(function (n) {
-      var u = safeUrl(n.url);
-      box.appendChild(el('div', { class: 'local-note' },
-        el('h2', { text: 'In ' + c.name }),
-        el('p', { text: n.text }),
-        el('p', { class: 'src' }, u ? el('a', { href: u, rel: 'noopener', text: n.source }) : n.source, '. Verified ' + niceDate(n.verified) + '.')
-      ));
-    });
-    return box;
+  function noteBox(n, place) {
+    var u = safeUrl(n.url);
+    return el('div', { class: 'local-note' },
+      el('h2', { text: 'In ' + place }),
+      el('p', { text: n.text }),
+      el('p', { class: 'src' }, u ? el('a', { href: u, rel: 'noopener', text: n.source }) : n.source, '. Verified ' + niceDate(n.verified) + '.')
+    );
   }
-  function cityPanel(unitId) {
-    var slot = el('div', { id: 'local', 'aria-live': 'polite' }, localNote(unitId));
-    var sel = el('select', { id: 'city', onchange: function () {
-      state.city = CITY[sel.value] ? sel.value : '';
-      save();
+  function localNote(unitId) {
+    if (!state.region) return el('p', { class: 'local-none', text: 'Fines and local rules differ by state and city. Choose yours to see a local rule for this topic.' });
+    var c = CITY[state.city], place = c ? c.name : state.region;
+    var found = LOCAL.notes.filter(function (n) {
+      return n.unit === unitId && (c ? n.city === c.id : n.statewide && CITY[n.city].state === state.region);
+    });
+    if (!found.length) return el('p', { class: 'local-none', text: 'No local rule for ' + place + ' has been confirmed for this topic yet. The national rules in this lesson still apply. Check with your local municipal body or the police for local fines.' });
+    return noteBox(found[0], found[0].statewide ? state.region : place);
+  }
+  function placePanel(unitId) {
+    var slot = el('div', { id: 'local', 'aria-live': 'polite' });
+    var regionSel = el('select', { id: 'region' }, el('option', { value: '', text: 'All India (national rules)' }));
+    STATES.forEach(function (s) { regionSel.appendChild(el('option', { value: s, text: s })); });
+    var citySel = el('select', { id: 'city' });
+    var cityBox = el('div', { class: 'city-pick' }, el('label', { for: 'city', text: 'City' }), citySel);
+    function draw() {
+      var cities = LOCAL.cities.filter(function (c) { return c.state === state.region; });
+      citySel.textContent = '';
+      citySel.appendChild(el('option', { value: '', text: 'Another place in ' + state.region }));
+      cities.forEach(function (c) { citySel.appendChild(el('option', { value: c.id, text: c.name })); });
+      citySel.value = state.city;
+      cityBox.hidden = !cities.length;
       slot.textContent = '';
       slot.appendChild(localNote(unitId));
-    } }, el('option', { value: '', text: 'All India (national rules)' }));
-    LOCAL.cities.forEach(function (c) { sel.appendChild(el('option', { value: c.id, text: c.name + ', ' + c.state })); });
-    sel.value = state.city;
-    return el('div', { class: 'city' }, el('label', { for: 'city', text: 'Your city' }), sel, slot);
+    }
+    regionSel.value = state.region;
+    regionSel.addEventListener('change', function () {
+      state.region = regionSel.value;
+      var cities = LOCAL.cities.filter(function (c) { return c.state === state.region; });
+      state.city = cities.length === 1 ? cities[0].id : '';
+      save(); draw();
+    });
+    citySel.addEventListener('change', function () { state.city = citySel.value; save(); draw(); });
+    draw();
+    return el('div', { class: 'place' }, el('label', { for: 'region', text: 'State or union territory' }), regionSel, cityBox, slot);
   }
   function renderBrief(idx) {
     var L = LESSONS[idx];
@@ -250,7 +269,7 @@
       el('h1', { text: L.lesson.title }),
       el('p', { class: 'brief-n', text: L.lesson.questions.length + ' questions' }),
       verifiedLine(L),
-      LOCAL.cities.length ? cityPanel(L.unit.id) : null,
+      STATES.length ? placePanel(L.unit.id) : null,
       el('button', { class: 'btn', type: 'button', id: 'begin-btn', text: 'Start lesson', onclick: function () { startLesson(idx); } })
     );
     show(root, false);
@@ -620,7 +639,7 @@
       root.appendChild(el('div', { class: 'rules' }, el('h2', { text: 'Rules you just practised' }), ul));
     }
     var lesson = LESSONS.filter(function (L) { return L.key === s.key; })[0];
-    if (lesson) root.appendChild(el('div', { class: 'rules' }, verifiedLine(lesson), LOCAL.cities.length ? cityPanel(lesson.unit.id) : null));
+    if (lesson) root.appendChild(el('div', { class: 'rules' }, verifiedLine(lesson), STATES.length ? placePanel(lesson.unit.id) : null));
     var row = el('div', { class: 'row' });
     if (s.mode === 'lesson' && nx >= 0) row.appendChild(el('button', { class: 'btn', type: 'button', id: 'next-lesson-btn', text: 'Next: KM ' + (nx + 1), onclick: function () { renderBrief(nx); } }));
     row.appendChild(el('button', { class: 'btn' + (row.children.length ? ' quiet' : ''), type: 'button', id: 'home-btn', text: 'Back to the road', onclick: renderHome }));

@@ -208,7 +208,7 @@ main { flex: 1; width: 100%; max-width: 560px; margin: 0 auto; padding: 20px 16p
 .credits .credit { display: inline; padding: 0; font-size: inherit; color: inherit; }
 .credits p { margin-top: 6px; }
 
-/* ---------- last verified date and city rules ---------- */
+/* ---------- last verified date, state and city rules ---------- */
 .brief { display: flex; flex-direction: column; gap: 16px; }
 .brief h1 { font-size: clamp(28px, 7.500vw, 36px); font-weight: 800; }
 .brief-n { color: var(--muted); margin-top: -10px; }
@@ -216,13 +216,14 @@ main { flex: 1; width: 100%; max-width: 560px; margin: 0 auto; padding: 20px 16p
 .verified b, .verified span { display: block; }
 .verified b { font: 700 17px/1.3 var(--font-display); }
 .verified span { color: var(--muted); font-size: 14.500px; }
-.city { display: flex; flex-direction: column; gap: 8px; }
-.city label { font: 700 16px/1.2 var(--font-display); }
-.city select { font: inherit; color: var(--ink); background: var(--surface); border: 2px solid var(--line); border-radius: 12px; padding: 11px 12px; width: 100%; min-height: 48px; }
+.place, .city-pick { display: flex; flex-direction: column; gap: 8px; }
+.city-pick[hidden] { display: none; }
+.place label { font: 700 16px/1.2 var(--font-display); }
+.place select { font: inherit; color: var(--ink); background: var(--surface); border: 2px solid var(--line); border-radius: 12px; padding: 11px 12px; width: 100%; min-height: 48px; }
 .local-none { color: var(--muted); font-size: 15px; }
 .local-notes { display: flex; flex-direction: column; gap: 8px; }
 .local-note { background: var(--green-soft); border-radius: 12px; padding: 12px 14px; }
 .local-note h2 { font-size: 17px; font-weight: 700; margin-bottom: 2px; }
 .local-note .src { font-size: 13.500px; color: var(--muted); margin-top: 4px; overflow-wrap: anywhere; }
 .local-note .src a { color: inherit; }
-.rules .city { margin-top: 14px; }
+.rules .place { margin-top: 14px; }

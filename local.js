@@ -1,6 +1,44 @@
-/* Local rules by city, shown when a learner picks a city. One note per city and unit, each from an official page
+/* Local rules, shown when a learner picks a state and city. One note per city and unit, each from an official page
    opened on the "verified" date. Checked by tools/validate-content.js and rechecked by the weekly law update. */
 window.NAGRIK_LOCAL = {
+ "states": [
+  "Andaman and Nicobar Islands",
+  "Andhra Pradesh",
+  "Arunachal Pradesh",
+  "Assam",
+  "Bihar",
+  "Chandigarh",
+  "Chhattisgarh",
+  "Dadra and Nagar Haveli and Daman and Diu",
+  "Delhi",
+  "Goa",
+  "Gujarat",
+  "Haryana",
+  "Himachal Pradesh",
+  "Jammu and Kashmir",
+  "Jharkhand",
+  "Karnataka",
+  "Kerala",
+  "Ladakh",
+  "Lakshadweep",
+  "Madhya Pradesh",
+  "Maharashtra",
+  "Manipur",
+  "Meghalaya",
+  "Mizoram",
+  "Nagaland",
+  "Odisha",
+  "Puducherry",
+  "Punjab",
+  "Rajasthan",
+  "Sikkim",
+  "Tamil Nadu",
+  "Telangana",
+  "Tripura",
+  "Uttar Pradesh",
+  "Uttarakhand",
+  "West Bengal"
+ ],
  "cities": [
   {
    "id": "ahmedabad",
@@ -20,7 +58,7 @@ window.NAGRIK_LOCAL = {
   {
    "id": "delhi",
    "name": "Delhi",
-   "state": "NCT of Delhi"
+   "state": "Delhi"
   },
   {
    "id": "hyderabad",
@@ -58,7 +96,8 @@ window.NAGRIK_LOCAL = {
    "text": "Gujarat's pollution board says not to use loudspeakers between 10 pm and 6 am, except in closed premises.",
    "source": "Gujarat Pollution Control Board, Do's and Don'ts (Prevention and Control of Noise Pollution)",
    "url": "https://gpcb.gujarat.gov.in/Home/DosAndDont",
-   "verified": "2026-12-31"
+   "verified": "2026-12-31",
+   "statewide": true
   },
   {
    "city": "ahmedabad",
@@ -82,7 +121,8 @@ window.NAGRIK_LOCAL = {
    "text": "Gujarat's Home Department lists 1930 as the helpline for cyber-related complaints.",
    "source": "Home Department, Government of Gujarat, Helpline Number page",
    "url": "https://gujhome.gujarat.gov.in/portal/web?requestType=ApplicationRH&actionVal=showCenterContent&screenId=115&targetPage=helpLineNo",
-   "verified": "2026-12-31"
+   "verified": "2026-12-31",
+   "statewide": true
   },
   {
    "city": "ahmedabad",
@@ -114,7 +154,8 @@ window.NAGRIK_LOCAL = {
    "text": "For disaster help, the Karnataka State Disaster Management Authority lists the toll-free number 1070.",
    "source": "Karnataka State Disaster Management Authority, Contact Us page",
    "url": "https://ksdma.karnataka.gov.in/3/contact-us/en",
-   "verified": "2026-12-31"
+   "verified": "2026-12-31",
+   "statewide": true
   },
   {
    "city": "bengaluru",
@@ -122,7 +163,8 @@ window.NAGRIK_LOCAL = {
    "text": "If you face a cyber crime, call 1930 or go to the nearest Cyber Crime Police Station, says Karnataka State Police.",
    "source": "Karnataka State Police, Cybercrime FAQ",
    "url": "https://ksp.karnataka.gov.in/page/FAQ/Cybercrime/en",
-   "verified": "2026-12-31"
+   "verified": "2026-12-31",
+   "statewide": true
   },
   {
    "city": "bengaluru",
@@ -138,7 +180,8 @@ window.NAGRIK_LOCAL = {
    "text": "In Tamil Nadu, the spot fine for riding a two-wheeler without a helmet is Rs 1,000. It covers both rider and pillion.",
    "source": "Tamil Nadu Transport and Road Safety, information booklet, March 2025",
    "url": "https://tnsta.gov.in/pdfpage/pdfpage_tn_9whfknJ_2025_08_06.pdf",
-   "verified": "2026-12-31"
+   "verified": "2026-12-31",
+   "statewide": true
   },
   {
    "city": "chennai",
@@ -170,7 +213,8 @@ window.NAGRIK_LOCAL = {
    "text": "To report cyber financial fraud in Tamil Nadu, call 1930. The state Cyber Crime Wing runs a 24x7 control room for these calls.",
    "source": "Government of Tamil Nadu, Police Policy Note 2023-2024",
    "url": "https://financedept.tn.gov.in/en/my-documents/2020/07/22_police_e_pn_2023_24.pdf",
-   "verified": "2026-12-31"
+   "verified": "2026-12-31",
+   "statewide": true
   },
   {
    "city": "chennai",

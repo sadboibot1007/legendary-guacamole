@@ -13,8 +13,9 @@ and a `pick` question lists four drawing ids as its options. Photographs are in 
 matches the law, reword the question to fit what the photo shows and note it in the log.
 Each lesson in `content.js` has `verified`, the date its law-based questions were last checked, and may have `open`, the
 0-based positions of questions that could not be confirmed. The app shows both to learners.
-Local rules are in `local.js` (`window.NAGRIK_LOCAL = {cities:[{id, name, state}], notes:[{city, unit, text, source, url, verified}]}`):
-at most one note per city and unit, shown when the learner picks that city.
+Local rules are in `local.js` (`window.NAGRIK_LOCAL = {states:[name], cities:[{id, name, state}], notes:[{city, unit, text, source, url, verified, statewide}]}`):
+at most one note per city and unit, shown when the learner picks that state and city. `statewide: true` marks a note whose
+official source covers the whole state; it is also shown to learners elsewhere in that state, so its text must not name only the city.
 The live copy is the artifact with slug `027f66ed-a71f-474e-ada4-cb0a789ab72b`.
 
 Your job: find out whether any law, rule, figure or helpline the questions rely on has changed, fix the affected
