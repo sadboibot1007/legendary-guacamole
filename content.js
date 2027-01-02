@@ -7,7 +7,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Safety basics",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -108,7 +108,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Signals and lanes",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -198,7 +198,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "The responsible driver",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -298,8 +298,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Read the signs",
-     "verified": "2026-12-30",
-     "open": [2],
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "pick",
@@ -427,7 +426,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Walking safely",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -440,7 +439,7 @@ window.NAGRIK_CONTENT = {
        ],
        "answer": 0,
        "explain": "Walking on the side that faces oncoming vehicles lets you see them and step aside in time. Drivers can also see your face and movements.",
-       "source": "MoRTH road safety guidance"
+       "source": "Delhi Police road safety guidance"
       },
       {
        "type": "tf",
@@ -516,7 +515,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Queues and seats",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -618,7 +617,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Railway safety",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -709,7 +708,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Spot the signals",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "pick",
@@ -837,7 +836,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Bin it right",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -939,7 +938,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Sort at source",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -1040,7 +1039,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Beyond the bin",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -1129,7 +1128,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Know your bins",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "pick",
@@ -1251,7 +1250,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Keeping it down",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -1354,7 +1353,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Festivals and processions",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -1373,7 +1372,7 @@ window.NAGRIK_CONTENT = {
        "type": "tf",
        "prompt": "On a festival day, sound-emitting firecrackers may be burst inside a silence zone.",
        "answer": 1,
-       "explain": "False. Sound-emitting crackers are not allowed in silence zones or at night, festival or not. Hospital patients cannot take a day off from being ill.",
+       "explain": "False. Sound-emitting crackers are not allowed in a silence zone, festival or not. Hospital patients cannot take a day off from being ill.",
        "source": "Noise Pollution Rules 2000, r.5A and r.6",
        "visual": "air-firecracker"
       },
@@ -1443,7 +1442,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Clean air habits",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -1544,7 +1543,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Signs of quiet",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "pick",
@@ -1673,7 +1672,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Everyday courtesy",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -1763,7 +1762,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Good neighbours",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -1864,7 +1863,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Protecting shared heritage",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -1952,7 +1951,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Signs around us",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "pick",
@@ -2065,7 +2064,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Numbers to remember",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -2167,7 +2166,8 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Fire and gas safety",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
+     "open": [1],
      "questions": [
       {
        "type": "mcq",
@@ -2258,7 +2258,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "At a road crash",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -2348,7 +2348,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Spot the lifesavers",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "pick",
@@ -2471,11 +2471,11 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Guard your secrets",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
-       "prompt": "Who is it safe to share your OTP or UPI PIN with?",
+       "prompt": "Who is it safe to share your bank OTP or UPI PIN with?",
        "options": [
         "A bank officer who calls you",
         "A courier delivery agent",
@@ -2483,7 +2483,7 @@ window.NAGRIK_CONTENT = {
         "A customer-care number found online"
        ],
        "answer": 2,
-       "explain": "Banks and genuine companies never ask for your OTP or PIN. They are the final lock on your money, so keeping them secret protects your savings.",
+       "explain": "Your bank will never ask you for its OTP or your PIN. They are the final lock on your money, so keeping them secret protects your savings.",
        "source": "RBI customer awareness advisories"
       },
       {
@@ -2560,7 +2560,8 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Spot the scam",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
+     "open": [6],
      "questions": [
       {
        "type": "mcq",
@@ -2649,7 +2650,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Kind and careful online",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -2749,11 +2750,11 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Read the screen",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "pick",
-       "prompt": "Tap the picture that shows something you must never share with anyone.",
+       "prompt": "Tap the picture that shows something from your bank that you must never share with anyone.",
        "options": [
         "digital-qr-code",
         "digital-masked-aadhaar",
@@ -2761,7 +2762,7 @@ window.NAGRIK_CONTENT = {
         "digital-https-padlock"
        ],
        "answer": 2,
-       "explain": "An OTP is a one-time key to your money or account. No bank, courier or officer ever needs it, so anyone who asks for it is trying to cheat you.",
+       "explain": "A bank OTP is a one-time key to your money. Your bank never needs you to tell it, so anyone who asks is trying to cheat you. A parcel or gas delivery code is different: share it only at handover.",
        "source": "RBI customer awareness guidance on safe digital banking"
       },
       {
@@ -2864,7 +2865,7 @@ window.NAGRIK_CONTENT = {
    "lessons": [
     {
      "title": "Everyday citizen",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -2955,7 +2956,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Vote and flag",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -3057,7 +3058,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Rights with responsibility",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "mcq",
@@ -3146,7 +3147,7 @@ window.NAGRIK_CONTENT = {
     },
     {
      "title": "Know your symbols",
-     "verified": "2026-12-30",
+     "verified": "2027-01-02",
      "questions": [
       {
        "type": "pick",

@@ -2,6 +2,88 @@
 
 Newest first. Written by the `/update-laws` command.
 
+## 2027-01-02
+
+- **Run:** started 17:03 IST, artifact updated 17:45 IST (within the 12-hour window). Scheduled run.
+- **Released:** last verified dates, the state and city selector, the shorter local rules and the corrected fine amounts
+  (commits 5d90b68, 999cb04, 0a36110, 5109cf5, 07ff4a6 and b7729fa).
+- **Checked:** all 238 questions. 198 rest on a law, rule or official guidance: 192 confirmed, 4 corrected, 2 not confirmed.
+  The other 40 are good practice. All 50 local rules were checked beside their sources, and every page opened.
+- **Laws and sources checked:** the same list as 2026-12-30, plus the Jan Vishwas (Amendment of Provisions) Act 2026 (Act 8 of 2026)
+  and the Railways (Amendment) Act 2026 (Act 30 of 2026). A second pass then tried to disprove the results.
+
+### Questions changed (no answer index changed)
+
+- **digital.0.0** (sharing an OTP) and **digital.3.0** (never share this): both said no genuine company or courier ever needs an OTP.
+  That is untrue for delivery codes, so both now ask about a bank OTP. The LPG delivery code "is required to be shared with the
+  delivery personnel at the time of delivery". https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152413
+  India Post hands over an item "only upon successful confirmation of the OTP shared with the delivery staff".
+  https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171937
+- **air.1.1** (crackers in a silence zone): the explanation no longer says sound-emitting crackers are never allowed at night. Rule 5A
+  bars them at night, but the Supreme Court set a window "from 11:55 p.m. till 12:30 a.m. only" on Christmas and New Year's Eve,
+  and made those timings "applicable throughout India". The silence zone answer is unchanged.
+  https://api.sci.gov.in/supremecourt/2015/32461/32461_2015_Judgement_23-Oct-2018.pdf
+- **transit.0.0** (side to walk on): source line only. No MoRTH page with this advice was found. Delhi Police: "On roads without
+  footpath walk on your extreme right side facing the oncoming traffic."
+  https://traffic.delhipolice.gov.in/sites/default/files/uploads/2014/01/Road-Safety-Chapters.pdf
+
+### Now confirmed
+
+- **road.3.2** (no-parking sign), open since 30 December: the Bengaluru Traffic Police chart, "as per the latest IRC 67:2022", shows
+  a black P struck out by a red bar, as the app does. https://btp.karnataka.gov.in/168/traffic-signs/en
+
+### Local rules changed
+
+- **chennai.road** (shown across Tamil Nadu): outdated. "Spot fine" removed and the 3-month disqualification added. The spot fine rests
+  on section 200(1), and the list put there by Act 8 of 2026, item 51(ZP), no longer has section 194D. In force from 15 August 2026.
+  The Rs 1,000 amount is unchanged. No newer Tamil Nadu order was found. The source is now section 194D itself: "one thousand rupees
+  and he shall be disqualified for holding licence for a period of three months".
+  https://egazette.gov.in/WriteReadData/2026/271642.pdf and https://egazette.gov.in/WriteReadData/2026/274798.pdf
+- **Reworded:**
+  - hyderabad.transit and mumbai.transit: "up to Rs 2,500". Section 59(1) says "may extend to two thousand and five hundred rupees".
+    https://egazette.gov.in/WriteReadData/2026/271642.pdf
+  - chennai.help: adds police (100) and fire (101), and no longer calls the control rooms the numbers for any emergency.
+    "State Control Room 1070 Collectorate Control Room 1077 Police 100 Fire and Rescue 101". https://chennai.nic.in/
+  - hyderabad.citizen: limited to GHMC areas, because GHMC "was trifurcated" into three corporations. https://www.ghmc.gov.in/?lang=en
+  - kolkata.citizen: call centre hours added. "Mon-Fri : 10:00 AM to 6:00 PM", "Sat : 10:00 AM to 5:00 PM", on working days.
+    https://www.kmcgov.in/KMCPortal/jsp/KmcContact.jsp
+- **Added:** kolkata.road, the traffic helpline. "Traffic: 1073 (Toll Free)". https://kolkatapolice.gov.in/
+- **Not added:** an Ahmedabad traffic number (1800 233 1122). The Gujarat Home Department still lists it, but press reports say traffic
+  complaints moved to 112 from 1 August 2026, and the Gujarat Police home page no longer shows it.
+
+### Not confirmed (left as written, marked open in the app)
+
+- **help.1.1** (LPG leak): no official source found for going back in only after the mechanic says it is safe. The other steps are supported.
+- **digital.1.6** (Aadhaar at a hotel): the answer is supported, but no national rule was found that hotels must check every guest's
+  identity. The rule opened covers foreigners and OCI cardholders; for others it appears to rest on local orders.
+
+### Limits of this run
+
+- npci.org.in, uidai.gov.in and the RBI notification pages could not be read by automated access; PIB, gazette and other government
+  copies were used.
+- Most India Code links returned only a web page. Several Acts were read in older government or court copies together with the 2026
+  amending Acts.
+- The texts of IRC:67, IRC:93, IS 14534 and IS 2190 were not opened; government pages that reproduce or describe them were used.
+- "No newer change found" rests on web and gazette searches, not on a full reading of the Gazette.
+
+### Watch next run
+
+- Railways (Amendment) Act 2026: in force from 31 December 2026 (S.O. 7052(E)). It does not touch the sections the app cites.
+  https://egazette.gov.in/WriteReadData/2026/279219.pdf
+- Motor Vehicles (Amendment) Bill 2026: still with a Standing Committee; not law.
+  https://prsindia.org/billtrack/the-motor-vehicles-amendment-bill-2026
+- Firecracker case: next listed on 12 January 2027; recheck air.1.0, air.1.1 and delhi.air.
+- MCD Solid Waste Management Bye-Laws 2026: reported in the press, no notification found; recheck delhi.clean.
+- West Bengal civic fines from 1 September 2026: the order with the amounts was not found.
+- Helplines: the Supreme Court told States on 26 May 2026 to join 100, 101, 108 and others to 112. No number was found withdrawn.
+- RBI rules on fraudulent electronic transactions, reported to apply from 1 January 2027: text not read; no question states them.
+
+### Result
+
+- Validator: VALID, 4 questions changed.
+- Artifact updated: version `1798892153-c8f7` (index.html, app.js, styles.css, content.js and local.js).
+- Backups: `backups/content-2027-01-02.js` and `backups/local-2027-01-02.js`.
+
 ## 2027-01-01 (local rules reworded)
 
 - **Checked:** all 50 local rules, each against its official page or document opened on 1 January 2027. All 50 confirmed.
